@@ -465,7 +465,7 @@ INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, est
 VALUES (1055, 'Femi', 'Ajayi', DATE '2010-01-05', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1008, 'Joseph', 'Okoro', DATE '2010-01-25', 'RETIRADO');
+VALUES (1069, 'Funmilayo', 'Falade', DATE '2010-01-29', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
 VALUES (1056, 'Chinonso', 'Onoh', DATE '2010-02-08', 'ACTIVO');
@@ -510,7 +510,7 @@ INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, est
 VALUES (1068, 'Araba', 'Asante', DATE '2011-01-05', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1069, 'Funmilayo', 'Falade', DATE '2011-01-29', 'ACTIVO');
+VALUES (1008, 'Joseph', 'Okoro', DATE '2011-01-25', 'RETIRADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
 VALUES (1070, 'Kehinde', 'Ojo', DATE '2011-02-20', 'ACTIVO');
