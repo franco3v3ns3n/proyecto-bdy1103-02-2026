@@ -2018,50 +2018,62 @@ VALUES (2360, 1039, 3, 12, 2026);
 /* 1 Basico */
 INSERT INTO ASIGNATURA VALUES (1, 1, 'MAT_1B', 'Matematica 1 Basico');
 INSERT INTO ASIGNATURA VALUES (2, 1, 'LEN_1B', 'Lenguaje 1 Basico');
+INSERT INTO ASIGNATURA VALUES (25, 1, 'HIS_1B', 'Historia 1 Basico');
 
 /* 2 Basico */
 INSERT INTO ASIGNATURA VALUES (3, 2, 'MAT_2B', 'Matematica 2 Basico');
 INSERT INTO ASIGNATURA VALUES (4, 2, 'LEN_2B', 'Lenguaje 2 Basico');
+INSERT INTO ASIGNATURA VALUES (26, 2, 'HIS_2B', 'Historia 2 Basico');
 
 /* 3 Basico */
 INSERT INTO ASIGNATURA VALUES (5, 3, 'MAT_3B', 'Matematica 3 Basico');
 INSERT INTO ASIGNATURA VALUES (6, 3, 'LEN_3B', 'Lenguaje 3 Basico');
+INSERT INTO ASIGNATURA VALUES (27, 3, 'HIS_3B', 'Historia 3 Basico');
 
 /* 4 Basico */
 INSERT INTO ASIGNATURA VALUES (7, 4, 'MAT_4B', 'Matematica 4 Basico');
 INSERT INTO ASIGNATURA VALUES (8, 4, 'LEN_4B', 'Lenguaje 4 Basico');
+INSERT INTO ASIGNATURA VALUES (28, 4, 'HIS_4B', 'Historia 4 Basico');
 
 /* 5 Basico */
 INSERT INTO ASIGNATURA VALUES (9, 5, 'MAT_5B', 'Matematica 5 Basico');
 INSERT INTO ASIGNATURA VALUES (10, 5, 'LEN_5B', 'Lenguaje 5 Basico');
+INSERT INTO ASIGNATURA VALUES (29, 5, 'HIS_5B', 'Historia 5 Basico');
 
 /* 6 Basico */
 INSERT INTO ASIGNATURA VALUES (11, 6, 'MAT_6B', 'Matematica 6 Basico');
 INSERT INTO ASIGNATURA VALUES (12, 6, 'LEN_6B', 'Lenguaje 6 Basico');
+INSERT INTO ASIGNATURA VALUES (30, 6, 'HIS_6B', 'Historia 6 Basico');
 
 /* 7 Basico */
 INSERT INTO ASIGNATURA VALUES (13, 7, 'MAT_7B', 'Matematica 7 Basico');
 INSERT INTO ASIGNATURA VALUES (14, 7, 'LEN_7B', 'Lenguaje 7 Basico');
+INSERT INTO ASIGNATURA VALUES (31, 7, 'HIS_7B', 'Historia 7 Basico');
 
 /* 8 Basico */
 INSERT INTO ASIGNATURA VALUES (15, 8, 'MAT_8B', 'Matematica 8 Basico');
 INSERT INTO ASIGNATURA VALUES (16, 8, 'LEN_8B', 'Lenguaje 8 Basico');
+INSERT INTO ASIGNATURA VALUES (32, 8, 'HIS_8B', 'Historia 8 Basico');
 
 /* 1 Medio */
 INSERT INTO ASIGNATURA VALUES (17, 9, 'MAT_1M', 'Matematica 1 Medio');
 INSERT INTO ASIGNATURA VALUES (18, 9, 'LEN_1M', 'Lenguaje 1 Medio');
+INSERT INTO ASIGNATURA VALUES (33, 9, 'HIS_1M', 'Historia 1 Medio');
 
 /* 2 Medio */
 INSERT INTO ASIGNATURA VALUES (19, 10, 'MAT_2M', 'Matematica 2 Medio');
 INSERT INTO ASIGNATURA VALUES (20, 10, 'LEN_2M', 'Lenguaje 2 Medio');
+INSERT INTO ASIGNATURA VALUES (34, 10, 'HIS_2M', 'Historia 2 Medio');
 
 /* 3 Medio */
 INSERT INTO ASIGNATURA VALUES (21, 11, 'MAT_3M', 'Matematica 3 Medio');
 INSERT INTO ASIGNATURA VALUES (22, 11, 'LEN_3M', 'Lenguaje 3 Medio');
+INSERT INTO ASIGNATURA VALUES (35, 11, 'HIS_3M', 'Historia 3 Medio');
 
 /* 4 Medio */
 INSERT INTO ASIGNATURA VALUES (23, 12, 'MAT_4M', 'Matematica 4 Medio');
 INSERT INTO ASIGNATURA VALUES (24, 12, 'LEN_4M', 'Lenguaje 4 Medio');
+INSERT INTO ASIGNATURA VALUES (36, 12, 'HIS_4M', 'Historia 4 Medio');
 
 
 /* ============================================================
