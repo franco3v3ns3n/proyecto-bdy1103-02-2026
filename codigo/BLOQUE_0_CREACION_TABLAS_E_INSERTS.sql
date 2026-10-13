@@ -375,7 +375,7 @@ INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, est
 VALUES (1026, 'Abebe', 'Desta', DATE '2008-01-05', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1027, 'Adjoa', 'Nyarko', DATE '2008-01-29', 'ACTIVO');
+VALUES (1027, 'Adjoa', 'Nyarko', DATE '2008-01-29', 'RETIRADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
 VALUES (1028, 'Saba', 'Tesfaye', DATE '2008-02-20', 'ACTIVO');
@@ -513,7 +513,7 @@ INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, est
 VALUES (1008, 'Joseph', 'Okoro', DATE '2011-01-25', 'RETIRADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1070, 'Kehinde', 'Ojo', DATE '2011-02-20', 'ACTIVO');
+VALUES (1070, 'Kehinde', 'Ojo', DATE '2011-02-20', 'RETIRADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
 VALUES (1071, 'Kelechi', 'Kalu', DATE '2011-03-16', 'ACTIVO');
@@ -597,7 +597,7 @@ INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, est
 VALUES (1092, 'Kobina', 'Badu', DATE '2012-12-05', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1093, 'Nkosazana', 'Mkhize', DATE '2013-01-05', 'ACTIVO');
+VALUES (1093, 'Nkosazana', 'Mkhize', DATE '2013-01-05', 'RETIRADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
 VALUES (1094, 'Tanaka', 'Chikore', DATE '2013-01-29', 'ACTIVO');
@@ -693,7 +693,7 @@ INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, est
 VALUES (1123, 'Kwesi', 'Frimpong', DATE '2015-01-29', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1124, 'Temitope', 'Fashola', DATE '2015-02-20', 'ACTIVO');
+VALUES (1124, 'Temitope', 'Fashola', DATE '2015-02-20', 'RETIRADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
 VALUES (1125, 'Lamine', 'Jallow', DATE '2015-03-16', 'ACTIVO');
@@ -783,7 +783,7 @@ INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, est
 VALUES (1153, 'Bongani', 'Gumede', DATE '2017-01-29', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1154, 'Ikechukwu', 'Ibe', DATE '2017-02-20', 'ACTIVO');
+VALUES (1154, 'Ikechukwu', 'Ibe', DATE '2017-02-20', 'RETIRADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
 VALUES (1155, 'Sira', 'Cisse', DATE '2017-03-16', 'ACTIVO');
@@ -822,7 +822,7 @@ INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, est
 VALUES (1165, 'Nkiru', 'Nwafor', DATE '2017-12-05', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1166, 'Obinna', 'Okafor', DATE '2018-01-05', 'ACTIVO');
+VALUES (1166, 'Obinna', 'Okafor', DATE '2018-01-05', 'RETIRADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
 VALUES (1167, 'Kemi', 'Akande', DATE '2018-01-29', 'ACTIVO');
@@ -1018,9 +1018,6 @@ INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2037, 1165, 1, 2, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2038, 1010, 2, 2, 2025);
-
-INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2039, 1152, 2, 2, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
@@ -1138,9 +1135,6 @@ INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2077, 1134, 3, 4, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2078, 1109, 1, 5, 2025);
-
-INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2079, 1112, 1, 5, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
@@ -1231,9 +1225,6 @@ INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2003, 1002, 1, 7, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2107, 1009, 1, 7, 2025);
-
-INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2108, 1082, 1, 7, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
@@ -1273,6 +1264,9 @@ INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2119, 1092, 3, 7, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
+VALUES (2009, 1005, 1, 8, 2025);
+
+INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2120, 1071, 1, 8, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
@@ -1303,9 +1297,6 @@ INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2128, 1075, 2, 8, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2009, 1005, 3, 8, 2025);
-
-INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2129, 1070, 3, 8, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
@@ -1331,9 +1322,6 @@ VALUES (2136, 1064, 1, 9, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2137, 1067, 1, 9, 2025);
-
-INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2138, 1056, 2, 9, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2139, 1059, 2, 9, 2025);
@@ -1391,9 +1379,6 @@ VALUES (2155, 1052, 2, 10, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2156, 1054, 2, 10, 2025);
-
-INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2157, 1011, 3, 10, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2158, 1041, 3, 10, 2025);
@@ -1543,9 +1528,6 @@ INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2205, 1195, 3, 1, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2206, 1167, 1, 2, 2026);
-
-INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2207, 1170, 1, 2, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
@@ -1556,6 +1538,9 @@ VALUES (2209, 1176, 1, 2, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2210, 1179, 1, 2, 2026);
+
+INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
+VALUES (2206, 1167, 2, 2, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2211, 1168, 2, 2, 2026);
@@ -1571,9 +1556,6 @@ VALUES (2214, 1177, 2, 2, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2215, 1180, 2, 2, 2026);
-
-INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2216, 1166, 3, 2, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2217, 1169, 3, 2, 2026);
@@ -1606,9 +1588,6 @@ INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2016, 1010, 2, 3, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2226, 1152, 2, 3, 2026);
-
-INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2227, 1155, 2, 3, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
@@ -1616,6 +1595,9 @@ VALUES (2228, 1158, 2, 3, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2229, 1161, 2, 3, 2026);
+
+INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
+VALUES (2226, 1152, 3, 3, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2230, 1153, 3, 3, 2026);
@@ -1631,6 +1613,9 @@ VALUES (2233, 1162, 3, 3, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2234, 1164, 3, 3, 2026);
+
+INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
+VALUES (2250, 1123, 1, 4, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2235, 1137, 1, 4, 2026);
@@ -1678,7 +1663,7 @@ INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2249, 1151, 3, 4, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2250, 1123, 1, 5, 2026);
+VALUES (2260, 1122, 1, 5, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2251, 1126, 1, 5, 2026);
@@ -1693,9 +1678,6 @@ INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2254, 1135, 1, 5, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2255, 1124, 2, 5, 2026);
-
-INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2256, 1127, 2, 5, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
@@ -1706,9 +1688,6 @@ VALUES (2258, 1133, 2, 5, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2259, 1136, 2, 5, 2026);
-
-INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2260, 1122, 3, 5, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2261, 1125, 3, 5, 2026);
@@ -1736,6 +1715,9 @@ VALUES (2268, 1118, 1, 6, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2269, 1121, 1, 6, 2026);
+
+INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
+VALUES (2284, 1094, 2, 6, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2270, 1107, 2, 6, 2026);
@@ -1771,9 +1753,6 @@ INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2002, 1001, 1, 7, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2280, 1093, 1, 7, 2026);
-
-INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2281, 1096, 1, 7, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
@@ -1783,7 +1762,7 @@ INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2283, 1102, 1, 7, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2284, 1094, 2, 7, 2026);
+VALUES (2008, 1004, 2, 7, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2285, 1097, 2, 7, 2026);
@@ -1819,16 +1798,10 @@ INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2015, 1009, 1, 8, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2294, 1082, 1, 8, 2026);
-
-INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2295, 1085, 1, 8, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2296, 1088, 1, 8, 2026);
-
-INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2008, 1004, 2, 8, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2297, 1083, 2, 8, 2026);
@@ -1844,6 +1817,9 @@ VALUES (2300, 1091, 2, 8, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2301, 1081, 3, 8, 2026);
+
+INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
+VALUES (2294, 1082, 3, 8, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2302, 1084, 3, 8, 2026);
@@ -1936,6 +1912,9 @@ INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2012, 1006, 3, 10, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
+VALUES (2343, 1044, 3, 10, 2026);
+
+INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2328, 1057, 3, 10, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
@@ -1984,13 +1963,13 @@ INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2342, 1041, 3, 11, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2343, 1044, 3, 11, 2026);
-
-INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2344, 1047, 3, 11, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2345, 1050, 3, 11, 2026);
+
+INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
+VALUES (2351, 1026, 1, 12, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2346, 1028, 1, 12, 2026);
@@ -2008,9 +1987,6 @@ INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2350, 1040, 1, 12, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2351, 1026, 2, 12, 2026);
-
-INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2352, 1029, 2, 12, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
@@ -2021,9 +1997,6 @@ VALUES (2354, 1035, 2, 12, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2355, 1038, 2, 12, 2026);
-
-INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2356, 1027, 3, 12, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
 VALUES (2357, 1030, 3, 12, 2026);
