@@ -10477,189 +10477,227 @@ VALUES (5699, 2360, 2, 'MEDIO', 'ALTO', 'ALTO');
    INSERTS - APOYO_EDUCATIVO
    ============================================================ */
 
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6001, 11, 'TUTORIA', 'Tutoria Matematica 6 Basico', 'Tutoria academica para Matematica de 6 Basico');
 
-/* ============================================================
-   6 BASICO
-   ============================================================ */
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6002, 11, 'MATERIAL_EDUCATIVO', 'Material Matematica 6 Basico', 'Material complementario para Matematica de 6 Basico');
 
-INSERT INTO APOYO_EDUCATIVO
-    (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES
-    (6001, 11, 'TUTORIA',
-     'Tutoria Matematica 6 Basico',
-     'Tutoria academica para Matematica de 6 Basico');
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6003, 12, 'TUTORIA', 'Tutoria Lenguaje 6 Basico', 'Tutoria academica para Lenguaje de 6 Basico');
 
-INSERT INTO APOYO_EDUCATIVO
-    (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES
-    (6002, 11, 'MATERIAL_EDUCATIVO',
-     'Material Matematica 6 Basico',
-     'Material complementario para Matematica de 6 Basico');
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6004, 12, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 6 Basico', 'Material complementario para Lenguaje de 6 Basico');
 
-INSERT INTO APOYO_EDUCATIVO
-    (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES
-    (6003, 12, 'TUTORIA',
-     'Tutoria Lenguaje 6 Basico',
-     'Tutoria academica para Lenguaje de 6 Basico');
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6005, 13, 'TUTORIA', 'Tutoria Matematica 7 Basico', 'Tutoria academica para Matematica de 7 Basico');
 
-INSERT INTO APOYO_EDUCATIVO
-    (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES
-    (6004, 12, 'MATERIAL_EDUCATIVO',
-     'Material Lenguaje 6 Basico',
-     'Material complementario para Lenguaje de 6 Basico');
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6006, 13, 'MATERIAL_EDUCATIVO', 'Material Matematica 7 Basico', 'Material complementario para Matematica de 7 Basico');
 
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6007, 14, 'TUTORIA', 'Tutoria Lenguaje 7 Basico', 'Tutoria academica para Lenguaje de 7 Basico');
 
-/* ============================================================
-   7 BASICO
-   ============================================================ */
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6008, 14, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 7 Basico', 'Material complementario para Lenguaje de 7 Basico');
 
-INSERT INTO APOYO_EDUCATIVO
-    (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES
-    (6005, 13, 'TUTORIA',
-     'Tutoria Matematica 7 Basico',
-     'Tutoria academica para Matematica de 7 Basico');
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6009, 15, 'TUTORIA', 'Tutoria Matematica 8 Basico', 'Tutoria academica para Matematica de 8 Basico');
 
-INSERT INTO APOYO_EDUCATIVO
-    (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES
-    (6006, 13, 'MATERIAL_EDUCATIVO',
-     'Material Matematica 7 Basico',
-     'Material complementario para Matematica de 7 Basico');
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6010, 15, 'MATERIAL_EDUCATIVO', 'Material Matematica 8 Basico', 'Material complementario para Matematica de 8 Basico');
 
-INSERT INTO APOYO_EDUCATIVO
-    (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES
-    (6007, 14, 'TUTORIA',
-     'Tutoria Lenguaje 7 Basico',
-     'Tutoria academica para Lenguaje de 7 Basico');
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6011, 16, 'TUTORIA', 'Tutoria Lenguaje 8 Basico', 'Tutoria academica para Lenguaje de 8 Basico');
 
-INSERT INTO APOYO_EDUCATIVO
-    (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES
-    (6008, 14, 'MATERIAL_EDUCATIVO',
-     'Material Lenguaje 7 Basico',
-     'Material complementario para Lenguaje de 7 Basico');
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6012, 16, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 8 Basico', 'Material complementario para Lenguaje de 8 Basico');
 
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6013, 17, 'TUTORIA', 'Tutoria Matematica 1 Medio', 'Tutoria academica para Matematica de 1 Medio');
 
-/* ============================================================
-   8 BASICO
-   ============================================================ */
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6014, 17, 'MATERIAL_EDUCATIVO', 'Material Matematica 1 Medio', 'Material complementario para Matematica de 1 Medio');
 
-INSERT INTO APOYO_EDUCATIVO
-    (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES
-    (6009, 15, 'TUTORIA',
-     'Tutoria Matematica 8 Basico',
-     'Tutoria academica para Matematica de 8 Basico');
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6015, 18, 'TUTORIA', 'Tutoria Lenguaje 1 Medio', 'Tutoria academica para Lenguaje de 1 Medio');
 
-INSERT INTO APOYO_EDUCATIVO
-    (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES
-    (6010, 15, 'MATERIAL_EDUCATIVO',
-     'Material Matematica 8 Basico',
-     'Material complementario para Matematica de 8 Basico');
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6016, 18, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 1 Medio', 'Material complementario para Lenguaje de 1 Medio');
 
-INSERT INTO APOYO_EDUCATIVO
-    (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES
-    (6011, 16, 'TUTORIA',
-     'Tutoria Lenguaje 8 Basico',
-     'Tutoria academica para Lenguaje de 8 Basico');
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6017, 19, 'TUTORIA', 'Tutoria Matematica 2 Medio', 'Tutoria academica para Matematica de 2 Medio');
 
-INSERT INTO APOYO_EDUCATIVO
-    (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES
-    (6012, 16, 'MATERIAL_EDUCATIVO',
-     'Material Lenguaje 8 Basico',
-     'Material complementario para Lenguaje de 8 Basico');
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6018, 19, 'MATERIAL_EDUCATIVO', 'Material Matematica 2 Medio', 'Material complementario para Matematica de 2 Medio');
 
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6019, 20, 'TUTORIA', 'Tutoria Lenguaje 2 Medio', 'Tutoria academica para Lenguaje de 2 Medio');
 
-/* ============================================================
-   1 MEDIO
-   ============================================================ */
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6020, 20, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 2 Medio', 'Material complementario para Lenguaje de 2 Medio');
 
-INSERT INTO APOYO_EDUCATIVO
-    (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES
-    (6013, 17, 'TUTORIA',
-     'Tutoria Matematica 1 Medio',
-     'Tutoria academica para Matematica de 1 Medio');
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6021, NULL, 'MENTORIA', 'Programa de Mentoria', 'Acompanamiento y orientacion para estudiantes con bajo apoyo en el hogar');
 
-INSERT INTO APOYO_EDUCATIVO
-    (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES
-    (6014, 17, 'MATERIAL_EDUCATIVO',
-     'Material Matematica 1 Medio',
-     'Material complementario para Matematica de 1 Medio');
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6022, NULL, 'APOYO_TECNOLOGICO', 'Apoyo Tecnologico Temporal', 'Prestamo temporal de dispositivo y/o acceso a conectividad segun la necesidad del estudiante');
 
-INSERT INTO APOYO_EDUCATIVO
-    (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES
-    (6015, 18, 'TUTORIA',
-     'Tutoria Lenguaje 1 Medio',
-     'Tutoria academica para Lenguaje de 1 Medio');
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6023, 1, 'TUTORIA', 'Tutoria Matematica 1 Basico', 'Tutoria academica para Matematica de 1 Basico');
 
-INSERT INTO APOYO_EDUCATIVO
-    (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES
-    (6016, 18, 'MATERIAL_EDUCATIVO',
-     'Material Lenguaje 1 Medio',
-     'Material complementario para Lenguaje de 1 Medio');
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6024, 1, 'MATERIAL_EDUCATIVO', 'Material Matematica 1 Basico', 'Material complementario para Matematica de 1 Basico');
 
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6025, 2, 'TUTORIA', 'Tutoria Lenguaje 1 Basico', 'Tutoria academica para Lenguaje de 1 Basico');
 
-/* ============================================================
-   2 MEDIO
-   ============================================================ */
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6026, 2, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 1 Basico', 'Material complementario para Lenguaje de 1 Basico');
 
-INSERT INTO APOYO_EDUCATIVO
-    (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES
-    (6017, 19, 'TUTORIA',
-     'Tutoria Matematica 2 Medio',
-     'Tutoria academica para Matematica de 2 Medio');
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6027, 3, 'TUTORIA', 'Tutoria Matematica 2 Basico', 'Tutoria academica para Matematica de 2 Basico');
 
-INSERT INTO APOYO_EDUCATIVO
-    (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES
-    (6018, 19, 'MATERIAL_EDUCATIVO',
-     'Material Matematica 2 Medio',
-     'Material complementario para Matematica de 2 Medio');
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6028, 3, 'MATERIAL_EDUCATIVO', 'Material Matematica 2 Basico', 'Material complementario para Matematica de 2 Basico');
 
-INSERT INTO APOYO_EDUCATIVO
-    (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES
-    (6019, 20, 'TUTORIA',
-     'Tutoria Lenguaje 2 Medio',
-     'Tutoria academica para Lenguaje de 2 Medio');
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6029, 4, 'TUTORIA', 'Tutoria Lenguaje 2 Basico', 'Tutoria academica para Lenguaje de 2 Basico');
 
-INSERT INTO APOYO_EDUCATIVO
-    (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES
-    (6020, 20, 'MATERIAL_EDUCATIVO',
-     'Material Lenguaje 2 Medio',
-     'Material complementario para Lenguaje de 2 Medio');
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6030, 4, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 2 Basico', 'Material complementario para Lenguaje de 2 Basico');
 
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6031, 5, 'TUTORIA', 'Tutoria Matematica 3 Basico', 'Tutoria academica para Matematica de 3 Basico');
 
-/* ============================================================
-   APOYOS TRANSVERSALES
-   ============================================================ */
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6032, 5, 'MATERIAL_EDUCATIVO', 'Material Matematica 3 Basico', 'Material complementario para Matematica de 3 Basico');
 
-INSERT INTO APOYO_EDUCATIVO
-    (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES
-    (6021, NULL, 'MENTORIA',
-     'Programa de Mentoria',
-     'Acompanamiento y orientacion para estudiantes con bajo apoyo en el hogar');
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6033, 6, 'TUTORIA', 'Tutoria Lenguaje 3 Basico', 'Tutoria academica para Lenguaje de 3 Basico');
 
-INSERT INTO APOYO_EDUCATIVO
-    (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES
-    (6022, NULL, 'APOYO_TECNOLOGICO',
-     'Apoyo Tecnologico Temporal',
-     'Prestamo temporal de dispositivo y/o acceso a conectividad segun la necesidad del estudiante');
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6034, 6, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 3 Basico', 'Material complementario para Lenguaje de 3 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6035, 7, 'TUTORIA', 'Tutoria Matematica 4 Basico', 'Tutoria academica para Matematica de 4 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6036, 7, 'MATERIAL_EDUCATIVO', 'Material Matematica 4 Basico', 'Material complementario para Matematica de 4 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6037, 8, 'TUTORIA', 'Tutoria Lenguaje 4 Basico', 'Tutoria academica para Lenguaje de 4 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6038, 8, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 4 Basico', 'Material complementario para Lenguaje de 4 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6039, 9, 'TUTORIA', 'Tutoria Matematica 5 Basico', 'Tutoria academica para Matematica de 5 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6040, 9, 'MATERIAL_EDUCATIVO', 'Material Matematica 5 Basico', 'Material complementario para Matematica de 5 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6041, 10, 'TUTORIA', 'Tutoria Lenguaje 5 Basico', 'Tutoria academica para Lenguaje de 5 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6042, 10, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 5 Basico', 'Material complementario para Lenguaje de 5 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6043, 21, 'TUTORIA', 'Tutoria Matematica 3 Medio', 'Tutoria academica para Matematica de 3 Medio');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6044, 21, 'MATERIAL_EDUCATIVO', 'Material Matematica 3 Medio', 'Material complementario para Matematica de 3 Medio');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6045, 22, 'TUTORIA', 'Tutoria Lenguaje 3 Medio', 'Tutoria academica para Lenguaje de 3 Medio');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6046, 22, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 3 Medio', 'Material complementario para Lenguaje de 3 Medio');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6047, 23, 'TUTORIA', 'Tutoria Matematica 4 Medio', 'Tutoria academica para Matematica de 4 Medio');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6048, 23, 'MATERIAL_EDUCATIVO', 'Material Matematica 4 Medio', 'Material complementario para Matematica de 4 Medio');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6049, 24, 'TUTORIA', 'Tutoria Lenguaje 4 Medio', 'Tutoria academica para Lenguaje de 4 Medio');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6050, 24, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 4 Medio', 'Material complementario para Lenguaje de 4 Medio');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6051, 25, 'TUTORIA', 'Tutoria Historia 1 Basico', 'Tutoria academica para Historia de 1 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6052, 25, 'MATERIAL_EDUCATIVO', 'Material Historia 1 Basico', 'Material complementario para Historia de 1 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6053, 26, 'TUTORIA', 'Tutoria Historia 2 Basico', 'Tutoria academica para Historia de 2 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6054, 26, 'MATERIAL_EDUCATIVO', 'Material Historia 2 Basico', 'Material complementario para Historia de 2 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6055, 27, 'TUTORIA', 'Tutoria Historia 3 Basico', 'Tutoria academica para Historia de 3 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6056, 27, 'MATERIAL_EDUCATIVO', 'Material Historia 3 Basico', 'Material complementario para Historia de 3 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6057, 28, 'TUTORIA', 'Tutoria Historia 4 Basico', 'Tutoria academica para Historia de 4 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6058, 28, 'MATERIAL_EDUCATIVO', 'Material Historia 4 Basico', 'Material complementario para Historia de 4 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6059, 29, 'TUTORIA', 'Tutoria Historia 5 Basico', 'Tutoria academica para Historia de 5 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6060, 29, 'MATERIAL_EDUCATIVO', 'Material Historia 5 Basico', 'Material complementario para Historia de 5 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6061, 30, 'TUTORIA', 'Tutoria Historia 6 Basico', 'Tutoria academica para Historia de 6 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6062, 30, 'MATERIAL_EDUCATIVO', 'Material Historia 6 Basico', 'Material complementario para Historia de 6 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6063, 31, 'TUTORIA', 'Tutoria Historia 7 Basico', 'Tutoria academica para Historia de 7 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6064, 31, 'MATERIAL_EDUCATIVO', 'Material Historia 7 Basico', 'Material complementario para Historia de 7 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6065, 32, 'TUTORIA', 'Tutoria Historia 8 Basico', 'Tutoria academica para Historia de 8 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6066, 32, 'MATERIAL_EDUCATIVO', 'Material Historia 8 Basico', 'Material complementario para Historia de 8 Basico');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6067, 33, 'TUTORIA', 'Tutoria Historia 1 Medio', 'Tutoria academica para Historia de 1 Medio');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6068, 33, 'MATERIAL_EDUCATIVO', 'Material Historia 1 Medio', 'Material complementario para Historia de 1 Medio');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6069, 34, 'TUTORIA', 'Tutoria Historia 2 Medio', 'Tutoria academica para Historia de 2 Medio');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6070, 34, 'MATERIAL_EDUCATIVO', 'Material Historia 2 Medio', 'Material complementario para Historia de 2 Medio');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6071, 35, 'TUTORIA', 'Tutoria Historia 3 Medio', 'Tutoria academica para Historia de 3 Medio');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6072, 35, 'MATERIAL_EDUCATIVO', 'Material Historia 3 Medio', 'Material complementario para Historia de 3 Medio');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6073, 36, 'TUTORIA', 'Tutoria Historia 4 Medio', 'Tutoria academica para Historia de 4 Medio');
+
+INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
+VALUES (6074, 36, 'MATERIAL_EDUCATIVO', 'Material Historia 4 Medio', 'Material complementario para Historia de 4 Medio');
 
 /* ============================================================
    INSERTS - ASIGNACION_APOYO
