@@ -4,8 +4,8 @@
 #let institucion = [Duoc UC]
 #let carrera = [Ingeniería en Informática]
 #let asignatura = [Taller de Base de Datos]
-#let titulo-informe = [Diseño y Procesamiento de una Base de Datos para Apoyo Educativo]
-#let evaluacion = [Evaluación Parcial N.º 1]
+#let titulo-informe = [Desarrollo de Objetos PL/SQL para una Plataforma de Apoyo Educativo]
+#let evaluacion = [Evaluación Parcial N.º 2]
 #let caso-estudio = [Plataforma de Apoyo Educativo para Estudiantes de Escuelas Públicas]
 #let integrantes = [
   Armando Alejandro Valenzuela Alarcón \
@@ -14,7 +14,7 @@
   Franco Sebastián Evensen Molina
 ]
 #let profesor = [Aldo Alberto Martínez Órdenes]
-#let fecha = [21 de septiembre de 2026]
+#let fecha = [Octubre de 2026]
 
 #set page(numbering: none)
 #portada(
@@ -37,12 +37,10 @@
 
 #cuerpo-principal[
   #include "secciones/01-introduccion.typ"
-  #include "secciones/02-contexto-y-datos.typ"
-  #include "secciones/03-tipos-compuestos.typ"
-  #include "secciones/04-cursores.typ"
-  #include "secciones/05-excepciones.typ"
-  #include "secciones/06-unidades-almacenadas.typ"
-  #include "secciones/07-conclusion.typ"
+  #include "secciones/02-funciones-y-procedimientos.typ"
+  #include "secciones/03-packages.typ"
+  #include "secciones/04-triggers.typ"
+  #include "secciones/05-conclusion.typ"
 ]
 
 #pagebreak()
