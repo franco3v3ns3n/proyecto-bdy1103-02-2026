@@ -252,6 +252,12 @@ CREATE TABLE APOYO_EDUCATIVO (
                 )
                 AND id_asignatura IS NULL
             )
+        ),
+
+    CONSTRAINT uq_apoyo_asignatura_tipo
+        UNIQUE (
+            id_asignatura,
+            tipo_apoyo
         )
 );
 
