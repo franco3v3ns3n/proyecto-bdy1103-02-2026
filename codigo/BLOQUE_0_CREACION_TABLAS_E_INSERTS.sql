@@ -8375,126 +8375,2102 @@ VALUES (6097, 2360, 36, 2, 5.5);
    INSERTS - DIAGNOSTICO_ESTUDIANTE
    ============================================================ */
 
-/* Amina */
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5034, 2018, 1, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5035, 2018, 2, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5036, 2019, 1, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5037, 2019, 2, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5038, 2020, 1, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5039, 2020, 2, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5040, 2021, 1, 'MEDIO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5041, 2021, 2, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5042, 2022, 1, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5043, 2022, 2, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5044, 2023, 1, 'BAJO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5045, 2023, 2, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5046, 2024, 1, 'BAJO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5047, 2024, 2, 'BAJO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5048, 2025, 1, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5049, 2025, 2, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5050, 2026, 1, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5051, 2026, 2, 'ALTO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5052, 2027, 1, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5053, 2027, 2, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5054, 2028, 1, 'ALTO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5055, 2028, 2, 'ALTO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5056, 2029, 1, 'ALTO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5057, 2029, 2, 'ALTO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5058, 2030, 1, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5059, 2030, 2, 'BAJO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5060, 2031, 1, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5061, 2031, 2, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5062, 2032, 1, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5063, 2032, 2, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5064, 2033, 1, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5065, 2033, 2, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5066, 2034, 1, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5067, 2034, 2, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5068, 2035, 1, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5069, 2035, 2, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5070, 2036, 1, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5071, 2036, 2, 'MEDIO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5072, 2037, 1, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5073, 2037, 2, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5074, 2039, 1, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5075, 2039, 2, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5076, 2040, 1, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5077, 2040, 2, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5078, 2041, 1, 'BAJO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5079, 2041, 2, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5080, 2042, 1, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5081, 2042, 2, 'MEDIO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5082, 2043, 1, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5083, 2043, 2, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5084, 2044, 1, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5085, 2044, 2, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5086, 2045, 1, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5087, 2045, 2, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5088, 2046, 1, 'BAJO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5089, 2046, 2, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5090, 2047, 1, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5091, 2047, 2, 'ALTO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5092, 2048, 1, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5093, 2048, 2, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5094, 2049, 1, 'ALTO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5095, 2049, 2, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5096, 2050, 1, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5097, 2050, 2, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5098, 2051, 1, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5099, 2051, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5100, 2052, 1, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5101, 2052, 2, 'BAJO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5102, 2053, 1, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5103, 2053, 2, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5104, 2054, 1, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5105, 2054, 2, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5106, 2055, 1, 'ALTO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5107, 2055, 2, 'ALTO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5108, 2056, 1, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5109, 2056, 2, 'BAJO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5110, 2057, 1, 'ALTO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5111, 2057, 2, 'ALTO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5112, 2058, 1, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5113, 2058, 2, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5114, 2059, 1, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5115, 2059, 2, 'MEDIO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5116, 2060, 1, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5117, 2060, 2, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5118, 2061, 1, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5119, 2061, 2, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5120, 2062, 1, 'ALTO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5121, 2062, 2, 'ALTO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5122, 2063, 1, 'MEDIO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5123, 2063, 2, 'MEDIO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5124, 2064, 1, 'BAJO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5125, 2064, 2, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5126, 2065, 1, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5127, 2065, 2, 'ALTO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5128, 2066, 1, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5129, 2066, 2, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5130, 2067, 1, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5131, 2067, 2, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5132, 2068, 1, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5133, 2068, 2, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5134, 2069, 1, 'MEDIO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5135, 2069, 2, 'MEDIO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5136, 2070, 1, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5137, 2070, 2, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5138, 2071, 1, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5139, 2071, 2, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5140, 2072, 1, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5141, 2072, 2, 'MEDIO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5142, 2073, 1, 'MEDIO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5143, 2073, 2, 'MEDIO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5144, 2074, 1, 'MEDIO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5145, 2074, 2, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5146, 2075, 1, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5147, 2075, 2, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5148, 2076, 1, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5149, 2076, 2, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5150, 2077, 1, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5151, 2077, 2, 'MEDIO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5152, 2079, 1, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5153, 2079, 2, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5154, 2080, 1, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5155, 2080, 2, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5156, 2081, 1, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5157, 2081, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5158, 2082, 1, 'MEDIO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5159, 2082, 2, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5160, 2083, 1, 'BAJO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5161, 2083, 2, 'BAJO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5162, 2084, 1, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5163, 2084, 2, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5164, 2085, 1, 'BAJO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5165, 2085, 2, 'BAJO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5166, 2086, 1, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5167, 2086, 2, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5168, 2087, 1, 'ALTO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5169, 2087, 2, 'ALTO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5170, 2088, 1, 'ALTO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5171, 2088, 2, 'ALTO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5172, 2089, 1, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5173, 2089, 2, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5174, 2090, 1, 'BAJO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5175, 2090, 2, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5176, 2091, 1, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5177, 2091, 2, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5178, 2092, 1, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5179, 2092, 2, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
 VALUES (5001, 2001, 1, 'BAJO', 'BAJO', 'BAJO');
 
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
 VALUES (5002, 2001, 2, 'MEDIO', 'BAJO', 'MEDIO');
 
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
-VALUES (5003, 2002, 1, 'MEDIO', 'BAJO', 'MEDIO');
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5180, 2093, 1, 'MEDIO', 'BAJO', 'ALTO');
 
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
-VALUES (5004, 2002, 2, 'MEDIO', 'BAJO', 'ALTO');
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5181, 2093, 2, 'MEDIO', 'BAJO', 'ALTO');
 
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5182, 2094, 1, 'BAJO', 'ALTO', 'ALTO');
 
-/* Daniel */
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5183, 2094, 2, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5184, 2095, 1, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5185, 2095, 2, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5186, 2096, 1, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5187, 2096, 2, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5188, 2097, 1, 'BAJO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5189, 2097, 2, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5190, 2098, 1, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5191, 2098, 2, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5192, 2099, 1, 'BAJO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5193, 2099, 2, 'BAJO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5194, 2100, 1, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5195, 2100, 2, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5196, 2101, 1, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5197, 2101, 2, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5198, 2102, 1, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5199, 2102, 2, 'BAJO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5200, 2103, 1, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5201, 2103, 2, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5202, 2104, 1, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5203, 2104, 2, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5204, 2105, 1, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5205, 2105, 2, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5206, 2106, 1, 'BAJO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5207, 2106, 2, 'BAJO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
 VALUES (5005, 2003, 1, 'ALTO', 'ALTO', 'ALTO');
 
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
 VALUES (5006, 2003, 2, 'ALTO', 'ALTO', 'ALTO');
 
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
-VALUES (5007, 2004, 1, 'ALTO', 'ALTO', 'ALTO');
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5208, 2108, 1, 'ALTO', 'BAJO', 'MEDIO');
 
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
-VALUES (5008, 2004, 2, 'ALTO', 'ALTO', 'ALTO');
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5209, 2108, 2, 'ALTO', 'BAJO', 'MEDIO');
 
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5210, 2109, 1, 'ALTO', 'BAJO', 'ALTO');
 
-/* Mariam */
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
-VALUES (5009, 2005, 1, 'BAJO', 'MEDIO', 'MEDIO');
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5211, 2109, 2, 'ALTO', 'BAJO', 'ALTO');
 
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
-VALUES (5010, 2005, 2, 'BAJO', 'MEDIO', 'MEDIO');
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5212, 2110, 1, 'ALTO', 'BAJO', 'BAJO');
 
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
-VALUES (5011, 2006, 1, 'BAJO', 'BAJO', 'MEDIO');
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5213, 2110, 2, 'ALTO', 'BAJO', 'MEDIO');
 
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
-VALUES (5012, 2006, 2, 'MEDIO', 'BAJO', 'MEDIO');
-
-
-/* Samuel */
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
 VALUES (5013, 2007, 1, 'BAJO', 'BAJO', 'BAJO');
 
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
 VALUES (5014, 2007, 2, 'BAJO', 'BAJO', 'BAJO');
 
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
-VALUES (5015, 2008, 1, 'MEDIO', 'BAJO', 'MEDIO');
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5214, 2111, 1, 'BAJO', 'MEDIO', 'MEDIO');
 
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
-VALUES (5016, 2008, 2, 'MEDIO', 'BAJO', 'MEDIO');
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5215, 2111, 2, 'BAJO', 'MEDIO', 'MEDIO');
 
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5216, 2112, 1, 'BAJO', 'ALTO', 'ALTO');
 
-/* Grace */
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5217, 2112, 2, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5218, 2113, 1, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5219, 2113, 2, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5220, 2114, 1, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5221, 2114, 2, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5222, 2115, 1, 'ALTO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5223, 2115, 2, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5224, 2116, 1, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5225, 2116, 2, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5226, 2117, 1, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5227, 2117, 2, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5228, 2118, 1, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5229, 2118, 2, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5230, 2119, 1, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5231, 2119, 2, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
 VALUES (5017, 2009, 1, 'ALTO', 'MEDIO', 'ALTO');
 
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
 VALUES (5018, 2009, 2, 'ALTO', 'MEDIO', 'ALTO');
 
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
-VALUES (5019, 2010, 1, 'ALTO', 'MEDIO', 'ALTO');
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5232, 2120, 1, 'MEDIO', 'BAJO', 'ALTO');
 
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
-VALUES (5020, 2010, 2, 'ALTO', 'MEDIO', 'ALTO');
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5233, 2120, 2, 'MEDIO', 'BAJO', 'ALTO');
 
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5234, 2121, 1, 'MEDIO', 'BAJO', 'BAJO');
 
-/* Kwame */
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5235, 2121, 2, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5236, 2122, 1, 'BAJO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5237, 2122, 2, 'BAJO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5238, 2123, 1, 'BAJO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5239, 2123, 2, 'BAJO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5240, 2124, 1, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5241, 2124, 2, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5009, 2005, 1, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5010, 2005, 2, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5242, 2125, 1, 'BAJO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5243, 2125, 2, 'BAJO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5244, 2126, 1, 'MEDIO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5245, 2126, 2, 'BAJO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5246, 2127, 1, 'ALTO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5247, 2127, 2, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5248, 2128, 1, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5249, 2128, 2, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5250, 2129, 1, 'ALTO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5251, 2129, 2, 'ALTO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5252, 2130, 1, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5253, 2130, 2, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5254, 2131, 1, 'BAJO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5255, 2131, 2, 'BAJO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5256, 2132, 1, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5257, 2132, 2, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5258, 2133, 1, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5259, 2133, 2, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5260, 2134, 1, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5261, 2134, 2, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5262, 2135, 1, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5263, 2135, 2, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5264, 2136, 1, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5265, 2136, 2, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5266, 2137, 1, 'ALTO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5267, 2137, 2, 'ALTO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5268, 2139, 1, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5269, 2139, 2, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5270, 2140, 1, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5271, 2140, 2, 'BAJO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5272, 2141, 1, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5273, 2141, 2, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5274, 2142, 1, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5275, 2142, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
 VALUES (5021, 2011, 1, 'MEDIO', 'BAJO', 'MEDIO');
 
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
 VALUES (5022, 2011, 2, 'MEDIO', 'BAJO', 'MEDIO');
 
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
-VALUES (5023, 2012, 1, 'MEDIO', 'BAJO', 'BAJO');
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5276, 2143, 1, 'ALTO', 'MEDIO', 'MEDIO');
 
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
-VALUES (5024, 2012, 2, 'MEDIO', 'BAJO', 'MEDIO');
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5277, 2143, 2, 'ALTO', 'MEDIO', 'MEDIO');
 
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5278, 2144, 1, 'ALTO', 'MEDIO', 'ALTO');
 
-/* Fatima */
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5279, 2144, 2, 'ALTO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5280, 2145, 1, 'ALTO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5281, 2145, 2, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5282, 2146, 1, 'BAJO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5283, 2146, 2, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5284, 2147, 1, 'BAJO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5285, 2147, 2, 'BAJO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5286, 2148, 1, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5287, 2148, 2, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5288, 2149, 1, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5289, 2149, 2, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5290, 2150, 1, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5291, 2150, 2, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5292, 2151, 1, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5293, 2151, 2, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5294, 2152, 1, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5295, 2152, 2, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5296, 2153, 1, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5297, 2153, 2, 'BAJO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5298, 2154, 1, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5299, 2154, 2, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5300, 2155, 1, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5301, 2155, 2, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5302, 2156, 1, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5303, 2156, 2, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5304, 2158, 1, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5305, 2158, 2, 'MEDIO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5306, 2159, 1, 'MEDIO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5307, 2159, 2, 'MEDIO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5308, 2160, 1, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5309, 2160, 2, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5310, 2161, 1, 'MEDIO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5311, 2161, 2, 'BAJO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5312, 2162, 1, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5313, 2162, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5314, 2163, 1, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5315, 2163, 2, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5316, 2164, 1, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5317, 2164, 2, 'ALTO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5318, 2165, 1, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5319, 2165, 2, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5320, 2166, 1, 'ALTO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5321, 2166, 2, 'ALTO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5322, 2167, 1, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5323, 2167, 2, 'BAJO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5324, 2168, 1, 'BAJO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5325, 2168, 2, 'BAJO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5326, 2169, 1, 'MEDIO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5327, 2169, 2, 'MEDIO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5328, 2170, 1, 'BAJO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5329, 2170, 2, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5330, 2171, 1, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5331, 2171, 2, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5332, 2172, 1, 'ALTO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5333, 2172, 2, 'ALTO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5334, 2173, 1, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5335, 2173, 2, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5336, 2174, 1, 'BAJO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5337, 2174, 2, 'MEDIO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5338, 2175, 1, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5339, 2175, 2, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5340, 2176, 1, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5341, 2176, 2, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5342, 2177, 1, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5343, 2177, 2, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5344, 2178, 1, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5345, 2178, 2, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5346, 2179, 1, 'BAJO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5347, 2179, 2, 'BAJO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5348, 2180, 1, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5349, 2180, 2, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5350, 2181, 1, 'MEDIO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5351, 2181, 2, 'MEDIO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5352, 2182, 1, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5353, 2182, 2, 'BAJO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5354, 2183, 1, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5355, 2183, 2, 'MEDIO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5356, 2184, 1, 'BAJO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5357, 2184, 2, 'BAJO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5358, 2185, 1, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5359, 2185, 2, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5360, 2186, 1, 'ALTO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5361, 2186, 2, 'ALTO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
 VALUES (5025, 2013, 1, 'ALTO', 'MEDIO', 'ALTO');
 
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
 VALUES (5026, 2013, 2, 'ALTO', 'MEDIO', 'ALTO');
 
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5362, 2187, 1, 'ALTO', 'ALTO', 'BAJO');
 
-/* Joseph: solo existe diagnostico del primer semestre */
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
-VALUES (5027, 2014, 1, 'BAJO', 'BAJO', 'BAJO');
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5363, 2187, 2, 'ALTO', 'ALTO', 'BAJO');
 
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5364, 2188, 1, 'ALTO', 'ALTO', 'MEDIO');
 
-/* Esther:
-   posee bajo apoyo en el hogar y bajo acceso a recursos,
-   pero una situacion socioeconomica alta. */
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
-VALUES (5028, 2015, 1, 'BAJO', 'ALTO', 'BAJO');
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5365, 2188, 2, 'MEDIO', 'ALTO', 'MEDIO');
 
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
-VALUES (5029, 2015, 2, 'MEDIO', 'ALTO', 'MEDIO');
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5366, 2189, 1, 'BAJO', 'MEDIO', 'BAJO');
 
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5367, 2189, 2, 'BAJO', 'MEDIO', 'MEDIO');
 
-/* Nia - 3 Basico - 2026 */
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5368, 2190, 1, 'BAJO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5369, 2190, 2, 'BAJO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5370, 2191, 1, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5371, 2191, 2, 'ALTO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5372, 2192, 1, 'MEDIO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5373, 2192, 2, 'MEDIO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5374, 2193, 1, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5375, 2193, 2, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5376, 2194, 1, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5377, 2194, 2, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5378, 2195, 1, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5379, 2195, 2, 'BAJO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5380, 2196, 1, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5381, 2196, 2, 'MEDIO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5382, 2197, 1, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5383, 2197, 2, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5384, 2198, 1, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5385, 2198, 2, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5386, 2199, 1, 'BAJO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5387, 2199, 2, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5388, 2200, 1, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5389, 2200, 2, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5390, 2201, 1, 'MEDIO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5391, 2201, 2, 'MEDIO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5392, 2202, 1, 'BAJO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5393, 2202, 2, 'BAJO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5394, 2203, 1, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5395, 2203, 2, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5396, 2204, 1, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5397, 2204, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5398, 2205, 1, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5399, 2205, 2, 'MEDIO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5400, 2207, 1, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5401, 2207, 2, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5402, 2208, 1, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5403, 2208, 2, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5404, 2209, 1, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5405, 2209, 2, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5406, 2210, 1, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5407, 2210, 2, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5408, 2206, 1, 'ALTO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5409, 2206, 2, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5410, 2211, 1, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5411, 2211, 2, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5412, 2212, 1, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5413, 2212, 2, 'BAJO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5414, 2213, 1, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5415, 2213, 2, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5416, 2214, 1, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5417, 2214, 2, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5418, 2215, 1, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5419, 2215, 2, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5420, 2217, 1, 'MEDIO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5421, 2217, 2, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5422, 2218, 1, 'BAJO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5423, 2218, 2, 'BAJO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5424, 2219, 1, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5425, 2219, 2, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5426, 2220, 1, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5427, 2220, 2, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5428, 2221, 1, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5429, 2222, 1, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5430, 2222, 2, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5431, 2223, 1, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5432, 2223, 2, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5433, 2224, 1, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5434, 2224, 2, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5435, 2225, 1, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5436, 2225, 2, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
 VALUES (5030, 2016, 1, 'MEDIO', 'MEDIO', 'ALTO');
 
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
 VALUES (5031, 2016, 2, 'ALTO', 'MEDIO', 'ALTO');
 
-/* Ibrahim - 3 Medio - 2026 */
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5437, 2227, 1, 'MEDIO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5438, 2227, 2, 'MEDIO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5439, 2228, 1, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5440, 2228, 2, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5441, 2229, 1, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5442, 2229, 2, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5443, 2226, 1, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5444, 2226, 2, 'ALTO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5445, 2230, 1, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5446, 2230, 2, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5447, 2231, 1, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5448, 2231, 2, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5449, 2232, 1, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5450, 2232, 2, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5451, 2233, 1, 'ALTO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5452, 2233, 2, 'ALTO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5453, 2234, 1, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5454, 2234, 2, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5455, 2250, 1, 'MEDIO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5456, 2250, 2, 'BAJO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5457, 2235, 1, 'MEDIO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5458, 2235, 2, 'MEDIO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5459, 2236, 1, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5460, 2236, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5461, 2237, 1, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5462, 2237, 2, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5463, 2238, 1, 'BAJO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5464, 2238, 2, 'BAJO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5465, 2239, 1, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5466, 2239, 2, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5467, 2240, 1, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5468, 2240, 2, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5469, 2241, 1, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5470, 2241, 2, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5471, 2242, 1, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5472, 2242, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5473, 2243, 1, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5474, 2243, 2, 'BAJO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5475, 2244, 1, 'ALTO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5476, 2244, 2, 'ALTO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5477, 2245, 1, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5478, 2245, 2, 'MEDIO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5479, 2246, 1, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5480, 2246, 2, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5481, 2247, 1, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5482, 2247, 2, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5483, 2248, 1, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5484, 2248, 2, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5485, 2249, 1, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5486, 2249, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5487, 2260, 1, 'ALTO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5488, 2260, 2, 'ALTO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5489, 2251, 1, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5490, 2251, 2, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5491, 2252, 1, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5492, 2252, 2, 'ALTO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5493, 2253, 1, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5494, 2253, 2, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5495, 2254, 1, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5496, 2254, 2, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5497, 2256, 1, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5498, 2256, 2, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5499, 2257, 1, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5500, 2257, 2, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5501, 2258, 1, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5502, 2258, 2, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5503, 2259, 1, 'MEDIO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5504, 2259, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5505, 2261, 1, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5506, 2261, 2, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5507, 2262, 1, 'ALTO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5508, 2262, 2, 'ALTO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5509, 2263, 1, 'BAJO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5510, 2263, 2, 'BAJO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5511, 2264, 1, 'ALTO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5512, 2264, 2, 'ALTO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5513, 2265, 1, 'MEDIO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5514, 2265, 2, 'ALTO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5515, 2266, 1, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5516, 2266, 2, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5517, 2267, 1, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5518, 2267, 2, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5519, 2268, 1, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5520, 2268, 2, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5521, 2269, 1, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5522, 2269, 2, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5523, 2284, 1, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5524, 2284, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5525, 2270, 1, 'BAJO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5526, 2270, 2, 'BAJO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5527, 2271, 1, 'BAJO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5528, 2271, 2, 'BAJO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5529, 2272, 1, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5530, 2272, 2, 'BAJO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5531, 2273, 1, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5532, 2273, 2, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5533, 2274, 1, 'ALTO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5534, 2274, 2, 'ALTO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5535, 2275, 1, 'ALTO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5536, 2275, 2, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5537, 2276, 1, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5538, 2276, 2, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5539, 2277, 1, 'BAJO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5540, 2277, 2, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5541, 2278, 1, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5542, 2278, 2, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5543, 2279, 1, 'ALTO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5544, 2279, 2, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5003, 2002, 1, 'MEDIO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5004, 2002, 2, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5545, 2281, 1, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5546, 2281, 2, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5547, 2282, 1, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5548, 2282, 2, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5549, 2283, 1, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5550, 2283, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5015, 2008, 1, 'MEDIO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5016, 2008, 2, 'MEDIO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5551, 2285, 1, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5552, 2285, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5553, 2286, 1, 'BAJO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5554, 2286, 2, 'BAJO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5555, 2287, 1, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5556, 2287, 2, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5557, 2288, 1, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5558, 2288, 2, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5559, 2289, 1, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5560, 2289, 2, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5561, 2290, 1, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5562, 2290, 2, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5563, 2291, 1, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5564, 2291, 2, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5565, 2292, 1, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5566, 2292, 2, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5567, 2293, 1, 'BAJO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5568, 2293, 2, 'BAJO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5007, 2004, 1, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5008, 2004, 2, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5028, 2015, 1, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5029, 2015, 2, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5569, 2295, 1, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5570, 2295, 2, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5571, 2296, 1, 'MEDIO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5572, 2296, 2, 'MEDIO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5573, 2297, 1, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5574, 2297, 2, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5575, 2298, 1, 'BAJO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5576, 2298, 2, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5577, 2299, 1, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5578, 2299, 2, 'ALTO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5579, 2300, 1, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5580, 2300, 2, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5581, 2301, 1, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5582, 2301, 2, 'BAJO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5583, 2294, 1, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5584, 2294, 2, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5585, 2302, 1, 'MEDIO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5586, 2302, 2, 'MEDIO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5587, 2303, 1, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5588, 2303, 2, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5589, 2304, 1, 'MEDIO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5590, 2304, 2, 'MEDIO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5591, 2305, 1, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5592, 2305, 2, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5593, 2306, 1, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5594, 2306, 2, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5595, 2307, 1, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5596, 2307, 2, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5597, 2308, 1, 'BAJO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5598, 2308, 2, 'BAJO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5599, 2309, 1, 'BAJO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5600, 2309, 2, 'BAJO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5601, 2310, 1, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5602, 2310, 2, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5011, 2006, 1, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5012, 2006, 2, 'MEDIO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5027, 2014, 1, 'BAJO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5603, 2311, 1, 'BAJO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5604, 2311, 2, 'BAJO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5605, 2312, 1, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5606, 2312, 2, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5607, 2313, 1, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5608, 2313, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5019, 2010, 1, 'ALTO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5020, 2010, 2, 'ALTO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5609, 2314, 1, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5610, 2315, 1, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5611, 2315, 2, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5612, 2316, 1, 'BAJO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5613, 2316, 2, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5614, 2317, 1, 'MEDIO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5615, 2317, 2, 'MEDIO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5616, 2318, 1, 'MEDIO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5617, 2318, 2, 'BAJO', 'BAJO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5618, 2319, 1, 'BAJO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5619, 2319, 2, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5620, 2320, 1, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5621, 2320, 2, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5622, 2321, 1, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5623, 2321, 2, 'ALTO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5624, 2322, 1, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5625, 2322, 2, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5626, 2323, 1, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5627, 2323, 2, 'BAJO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5628, 2324, 1, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5629, 2324, 2, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5630, 2325, 1, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5631, 2325, 2, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5632, 2326, 1, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5633, 2326, 2, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5634, 2327, 1, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5635, 2327, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5023, 2012, 1, 'MEDIO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5024, 2012, 2, 'MEDIO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5636, 2343, 1, 'MEDIO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5637, 2343, 2, 'MEDIO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5638, 2328, 1, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5639, 2328, 2, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5640, 2329, 1, 'ALTO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5641, 2329, 2, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5642, 2330, 1, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5643, 2330, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5644, 2331, 1, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5645, 2331, 2, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5646, 2332, 1, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5647, 2332, 2, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5648, 2333, 1, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5649, 2333, 2, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5650, 2334, 1, 'MEDIO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5651, 2334, 2, 'MEDIO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5652, 2335, 1, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5653, 2335, 2, 'BAJO', 'ALTO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5654, 2336, 1, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5655, 2336, 2, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5656, 2337, 1, 'MEDIO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5657, 2337, 2, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5658, 2338, 1, 'BAJO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5659, 2338, 2, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5660, 2339, 1, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5661, 2339, 2, 'BAJO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5662, 2340, 1, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5663, 2340, 2, 'ALTO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5664, 2341, 1, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5665, 2341, 2, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
 VALUES (5032, 2017, 1, 'MEDIO', 'MEDIO', 'ALTO');
 
-INSERT INTO DIAGNOSTICO_ESTUDIANTE
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
 VALUES (5033, 2017, 2, 'MEDIO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5666, 2342, 1, 'MEDIO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5667, 2342, 2, 'MEDIO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5668, 2344, 1, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5669, 2344, 2, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5670, 2345, 1, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5671, 2345, 2, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5672, 2351, 1, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5673, 2351, 2, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5674, 2346, 1, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5675, 2346, 2, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5676, 2347, 1, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5677, 2347, 2, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5678, 2348, 1, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5679, 2348, 2, 'ALTO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5680, 2349, 1, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5681, 2349, 2, 'MEDIO', 'MEDIO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5682, 2350, 1, 'MEDIO', 'ALTO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5683, 2350, 2, 'BAJO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5684, 2352, 1, 'BAJO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5685, 2352, 2, 'BAJO', 'MEDIO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5686, 2353, 1, 'MEDIO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5687, 2353, 2, 'MEDIO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5688, 2354, 1, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5689, 2354, 2, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5690, 2355, 1, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5691, 2355, 2, 'ALTO', 'BAJO', 'BAJO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5692, 2357, 1, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5693, 2357, 2, 'ALTO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5694, 2358, 1, 'MEDIO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5695, 2358, 2, 'MEDIO', 'BAJO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5696, 2359, 1, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5697, 2359, 2, 'BAJO', 'MEDIO', 'MEDIO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5698, 2360, 1, 'MEDIO', 'ALTO', 'ALTO');
+
+INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
+VALUES (5699, 2360, 2, 'MEDIO', 'ALTO', 'ALTO');
 
 
 /* ============================================================
