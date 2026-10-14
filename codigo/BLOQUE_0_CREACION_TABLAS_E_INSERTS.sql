@@ -38,17 +38,7 @@ CREATE TABLE ESTUDIANTE (
     id_estudiante    NUMBER(8)      PRIMARY KEY,
     nombres          VARCHAR2(80)   NOT NULL,
     apellidos        VARCHAR2(80)   NOT NULL,
-    fecha_nacimiento DATE,
-    estado           VARCHAR2(15)   DEFAULT 'ACTIVO' NOT NULL,
-
-    CONSTRAINT ck_estudiante_estado
-        CHECK (
-            estado IN (
-                'ACTIVO',
-                'EGRESADO',
-                'RETIRADO'
-            )
-        )
+    fecha_nacimiento DATE
 );
 
 
@@ -332,590 +322,590 @@ VALUES (3, 'Escuela Publica Valle Verde');
    INSERTS - ESTUDIANTE
    ============================================================ */
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10001, 'Ayodele', 'Adeniran', DATE '2007-01-05', 'EGRESADO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10001, 'Ayodele', 'Adeniran', DATE '2007-01-05');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10002, 'Farai', 'Chigova', DATE '2007-01-29', 'EGRESADO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10002, 'Farai', 'Chigova', DATE '2007-01-29');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10003, 'Themba', 'Mthethwa', DATE '2007-02-20', 'EGRESADO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10003, 'Themba', 'Mthethwa', DATE '2007-02-20');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10004, 'Rehema', 'Mwakipesile', DATE '2007-03-16', 'EGRESADO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10004, 'Rehema', 'Mwakipesile', DATE '2007-03-16');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10005, 'Temitope', 'Balogun', DATE '2007-04-09', 'EGRESADO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10005, 'Temitope', 'Balogun', DATE '2007-04-09');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10006, 'Emeka', 'Umeh', DATE '2007-05-03', 'EGRESADO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10006, 'Emeka', 'Umeh', DATE '2007-05-03');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10007, 'Zodwa', 'Mhlongo', DATE '2007-05-27', 'EGRESADO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10007, 'Zodwa', 'Mhlongo', DATE '2007-05-27');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10008, 'Fatima', 'Traore', DATE '2007-06-19', 'EGRESADO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10008, 'Fatima', 'Traore', DATE '2007-06-19');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10009, 'Nolwazi', 'Zulu', DATE '2007-07-14', 'EGRESADO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10009, 'Nolwazi', 'Zulu', DATE '2007-07-14');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10010, 'Bukola', 'Akinola', DATE '2007-08-07', 'EGRESADO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10010, 'Bukola', 'Akinola', DATE '2007-08-07');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10011, 'Modupe', 'Salami', DATE '2007-08-31', 'EGRESADO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10011, 'Modupe', 'Salami', DATE '2007-08-31');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10012, 'Kalkidan', 'Hagos', DATE '2007-09-24', 'EGRESADO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10012, 'Kalkidan', 'Hagos', DATE '2007-09-24');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10013, 'Nnamdi', 'Madu', DATE '2007-10-18', 'EGRESADO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10013, 'Nnamdi', 'Madu', DATE '2007-10-18');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10014, 'Yonatan', 'Wolde', DATE '2007-11-11', 'EGRESADO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10014, 'Yonatan', 'Wolde', DATE '2007-11-11');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10015, 'Ato', 'Quartey', DATE '2007-12-05', 'EGRESADO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10015, 'Ato', 'Quartey', DATE '2007-12-05');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10016, 'Abebe', 'Desta', DATE '2008-01-05', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10016, 'Abebe', 'Desta', DATE '2008-01-05');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10017, 'Adjoa', 'Nyarko', DATE '2008-01-29', 'RETIRADO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10017, 'Adjoa', 'Nyarko', DATE '2008-01-29');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10018, 'Saba', 'Tesfaye', DATE '2008-02-20', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10018, 'Saba', 'Tesfaye', DATE '2008-02-20');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10019, 'Yaa', 'Opoku', DATE '2008-03-16', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10019, 'Yaa', 'Opoku', DATE '2008-03-16');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10020, 'Munashe', 'Mangwende', DATE '2008-04-09', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10020, 'Munashe', 'Mangwende', DATE '2008-04-09');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10021, 'Binta', 'Diarra', DATE '2008-05-03', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10021, 'Binta', 'Diarra', DATE '2008-05-03');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10022, 'Hamisi', 'Kimaro', DATE '2008-05-27', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10022, 'Hamisi', 'Kimaro', DATE '2008-05-27');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10023, 'Henok', 'Tekle', DATE '2008-07-02', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10023, 'Henok', 'Tekle', DATE '2008-07-02');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10024, 'Kelechi', 'Udeh', DATE '2008-07-26', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10024, 'Kelechi', 'Udeh', DATE '2008-07-26');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10025, 'Onyeka', 'Nwankwo', DATE '2008-08-19', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10025, 'Onyeka', 'Nwankwo', DATE '2008-08-19');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10026, 'Zuberi', 'Mrema', DATE '2008-09-12', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10026, 'Zuberi', 'Mrema', DATE '2008-09-12');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10027, 'Ngozi', 'Chukwu', DATE '2008-10-06', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10027, 'Ngozi', 'Chukwu', DATE '2008-10-06');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10028, 'Hamisi', 'Bakari', DATE '2008-10-30', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10028, 'Hamisi', 'Bakari', DATE '2008-10-30');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10029, 'Salim', 'Mussa', DATE '2008-11-23', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10029, 'Salim', 'Mussa', DATE '2008-11-23');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10030, 'Esi', 'Danso', DATE '2008-12-17', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10030, 'Esi', 'Danso', DATE '2008-12-17');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10031, 'Zuberi', 'Suleiman', DATE '2009-01-05', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10031, 'Zuberi', 'Suleiman', DATE '2009-01-05');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10032, 'Uche', 'Ekwueme', DATE '2009-01-29', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10032, 'Uche', 'Ekwueme', DATE '2009-01-29');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10033, 'Asha', 'Mhando', DATE '2009-02-20', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10033, 'Asha', 'Mhando', DATE '2009-02-20');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10034, 'Thandiwe', 'Tshabalala', DATE '2009-03-16', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10034, 'Thandiwe', 'Tshabalala', DATE '2009-03-16');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10035, 'Ibrahim', 'Sesay', DATE '2009-04-12', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10035, 'Ibrahim', 'Sesay', DATE '2009-04-12');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10036, 'Ibrahima', 'Diallo', DATE '2009-04-21', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10036, 'Ibrahima', 'Diallo', DATE '2009-04-21');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10037, 'Akosua', 'Acheampong', DATE '2009-05-15', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10037, 'Akosua', 'Acheampong', DATE '2009-05-15');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10038, 'Subira', 'Suleiman', DATE '2009-06-20', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10038, 'Subira', 'Suleiman', DATE '2009-06-20');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10039, 'Asha', 'Rashidi', DATE '2009-07-14', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10039, 'Asha', 'Rashidi', DATE '2009-07-14');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10040, 'Aminata', 'Fall', DATE '2009-08-07', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10040, 'Aminata', 'Fall', DATE '2009-08-07');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10041, 'Dawit', 'Haile', DATE '2009-08-31', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10041, 'Dawit', 'Haile', DATE '2009-08-31');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10042, 'Rahel', 'Ayele', DATE '2009-09-24', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10042, 'Rahel', 'Ayele', DATE '2009-09-24');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10043, 'Nnamdi', 'Okonkwo', DATE '2009-10-18', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10043, 'Nnamdi', 'Okonkwo', DATE '2009-10-18');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10044, 'Sekou', 'Traore', DATE '2009-11-11', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10044, 'Sekou', 'Traore', DATE '2009-11-11');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10045, 'Amani', 'Mrema', DATE '2009-12-05', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10045, 'Amani', 'Mrema', DATE '2009-12-05');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10046, 'Femi', 'Ajayi', DATE '2010-01-05', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10046, 'Femi', 'Ajayi', DATE '2010-01-05');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10047, 'Funmilayo', 'Falade', DATE '2010-01-29', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10047, 'Funmilayo', 'Falade', DATE '2010-01-29');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10048, 'Chinonso', 'Onoh', DATE '2010-02-08', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10048, 'Chinonso', 'Onoh', DATE '2010-02-08');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10049, 'Subira', 'Hamisi', DATE '2010-03-04', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10049, 'Subira', 'Hamisi', DATE '2010-03-04');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10050, 'Henok', 'Mekonnen', DATE '2010-03-28', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10050, 'Henok', 'Mekonnen', DATE '2010-03-28');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10051, 'Neema', 'Mwakyembe', DATE '2010-04-21', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10051, 'Neema', 'Mwakyembe', DATE '2010-04-21');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10052, 'Eden', 'Abraha', DATE '2010-05-15', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10052, 'Eden', 'Abraha', DATE '2010-05-15');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10053, 'Abena', 'Antwi', DATE '2010-07-02', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10053, 'Abena', 'Antwi', DATE '2010-07-02');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10054, 'Takudzwa', 'Chikore', DATE '2010-07-26', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10054, 'Takudzwa', 'Chikore', DATE '2010-07-26');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10055, 'Mandla', 'Cele', DATE '2010-08-19', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10055, 'Mandla', 'Cele', DATE '2010-08-19');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10056, 'Nahom', 'Alemu', DATE '2010-09-12', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10056, 'Nahom', 'Alemu', DATE '2010-09-12');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10057, 'Chiamaka', 'Nwosu', DATE '2010-10-06', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10057, 'Chiamaka', 'Nwosu', DATE '2010-10-06');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10058, 'Poku', 'Frimpong', DATE '2010-10-30', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10058, 'Poku', 'Frimpong', DATE '2010-10-30');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10059, 'Kwame', 'Boateng', DATE '2010-11-30', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10059, 'Kwame', 'Boateng', DATE '2010-11-30');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10060, 'Malaika', 'Kweka', DATE '2010-12-05', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10060, 'Malaika', 'Kweka', DATE '2010-12-05');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10061, 'Araba', 'Asante', DATE '2011-01-05', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10061, 'Araba', 'Asante', DATE '2011-01-05');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10062, 'Joseph', 'Okoro', DATE '2011-01-25', 'RETIRADO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10062, 'Joseph', 'Okoro', DATE '2011-01-25');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10063, 'Kehinde', 'Ojo', DATE '2011-02-20', 'RETIRADO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10063, 'Kehinde', 'Ojo', DATE '2011-02-20');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10064, 'Kelechi', 'Kalu', DATE '2011-03-16', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10064, 'Kelechi', 'Kalu', DATE '2011-03-16');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10065, 'Tapiwa', 'Mupfumi', DATE '2011-04-09', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10065, 'Tapiwa', 'Mupfumi', DATE '2011-04-09');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10066, 'Nuru', 'Mrema', DATE '2011-05-03', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10066, 'Nuru', 'Mrema', DATE '2011-05-03');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10067, 'Henok', 'Berhane', DATE '2011-05-27', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10067, 'Henok', 'Berhane', DATE '2011-05-27');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10068, 'Grace', 'Ndlovu', DATE '2011-07-08', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10068, 'Grace', 'Ndlovu', DATE '2011-07-08');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10069, 'Uche', 'Okonkwo', DATE '2011-07-26', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10069, 'Uche', 'Okonkwo', DATE '2011-07-26');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10070, 'Sena', 'Asante', DATE '2011-08-19', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10070, 'Sena', 'Asante', DATE '2011-08-19');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10071, 'Yared', 'Bekele', DATE '2011-09-12', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10071, 'Yared', 'Bekele', DATE '2011-09-12');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10072, 'Modupe', 'Akande', DATE '2011-10-06', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10072, 'Modupe', 'Akande', DATE '2011-10-06');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10073, 'Saida', 'Hamisi', DATE '2011-10-30', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10073, 'Saida', 'Hamisi', DATE '2011-10-30');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10074, 'Vimbai', 'Chiwenga', DATE '2011-11-23', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10074, 'Vimbai', 'Chiwenga', DATE '2011-11-23');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10075, 'Mariam', 'Diallo', DATE '2011-12-20', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10075, 'Mariam', 'Diallo', DATE '2011-12-20');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10076, 'Adaeze', 'Ibe', DATE '2012-01-05', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10076, 'Adaeze', 'Ibe', DATE '2012-01-05');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10077, 'Saida', 'Magesa', DATE '2012-01-29', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10077, 'Saida', 'Magesa', DATE '2012-01-29');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10078, 'Esther', 'Adebayo', DATE '2012-02-10', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10078, 'Esther', 'Adebayo', DATE '2012-02-10');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10079, 'Samuel', 'Kofi', DATE '2012-03-11', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10079, 'Samuel', 'Kofi', DATE '2012-03-11');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10080, 'Damilola', 'Ajayi', DATE '2012-03-16', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10080, 'Damilola', 'Ajayi', DATE '2012-03-16');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10081, 'Ikechukwu', 'Okonkwo', DATE '2012-04-09', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10081, 'Ikechukwu', 'Okonkwo', DATE '2012-04-09');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10082, 'Vimbai', 'Mutasa', DATE '2012-05-15', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10082, 'Vimbai', 'Mutasa', DATE '2012-05-15');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10083, 'Bahati', 'Hamisi', DATE '2012-06-20', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10083, 'Bahati', 'Hamisi', DATE '2012-06-20');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10084, 'Adama', 'Jallow', DATE '2012-07-14', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10084, 'Adama', 'Jallow', DATE '2012-07-14');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10085, 'Uzoma', 'Nwafor', DATE '2012-08-07', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10085, 'Uzoma', 'Nwafor', DATE '2012-08-07');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10086, 'Daniel', 'Mensah', DATE '2012-09-02', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10086, 'Daniel', 'Mensah', DATE '2012-09-02');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10087, 'Kofi', 'Sarpong', DATE '2012-09-24', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10087, 'Kofi', 'Sarpong', DATE '2012-09-24');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10088, 'Lwazi', 'Gumede', DATE '2012-10-18', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10088, 'Lwazi', 'Gumede', DATE '2012-10-18');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10089, 'Bahati', 'Mwakalinga', DATE '2012-11-11', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10089, 'Bahati', 'Mwakalinga', DATE '2012-11-11');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10090, 'Kobina', 'Badu', DATE '2012-12-05', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10090, 'Kobina', 'Badu', DATE '2012-12-05');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10091, 'Nkosazana', 'Mkhize', DATE '2013-01-05', 'RETIRADO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10091, 'Nkosazana', 'Mkhize', DATE '2013-01-05');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10092, 'Tanaka', 'Chikore', DATE '2013-01-29', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10092, 'Tanaka', 'Chikore', DATE '2013-01-29');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10093, 'Yaw', 'Badu', DATE '2013-02-20', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10093, 'Yaw', 'Badu', DATE '2013-02-20');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10094, 'Hamisi', 'Juma', DATE '2013-03-16', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10094, 'Hamisi', 'Juma', DATE '2013-03-16');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10095, 'Kwesi', 'Amankwah', DATE '2013-04-09', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10095, 'Kwesi', 'Amankwah', DATE '2013-04-09');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10096, 'Amina', 'Kamara', DATE '2013-05-14', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10096, 'Amina', 'Kamara', DATE '2013-05-14');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10097, 'Morenike', 'Ajayi', DATE '2013-05-15', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10097, 'Morenike', 'Ajayi', DATE '2013-05-15');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10098, 'Jabari', 'Mwakyembe', DATE '2013-06-20', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10098, 'Jabari', 'Mwakyembe', DATE '2013-06-20');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10099, 'Efua', 'Owusu', DATE '2013-07-14', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10099, 'Efua', 'Owusu', DATE '2013-07-14');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10100, 'Tapiwa', 'Matiza', DATE '2013-08-07', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10100, 'Tapiwa', 'Matiza', DATE '2013-08-07');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10101, 'Nahom', 'Yohannes', DATE '2013-08-31', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10101, 'Nahom', 'Yohannes', DATE '2013-08-31');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10102, 'Araba', 'Opoku', DATE '2013-09-24', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10102, 'Araba', 'Opoku', DATE '2013-09-24');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10103, 'Ato', 'Asante', DATE '2013-10-18', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10103, 'Ato', 'Asante', DATE '2013-10-18');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10104, 'Abena', 'Nyarko', DATE '2013-11-11', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10104, 'Abena', 'Nyarko', DATE '2013-11-11');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10105, 'Yaa', 'Appiah', DATE '2013-12-05', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10105, 'Yaa', 'Appiah', DATE '2013-12-05');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10106, 'Ato', 'Darko', DATE '2014-01-05', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10106, 'Ato', 'Darko', DATE '2014-01-05');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10107, 'Zanele', 'Mthembu', DATE '2014-01-29', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10107, 'Zanele', 'Mthembu', DATE '2014-01-29');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10108, 'Akosua', 'Agyeman', DATE '2014-02-20', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10108, 'Akosua', 'Agyeman', DATE '2014-02-20');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10109, 'Neema', 'Mussa', DATE '2014-03-16', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10109, 'Neema', 'Mussa', DATE '2014-03-16');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10110, 'Sipho', 'Dlamini', DATE '2014-04-09', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10110, 'Sipho', 'Dlamini', DATE '2014-04-09');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10111, 'Nandi', 'Ndlovu', DATE '2014-05-03', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10111, 'Nandi', 'Ndlovu', DATE '2014-05-03');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10112, 'Ousmane', 'Fall', DATE '2014-05-27', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10112, 'Ousmane', 'Fall', DATE '2014-05-27');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10113, 'Getachew', 'Haile', DATE '2014-07-02', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10113, 'Getachew', 'Haile', DATE '2014-07-02');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10114, 'Modibo', 'Bah', DATE '2014-07-26', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10114, 'Modibo', 'Bah', DATE '2014-07-26');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10115, 'Adwoa', 'Frimpong', DATE '2014-08-19', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10115, 'Adwoa', 'Frimpong', DATE '2014-08-19');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10116, 'Kalkidan', 'Tekle', DATE '2014-09-12', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10116, 'Kalkidan', 'Tekle', DATE '2014-09-12');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10117, 'Bakari', 'Kimaro', DATE '2014-10-06', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10117, 'Bakari', 'Kimaro', DATE '2014-10-06');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10118, 'Rumbidzai', 'Manyika', DATE '2014-10-30', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10118, 'Rumbidzai', 'Manyika', DATE '2014-10-30');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10119, 'Baraka', 'Mfaume', DATE '2014-11-23', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10119, 'Baraka', 'Mfaume', DATE '2014-11-23');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10120, 'Lamine', 'Sissoko', DATE '2014-12-17', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10120, 'Lamine', 'Sissoko', DATE '2014-12-17');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10121, 'Chibuzo', 'Nwafor', DATE '2015-01-05', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10121, 'Chibuzo', 'Nwafor', DATE '2015-01-05');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10122, 'Kwesi', 'Frimpong', DATE '2015-01-29', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10122, 'Kwesi', 'Frimpong', DATE '2015-01-29');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10123, 'Temitope', 'Fashola', DATE '2015-02-20', 'RETIRADO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10123, 'Temitope', 'Fashola', DATE '2015-02-20');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10124, 'Lamine', 'Jallow', DATE '2015-03-16', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10124, 'Lamine', 'Jallow', DATE '2015-03-16');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10125, 'Fatoumata', 'Sowe', DATE '2015-04-09', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10125, 'Fatoumata', 'Sowe', DATE '2015-04-09');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10126, 'Morenike', 'Falade', DATE '2015-05-03', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10126, 'Morenike', 'Falade', DATE '2015-05-03');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10127, 'Zodwa', 'Khumalo', DATE '2015-05-27', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10127, 'Zodwa', 'Khumalo', DATE '2015-05-27');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10128, 'Folake', 'Akinola', DATE '2015-07-02', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10128, 'Folake', 'Akinola', DATE '2015-07-02');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10129, 'Kofi', 'Gyasi', DATE '2015-07-26', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10129, 'Kofi', 'Gyasi', DATE '2015-07-26');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10130, 'Yonatan', 'Haile', DATE '2015-08-19', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10130, 'Yonatan', 'Haile', DATE '2015-08-19');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10131, 'Tanaka', 'Matiza', DATE '2015-09-12', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10131, 'Tanaka', 'Matiza', DATE '2015-09-12');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10132, 'Binta', 'Camara', DATE '2015-10-06', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10132, 'Binta', 'Camara', DATE '2015-10-06');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10133, 'Malaika', 'Mwakipesile', DATE '2015-10-30', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10133, 'Malaika', 'Mwakipesile', DATE '2015-10-30');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10134, 'Alemayehu', 'Tesfaye', DATE '2015-11-23', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10134, 'Alemayehu', 'Tesfaye', DATE '2015-11-23');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10135, 'Adjoa', 'Adjei', DATE '2015-12-17', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10135, 'Adjoa', 'Adjei', DATE '2015-12-17');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10136, 'Souleymane', 'Fofana', DATE '2016-01-05', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10136, 'Souleymane', 'Fofana', DATE '2016-01-05');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10137, 'Rehema', 'Mkapa', DATE '2016-01-29', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10137, 'Rehema', 'Mkapa', DATE '2016-01-29');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10138, 'Rehema', 'Kimaro', DATE '2016-02-20', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10138, 'Rehema', 'Kimaro', DATE '2016-02-20');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10139, 'Nnamdi', 'Ezeani', DATE '2016-03-16', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10139, 'Nnamdi', 'Ezeani', DATE '2016-03-16');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10140, 'Bahati', 'Mfinanga', DATE '2016-04-09', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10140, 'Bahati', 'Mfinanga', DATE '2016-04-09');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10141, 'Poku', 'Appiah', DATE '2016-05-03', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10141, 'Poku', 'Appiah', DATE '2016-05-03');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10142, 'Kamaria', 'Mushi', DATE '2016-05-27', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10142, 'Kamaria', 'Mushi', DATE '2016-05-27');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10143, 'Ermias', 'Negash', DATE '2016-07-02', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10143, 'Ermias', 'Negash', DATE '2016-07-02');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10144, 'Vimbai', 'Chikore', DATE '2016-07-26', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10144, 'Vimbai', 'Chikore', DATE '2016-07-26');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10145, 'Chidinma', 'Kalu', DATE '2016-08-19', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10145, 'Chidinma', 'Kalu', DATE '2016-08-19');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10146, 'Vuyani', 'Ngcobo', DATE '2016-09-12', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10146, 'Vuyani', 'Ngcobo', DATE '2016-09-12');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10147, 'Ebuka', 'Madu', DATE '2016-10-06', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10147, 'Ebuka', 'Madu', DATE '2016-10-06');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10148, 'Vuyani', 'Mahlangu', DATE '2016-10-30', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10148, 'Vuyani', 'Mahlangu', DATE '2016-10-30');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10149, 'Nyasha', 'Manyika', DATE '2016-11-23', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10149, 'Nyasha', 'Manyika', DATE '2016-11-23');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10150, 'Selamawit', 'Berhane', DATE '2016-12-17', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10150, 'Selamawit', 'Berhane', DATE '2016-12-17');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10151, 'Adjoa', 'Osei', DATE '2017-01-05', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10151, 'Adjoa', 'Osei', DATE '2017-01-05');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10152, 'Bongani', 'Gumede', DATE '2017-01-29', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10152, 'Bongani', 'Gumede', DATE '2017-01-29');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10153, 'Ikechukwu', 'Ibe', DATE '2017-02-20', 'RETIRADO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10153, 'Ikechukwu', 'Ibe', DATE '2017-02-20');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10154, 'Sira', 'Cisse', DATE '2017-03-16', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10154, 'Sira', 'Cisse', DATE '2017-03-16');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10155, 'Tadiwa', 'Mutasa', DATE '2017-04-09', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10155, 'Tadiwa', 'Mutasa', DATE '2017-04-09');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10156, 'Ekow', 'Sarpong', DATE '2017-05-03', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10156, 'Ekow', 'Sarpong', DATE '2017-05-03');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10157, 'Nnamdi', 'Anozie', DATE '2017-05-27', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10157, 'Nnamdi', 'Anozie', DATE '2017-05-27');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10158, 'Bakari', 'Rashidi', DATE '2017-07-02', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10158, 'Bakari', 'Rashidi', DATE '2017-07-02');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10159, 'Themba', 'Cele', DATE '2017-07-26', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10159, 'Themba', 'Cele', DATE '2017-07-26');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10160, 'Nia', 'Mbeki', DATE '2017-08-21', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10160, 'Nia', 'Mbeki', DATE '2017-08-21');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10161, 'Juma', 'Bakari', DATE '2017-08-31', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10161, 'Juma', 'Bakari', DATE '2017-08-31');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10162, 'Nyasha', 'Matiza', DATE '2017-09-24', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10162, 'Nyasha', 'Matiza', DATE '2017-09-24');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10163, 'Siyabonga', 'Nkosi', DATE '2017-10-18', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10163, 'Siyabonga', 'Nkosi', DATE '2017-10-18');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10164, 'Amarachi', 'Eze', DATE '2017-11-11', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10164, 'Amarachi', 'Eze', DATE '2017-11-11');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10165, 'Nkiru', 'Nwafor', DATE '2017-12-05', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10165, 'Nkiru', 'Nwafor', DATE '2017-12-05');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10166, 'Obinna', 'Okafor', DATE '2018-01-05', 'RETIRADO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10166, 'Obinna', 'Okafor', DATE '2018-01-05');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10167, 'Kemi', 'Akande', DATE '2018-01-29', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10167, 'Kemi', 'Akande', DATE '2018-01-29');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10168, 'Lamine', 'Njie', DATE '2018-02-20', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10168, 'Lamine', 'Njie', DATE '2018-02-20');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10169, 'Zodwa', 'Mahlangu', DATE '2018-03-16', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10169, 'Zodwa', 'Mahlangu', DATE '2018-03-16');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10170, 'Chinedu', 'Okafor', DATE '2018-04-09', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10170, 'Chinedu', 'Okafor', DATE '2018-04-09');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10171, 'Kofi', 'Asante', DATE '2018-05-03', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10171, 'Kofi', 'Asante', DATE '2018-05-03');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10172, 'Dayo', 'Lawal', DATE '2018-05-27', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10172, 'Dayo', 'Lawal', DATE '2018-05-27');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10173, 'Tunde', 'Akande', DATE '2018-07-02', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10173, 'Tunde', 'Akande', DATE '2018-07-02');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10174, 'Tinashe', 'Chikore', DATE '2018-07-26', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10174, 'Tinashe', 'Chikore', DATE '2018-07-26');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10175, 'Boubacar', 'Gueye', DATE '2018-08-19', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10175, 'Boubacar', 'Gueye', DATE '2018-08-19');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10176, 'Rudo', 'Gono', DATE '2018-09-12', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10176, 'Rudo', 'Gono', DATE '2018-09-12');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10177, 'Vimbai', 'Marufu', DATE '2018-10-06', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10177, 'Vimbai', 'Marufu', DATE '2018-10-06');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10178, 'Uche', 'Chukwu', DATE '2018-10-30', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10178, 'Uche', 'Chukwu', DATE '2018-10-30');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10179, 'Rudo', 'Chibanda', DATE '2018-11-23', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10179, 'Rudo', 'Chibanda', DATE '2018-11-23');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10180, 'Fatoumata', 'Sissoko', DATE '2018-12-17', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10180, 'Fatoumata', 'Sissoko', DATE '2018-12-17');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10181, 'Ayanda', 'Tshabalala', DATE '2019-01-05', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10181, 'Ayanda', 'Tshabalala', DATE '2019-01-05');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10182, 'Yared', 'Meles', DATE '2019-01-29', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10182, 'Yared', 'Meles', DATE '2019-01-29');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10183, 'Salim', 'Suleiman', DATE '2019-02-20', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10183, 'Salim', 'Suleiman', DATE '2019-02-20');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10184, 'Tanaka', 'Mutasa', DATE '2019-03-16', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10184, 'Tanaka', 'Mutasa', DATE '2019-03-16');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10185, 'Subira', 'Mponda', DATE '2019-04-09', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10185, 'Subira', 'Mponda', DATE '2019-04-09');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10186, 'Sira', 'Diallo', DATE '2019-05-03', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10186, 'Sira', 'Diallo', DATE '2019-05-03');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10187, 'Fiifi', 'Addo', DATE '2019-05-27', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10187, 'Fiifi', 'Addo', DATE '2019-05-27');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10188, 'Mandla', 'Mthethwa', DATE '2019-07-02', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10188, 'Mandla', 'Mthethwa', DATE '2019-07-02');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10189, 'Hasani', 'Rashidi', DATE '2019-07-26', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10189, 'Hasani', 'Rashidi', DATE '2019-07-26');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10190, 'Kemi', 'Adeniran', DATE '2019-08-19', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10190, 'Kemi', 'Adeniran', DATE '2019-08-19');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10191, 'Tafadzwa', 'Zimunya', DATE '2019-09-12', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10191, 'Tafadzwa', 'Zimunya', DATE '2019-09-12');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10192, 'Amahle', 'Molefe', DATE '2019-10-06', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10192, 'Amahle', 'Molefe', DATE '2019-10-06');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10193, 'Rashidi', 'Mwinyi', DATE '2019-10-30', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10193, 'Rashidi', 'Mwinyi', DATE '2019-10-30');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10194, 'Ermias', 'Wolde', DATE '2019-11-23', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10194, 'Ermias', 'Wolde', DATE '2019-11-23');
 
-INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (10195, 'Aminata', 'Diallo', DATE '2019-12-17', 'ACTIVO');
+INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento)
+VALUES (10195, 'Aminata', 'Diallo', DATE '2019-12-17');
 
 
 /* ============================================================
