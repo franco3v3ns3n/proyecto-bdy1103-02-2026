@@ -2080,116 +2080,6296 @@ INSERT INTO ASIGNATURA VALUES (36, 12, 'HIS_4M', 'Historia 4 Medio');
    INSERTS - RENDIMIENTO_ACADEMICO
    ============================================================ */
 
-/* Amina - 6 Basico - 2025 */
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4001, 2001, 11, 1, 3.8);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4002, 2001, 12, 1, 4.9);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4003, 2001, 11, 2, 4.4);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4004, 2001, 12, 2, 5.2);
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4067, 2018, 1, 1, 5.4);
 
-/* Amina - 7 Basico - 2026 */
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4005, 2002, 13, 1, 3.9);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4006, 2002, 14, 1, 5.0);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4007, 2002, 13, 2, 4.8);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4008, 2002, 14, 2, 5.4);
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4068, 2018, 2, 1, 6.1);
 
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4069, 2018, 25, 1, 6.1);
 
-/* Daniel - 7 Basico - 2025 */
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4009, 2003, 13, 1, 5.6);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4010, 2003, 14, 1, 5.2);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4011, 2003, 13, 2, 5.8);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4012, 2003, 14, 2, 5.5);
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4070, 2018, 1, 2, 5.5);
 
-/* Daniel - 8 Basico - 2026 */
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4013, 2004, 15, 1, 5.7);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4014, 2004, 16, 1, 5.4);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4015, 2004, 15, 2, 5.9);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4016, 2004, 16, 2, 5.6);
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4071, 2018, 2, 2, 6.2);
 
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4072, 2018, 25, 2, 6.1);
 
-/* Mariam - 8 Basico - 2025 */
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4017, 2005, 15, 1, 4.1);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4018, 2005, 16, 1, 3.7);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4019, 2005, 15, 2, 4.5);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4020, 2005, 16, 2, 4.2);
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4073, 2019, 1, 1, 3.2);
 
-/* Mariam - 1 Medio - 2026 */
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4021, 2006, 17, 1, 3.6);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4022, 2006, 18, 1, 4.0);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4023, 2006, 17, 2, 4.3);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4024, 2006, 18, 2, 4.6);
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4074, 2019, 2, 1, 4.1);
 
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4075, 2019, 25, 1, 3.0);
 
-/* Samuel - 7 Basico - 2025 */
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4025, 2007, 13, 1, 3.3);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4026, 2007, 14, 1, 3.8);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4027, 2007, 13, 2, 3.5);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4028, 2007, 14, 2, 3.9);
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4076, 2019, 1, 2, 3.3);
 
-/* Samuel repite 7 Basico - 2026 */
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4029, 2008, 13, 1, 4.0);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4030, 2008, 14, 1, 4.2);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4031, 2008, 13, 2, 4.6);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4032, 2008, 14, 2, 4.7);
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4077, 2019, 2, 2, 4.3);
 
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4078, 2019, 25, 2, 3.2);
 
-/* Grace - 8 Basico - 2025 */
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4033, 2009, 15, 1, 5.1);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4034, 2009, 16, 1, 5.8);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4035, 2009, 15, 2, 5.4);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4036, 2009, 16, 2, 5.9);
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4079, 2020, 1, 1, 4.1);
 
-/* Grace - 1 Medio - 2026 */
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4037, 2010, 17, 1, 5.0);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4038, 2010, 18, 1, 5.6);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4039, 2010, 17, 2, 5.3);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4040, 2010, 18, 2, 5.8);
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4080, 2020, 2, 1, 3.2);
 
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4081, 2020, 25, 1, 4.2);
 
-/* Kwame - 1 Medio - 2025 */
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4041, 2011, 17, 1, 4.6);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4042, 2011, 18, 1, 4.4);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4043, 2011, 17, 2, 4.8);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4044, 2011, 18, 2, 4.7);
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4082, 2020, 1, 2, 4.3);
 
-/* Kwame - 2 Medio - 2026 */
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4045, 2012, 19, 1, 3.9);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4046, 2012, 20, 1, 4.6);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4047, 2012, 19, 2, 4.4);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4048, 2012, 20, 2, 4.8);
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4083, 2020, 2, 2, 3.3);
 
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4084, 2020, 25, 2, 4.3);
 
-/* Fatima - 4 Medio - 2025 */
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4049, 2013, 23, 1, 6.1);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4050, 2013, 24, 1, 6.0);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4051, 2013, 23, 2, 6.3);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4052, 2013, 24, 2, 6.2);
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4085, 2021, 1, 1, 4.6);
 
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4086, 2021, 2, 1, 5.1);
 
-/* Joseph - 1 Medio - 2026.
-   Solo posee informacion del primer semestre porque se retira. */
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4053, 2014, 17, 1, 3.2);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4054, 2014, 18, 1, 3.5);
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4087, 2021, 25, 1, 5.2);
 
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4088, 2021, 1, 2, 5.0);
 
-/* Esther - 8 Basico - 2026 */
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4055, 2015, 15, 1, 5.8);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4056, 2015, 16, 1, 4.0);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4057, 2015, 15, 2, 6.0);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4058, 2015, 16, 2, 4.5);
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4089, 2021, 2, 2, 5.4);
 
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4090, 2021, 25, 2, 5.4);
 
-/* Nia - 3 Basico - 2026 */
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4059, 2016, 5, 1, 5.6);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4060, 2016, 6, 1, 5.3);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4061, 2016, 5, 2, 5.8);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4062, 2016, 6, 2, 5.5);
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4091, 2022, 1, 1, 3.9);
 
-/* Ibrahim - 3 Medio - 2026 */
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4063, 2017, 21, 1, 5.2);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4064, 2017, 22, 1, 5.7);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4065, 2017, 21, 2, 5.4);
-INSERT INTO RENDIMIENTO_ACADEMICO VALUES (4066, 2017, 22, 2, 5.8);
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4092, 2022, 2, 1, 3.3);
 
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4093, 2022, 25, 1, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4094, 2022, 1, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4095, 2022, 2, 2, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4096, 2022, 25, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4097, 2023, 1, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4098, 2023, 2, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4099, 2023, 25, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4100, 2023, 1, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4101, 2023, 2, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4102, 2023, 25, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4103, 2024, 1, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4104, 2024, 2, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4105, 2024, 25, 1, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4106, 2024, 1, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4107, 2024, 2, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4108, 2024, 25, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4109, 2025, 1, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4110, 2025, 2, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4111, 2025, 25, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4112, 2025, 1, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4113, 2025, 2, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4114, 2025, 25, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4115, 2026, 1, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4116, 2026, 2, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4117, 2026, 25, 1, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4118, 2026, 1, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4119, 2026, 2, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4120, 2026, 25, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4121, 2027, 1, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4122, 2027, 2, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4123, 2027, 25, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4124, 2027, 1, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4125, 2027, 2, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4126, 2027, 25, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4127, 2028, 1, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4128, 2028, 2, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4129, 2028, 25, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4130, 2028, 1, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4131, 2028, 2, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4132, 2028, 25, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4133, 2029, 1, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4134, 2029, 2, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4135, 2029, 25, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4136, 2029, 1, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4137, 2029, 2, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4138, 2029, 25, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4139, 2030, 1, 1, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4140, 2030, 2, 1, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4141, 2030, 25, 1, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4142, 2030, 1, 2, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4143, 2030, 2, 2, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4144, 2030, 25, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4145, 2031, 1, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4146, 2031, 2, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4147, 2031, 25, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4148, 2031, 1, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4149, 2031, 2, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4150, 2031, 25, 2, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4151, 2032, 1, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4152, 2032, 2, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4153, 2032, 25, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4154, 2032, 1, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4155, 2032, 2, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4156, 2032, 25, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4157, 2033, 3, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4158, 2033, 4, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4159, 2033, 26, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4160, 2033, 3, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4161, 2033, 4, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4162, 2033, 26, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4163, 2034, 3, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4164, 2034, 4, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4165, 2034, 26, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4166, 2034, 3, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4167, 2034, 4, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4168, 2034, 26, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4169, 2035, 3, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4170, 2035, 4, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4171, 2035, 26, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4172, 2035, 3, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4173, 2035, 4, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4174, 2035, 26, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4175, 2036, 3, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4176, 2036, 4, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4177, 2036, 26, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4178, 2036, 3, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4179, 2036, 4, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4180, 2036, 26, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4181, 2037, 3, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4182, 2037, 4, 1, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4183, 2037, 26, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4184, 2037, 3, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4185, 2037, 4, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4186, 2037, 26, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4187, 2039, 3, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4188, 2039, 4, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4189, 2039, 26, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4190, 2039, 3, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4191, 2039, 4, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4192, 2039, 26, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4193, 2040, 3, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4194, 2040, 4, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4195, 2040, 26, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4196, 2040, 3, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4197, 2040, 4, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4198, 2040, 26, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4199, 2041, 3, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4200, 2041, 4, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4201, 2041, 26, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4202, 2041, 3, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4203, 2041, 4, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4204, 2041, 26, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4205, 2042, 3, 1, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4206, 2042, 4, 1, 6.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4207, 2042, 26, 1, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4208, 2042, 3, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4209, 2042, 4, 2, 6.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4210, 2042, 26, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4211, 2043, 3, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4212, 2043, 4, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4213, 2043, 26, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4214, 2043, 3, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4215, 2043, 4, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4216, 2043, 26, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4217, 2044, 3, 1, 2.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4218, 2044, 4, 1, 2.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4219, 2044, 26, 1, 2.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4220, 2044, 3, 2, 2.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4221, 2044, 4, 2, 2.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4222, 2044, 26, 2, 2.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4223, 2045, 3, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4224, 2045, 4, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4225, 2045, 26, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4226, 2045, 3, 2, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4227, 2045, 4, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4228, 2045, 26, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4229, 2046, 3, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4230, 2046, 4, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4231, 2046, 26, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4232, 2046, 3, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4233, 2046, 4, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4234, 2046, 26, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4235, 2047, 3, 1, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4236, 2047, 4, 1, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4237, 2047, 26, 1, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4238, 2047, 3, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4239, 2047, 4, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4240, 2047, 26, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4241, 2048, 5, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4242, 2048, 6, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4243, 2048, 27, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4244, 2048, 5, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4245, 2048, 6, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4246, 2048, 27, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4247, 2049, 5, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4248, 2049, 6, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4249, 2049, 27, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4250, 2049, 5, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4251, 2049, 6, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4252, 2049, 27, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4253, 2050, 5, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4254, 2050, 6, 1, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4255, 2050, 27, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4256, 2050, 5, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4257, 2050, 6, 2, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4258, 2050, 27, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4259, 2051, 5, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4260, 2051, 6, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4261, 2051, 27, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4262, 2051, 5, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4263, 2051, 6, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4264, 2051, 27, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4265, 2052, 5, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4266, 2052, 6, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4267, 2052, 27, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4268, 2052, 5, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4269, 2052, 6, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4270, 2052, 27, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4271, 2053, 5, 1, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4272, 2053, 6, 1, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4273, 2053, 27, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4274, 2053, 5, 2, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4275, 2053, 6, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4276, 2053, 27, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4277, 2054, 5, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4278, 2054, 6, 1, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4279, 2054, 27, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4280, 2054, 5, 2, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4281, 2054, 6, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4282, 2054, 27, 2, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4283, 2055, 5, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4284, 2055, 6, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4285, 2055, 27, 1, 6.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4286, 2055, 5, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4287, 2055, 6, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4288, 2055, 27, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4289, 2056, 5, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4290, 2056, 6, 1, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4291, 2056, 27, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4292, 2056, 5, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4293, 2056, 6, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4294, 2056, 27, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4295, 2057, 5, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4296, 2057, 6, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4297, 2057, 27, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4298, 2057, 5, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4299, 2057, 6, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4300, 2057, 27, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4301, 2058, 5, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4302, 2058, 6, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4303, 2058, 27, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4304, 2058, 5, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4305, 2058, 6, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4306, 2058, 27, 2, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4307, 2059, 5, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4308, 2059, 6, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4309, 2059, 27, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4310, 2059, 5, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4311, 2059, 6, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4312, 2059, 27, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4313, 2060, 5, 1, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4314, 2060, 6, 1, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4315, 2060, 27, 1, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4316, 2060, 5, 2, 3.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4317, 2060, 6, 2, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4318, 2060, 27, 2, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4319, 2061, 5, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4320, 2061, 6, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4321, 2061, 27, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4322, 2061, 5, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4323, 2061, 6, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4324, 2061, 27, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4325, 2062, 5, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4326, 2062, 6, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4327, 2062, 27, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4328, 2062, 5, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4329, 2062, 6, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4330, 2062, 27, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4331, 2063, 7, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4332, 2063, 8, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4333, 2063, 28, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4334, 2063, 7, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4335, 2063, 8, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4336, 2063, 28, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4337, 2064, 7, 1, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4338, 2064, 8, 1, 6.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4339, 2064, 28, 1, 6.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4340, 2064, 7, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4341, 2064, 8, 2, 6.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4342, 2064, 28, 2, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4343, 2065, 7, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4344, 2065, 8, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4345, 2065, 28, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4346, 2065, 7, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4347, 2065, 8, 2, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4348, 2065, 28, 2, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4349, 2066, 7, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4350, 2066, 8, 1, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4351, 2066, 28, 1, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4352, 2066, 7, 2, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4353, 2066, 8, 2, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4354, 2066, 28, 2, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4355, 2067, 7, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4356, 2067, 8, 1, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4357, 2067, 28, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4358, 2067, 7, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4359, 2067, 8, 2, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4360, 2067, 28, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4361, 2068, 7, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4362, 2068, 8, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4363, 2068, 28, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4364, 2068, 7, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4365, 2068, 8, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4366, 2068, 28, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4367, 2069, 7, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4368, 2069, 8, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4369, 2069, 28, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4370, 2069, 7, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4371, 2069, 8, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4372, 2069, 28, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4373, 2070, 7, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4374, 2070, 8, 1, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4375, 2070, 28, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4376, 2070, 7, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4377, 2070, 8, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4378, 2070, 28, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4379, 2071, 7, 1, 3.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4380, 2071, 8, 1, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4381, 2071, 28, 1, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4382, 2071, 7, 2, 2.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4383, 2071, 8, 2, 3.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4384, 2071, 28, 2, 3.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4385, 2072, 7, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4386, 2072, 8, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4387, 2072, 28, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4388, 2072, 7, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4389, 2072, 8, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4390, 2072, 28, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4391, 2073, 7, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4392, 2073, 8, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4393, 2073, 28, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4394, 2073, 7, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4395, 2073, 8, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4396, 2073, 28, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4397, 2074, 7, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4398, 2074, 8, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4399, 2074, 28, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4400, 2074, 7, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4401, 2074, 8, 2, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4402, 2074, 28, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4403, 2075, 7, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4404, 2075, 8, 1, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4405, 2075, 28, 1, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4406, 2075, 7, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4407, 2075, 8, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4408, 2075, 28, 2, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4409, 2076, 7, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4410, 2076, 8, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4411, 2076, 28, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4412, 2076, 7, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4413, 2076, 8, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4414, 2076, 28, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4415, 2077, 7, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4416, 2077, 8, 1, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4417, 2077, 28, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4418, 2077, 7, 2, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4419, 2077, 8, 2, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4420, 2077, 28, 2, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4421, 2079, 9, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4422, 2079, 10, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4423, 2079, 29, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4424, 2079, 9, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4425, 2079, 10, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4426, 2079, 29, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4427, 2080, 9, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4428, 2080, 10, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4429, 2080, 29, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4430, 2080, 9, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4431, 2080, 10, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4432, 2080, 29, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4433, 2081, 9, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4434, 2081, 10, 1, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4435, 2081, 29, 1, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4436, 2081, 9, 2, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4437, 2081, 10, 2, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4438, 2081, 29, 2, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4439, 2082, 9, 1, 6.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4440, 2082, 10, 1, 7.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4441, 2082, 29, 1, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4442, 2082, 9, 2, 6.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4443, 2082, 10, 2, 6.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4444, 2082, 29, 2, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4445, 2083, 9, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4446, 2083, 10, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4447, 2083, 29, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4448, 2083, 9, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4449, 2083, 10, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4450, 2083, 29, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4451, 2084, 9, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4452, 2084, 10, 1, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4453, 2084, 29, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4454, 2084, 9, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4455, 2084, 10, 2, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4456, 2084, 29, 2, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4457, 2085, 9, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4458, 2085, 10, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4459, 2085, 29, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4460, 2085, 9, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4461, 2085, 10, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4462, 2085, 29, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4463, 2086, 9, 1, 6.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4464, 2086, 10, 1, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4465, 2086, 29, 1, 6.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4466, 2086, 9, 2, 6.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4467, 2086, 10, 2, 6.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4468, 2086, 29, 2, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4469, 2087, 9, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4470, 2087, 10, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4471, 2087, 29, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4472, 2087, 9, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4473, 2087, 10, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4474, 2087, 29, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4475, 2088, 9, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4476, 2088, 10, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4477, 2088, 29, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4478, 2088, 9, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4479, 2088, 10, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4480, 2088, 29, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4481, 2089, 9, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4482, 2089, 10, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4483, 2089, 29, 1, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4484, 2089, 9, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4485, 2089, 10, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4486, 2089, 29, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4487, 2090, 9, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4488, 2090, 10, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4489, 2090, 29, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4490, 2090, 9, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4491, 2090, 10, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4492, 2090, 29, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4493, 2091, 9, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4494, 2091, 10, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4495, 2091, 29, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4496, 2091, 9, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4497, 2091, 10, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4498, 2091, 29, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4499, 2092, 9, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4500, 2092, 10, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4501, 2092, 29, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4502, 2092, 9, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4503, 2092, 10, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4504, 2092, 29, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4001, 2001, 11, 1, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4002, 2001, 12, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4505, 2001, 30, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4003, 2001, 11, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4004, 2001, 12, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4506, 2001, 30, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4507, 2093, 11, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4508, 2093, 12, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4509, 2093, 30, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4510, 2093, 11, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4511, 2093, 12, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4512, 2093, 30, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4513, 2094, 11, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4514, 2094, 12, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4515, 2094, 30, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4516, 2094, 11, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4517, 2094, 12, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4518, 2094, 30, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4519, 2095, 11, 1, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4520, 2095, 12, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4521, 2095, 30, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4522, 2095, 11, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4523, 2095, 12, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4524, 2095, 30, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4525, 2096, 11, 1, 6.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4526, 2096, 12, 1, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4527, 2096, 30, 1, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4528, 2096, 11, 2, 7.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4529, 2096, 12, 2, 6.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4530, 2096, 30, 2, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4531, 2097, 11, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4532, 2097, 12, 1, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4533, 2097, 30, 1, 3.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4534, 2097, 11, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4535, 2097, 12, 2, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4536, 2097, 30, 2, 3.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4537, 2098, 11, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4538, 2098, 12, 1, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4539, 2098, 30, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4540, 2098, 11, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4541, 2098, 12, 2, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4542, 2098, 30, 2, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4543, 2099, 11, 1, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4544, 2099, 12, 1, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4545, 2099, 30, 1, 3.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4546, 2099, 11, 2, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4547, 2099, 12, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4548, 2099, 30, 2, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4549, 2100, 11, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4550, 2100, 12, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4551, 2100, 30, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4552, 2100, 11, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4553, 2100, 12, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4554, 2100, 30, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4555, 2101, 11, 1, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4556, 2101, 12, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4557, 2101, 30, 1, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4558, 2101, 11, 2, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4559, 2101, 12, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4560, 2101, 30, 2, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4561, 2102, 11, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4562, 2102, 12, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4563, 2102, 30, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4564, 2102, 11, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4565, 2102, 12, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4566, 2102, 30, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4567, 2103, 11, 1, 6.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4568, 2103, 12, 1, 6.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4569, 2103, 30, 1, 6.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4570, 2103, 11, 2, 6.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4571, 2103, 12, 2, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4572, 2103, 30, 2, 6.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4573, 2104, 11, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4574, 2104, 12, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4575, 2104, 30, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4576, 2104, 11, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4577, 2104, 12, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4578, 2104, 30, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4579, 2105, 11, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4580, 2105, 12, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4581, 2105, 30, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4582, 2105, 11, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4583, 2105, 12, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4584, 2105, 30, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4585, 2106, 11, 1, 2.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4586, 2106, 12, 1, 2.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4587, 2106, 30, 1, 2.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4588, 2106, 11, 2, 2.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4589, 2106, 12, 2, 2.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4590, 2106, 30, 2, 2.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4009, 2003, 13, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4010, 2003, 14, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4591, 2003, 31, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4011, 2003, 13, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4012, 2003, 14, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4592, 2003, 31, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4593, 2108, 13, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4594, 2108, 14, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4595, 2108, 31, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4596, 2108, 13, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4597, 2108, 14, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4598, 2108, 31, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4599, 2109, 13, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4600, 2109, 14, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4601, 2109, 31, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4602, 2109, 13, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4603, 2109, 14, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4604, 2109, 31, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4605, 2110, 13, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4606, 2110, 14, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4607, 2110, 31, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4608, 2110, 13, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4609, 2110, 14, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4610, 2110, 31, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4025, 2007, 13, 1, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4026, 2007, 14, 1, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4611, 2007, 31, 1, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4027, 2007, 13, 2, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4028, 2007, 14, 2, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4612, 2007, 31, 2, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4613, 2111, 13, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4614, 2111, 14, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4615, 2111, 31, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4616, 2111, 13, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4617, 2111, 14, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4618, 2111, 31, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4619, 2112, 13, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4620, 2112, 14, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4621, 2112, 31, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4622, 2112, 13, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4623, 2112, 14, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4624, 2112, 31, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4625, 2113, 13, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4626, 2113, 14, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4627, 2113, 31, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4628, 2113, 13, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4629, 2113, 14, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4630, 2113, 31, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4631, 2114, 13, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4632, 2114, 14, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4633, 2114, 31, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4634, 2114, 13, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4635, 2114, 14, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4636, 2114, 31, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4637, 2115, 13, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4638, 2115, 14, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4639, 2115, 31, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4640, 2115, 13, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4641, 2115, 14, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4642, 2115, 31, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4643, 2116, 13, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4644, 2116, 14, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4645, 2116, 31, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4646, 2116, 13, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4647, 2116, 14, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4648, 2116, 31, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4649, 2117, 13, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4650, 2117, 14, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4651, 2117, 31, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4652, 2117, 13, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4653, 2117, 14, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4654, 2117, 31, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4655, 2118, 13, 1, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4656, 2118, 14, 1, 6.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4657, 2118, 31, 1, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4658, 2118, 13, 2, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4659, 2118, 14, 2, 6.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4660, 2118, 31, 2, 6.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4661, 2119, 13, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4662, 2119, 14, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4663, 2119, 31, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4664, 2119, 13, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4665, 2119, 14, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4666, 2119, 31, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4033, 2009, 15, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4034, 2009, 16, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4667, 2009, 32, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4035, 2009, 15, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4036, 2009, 16, 2, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4668, 2009, 32, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4669, 2120, 15, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4670, 2120, 16, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4671, 2120, 32, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4672, 2120, 15, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4673, 2120, 16, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4674, 2120, 32, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4675, 2121, 15, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4676, 2121, 16, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4677, 2121, 32, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4678, 2121, 15, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4679, 2121, 16, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4680, 2121, 32, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4681, 2122, 15, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4682, 2122, 16, 1, 6.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4683, 2122, 32, 1, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4684, 2122, 15, 2, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4685, 2122, 16, 2, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4686, 2122, 32, 2, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4687, 2123, 15, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4688, 2123, 16, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4689, 2123, 32, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4690, 2123, 15, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4691, 2123, 16, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4692, 2123, 32, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4693, 2124, 15, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4694, 2124, 16, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4695, 2124, 32, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4696, 2124, 15, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4697, 2124, 16, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4698, 2124, 32, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4017, 2005, 15, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4018, 2005, 16, 1, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4699, 2005, 32, 1, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4019, 2005, 15, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4020, 2005, 16, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4700, 2005, 32, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4701, 2125, 15, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4702, 2125, 16, 1, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4703, 2125, 32, 1, 6.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4704, 2125, 15, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4705, 2125, 16, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4706, 2125, 32, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4707, 2126, 15, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4708, 2126, 16, 1, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4709, 2126, 32, 1, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4710, 2126, 15, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4711, 2126, 16, 2, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4712, 2126, 32, 2, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4713, 2127, 15, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4714, 2127, 16, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4715, 2127, 32, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4716, 2127, 15, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4717, 2127, 16, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4718, 2127, 32, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4719, 2128, 15, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4720, 2128, 16, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4721, 2128, 32, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4722, 2128, 15, 2, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4723, 2128, 16, 2, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4724, 2128, 32, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4725, 2129, 15, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4726, 2129, 16, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4727, 2129, 32, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4728, 2129, 15, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4729, 2129, 16, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4730, 2129, 32, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4731, 2130, 15, 1, 3.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4732, 2130, 16, 1, 2.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4733, 2130, 32, 1, 2.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4734, 2130, 15, 2, 3.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4735, 2130, 16, 2, 2.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4736, 2130, 32, 2, 2.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4737, 2131, 15, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4738, 2131, 16, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4739, 2131, 32, 1, 6.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4740, 2131, 15, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4741, 2131, 16, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4742, 2131, 32, 2, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4743, 2132, 15, 1, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4744, 2132, 16, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4745, 2132, 32, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4746, 2132, 15, 2, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4747, 2132, 16, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4748, 2132, 32, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4749, 2133, 17, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4750, 2133, 18, 1, 3.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4751, 2133, 33, 1, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4752, 2133, 17, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4753, 2133, 18, 2, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4754, 2133, 33, 2, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4755, 2134, 17, 1, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4756, 2134, 18, 1, 6.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4757, 2134, 33, 1, 6.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4758, 2134, 17, 2, 6.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4759, 2134, 18, 2, 6.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4760, 2134, 33, 2, 6.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4761, 2135, 17, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4762, 2135, 18, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4763, 2135, 33, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4764, 2135, 17, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4765, 2135, 18, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4766, 2135, 33, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4767, 2136, 17, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4768, 2136, 18, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4769, 2136, 33, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4770, 2136, 17, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4771, 2136, 18, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4772, 2136, 33, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4773, 2137, 17, 1, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4774, 2137, 18, 1, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4775, 2137, 33, 1, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4776, 2137, 17, 2, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4777, 2137, 18, 2, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4778, 2137, 33, 2, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4779, 2139, 17, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4780, 2139, 18, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4781, 2139, 33, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4782, 2139, 17, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4783, 2139, 18, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4784, 2139, 33, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4785, 2140, 17, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4786, 2140, 18, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4787, 2140, 33, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4788, 2140, 17, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4789, 2140, 18, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4790, 2140, 33, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4791, 2141, 17, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4792, 2141, 18, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4793, 2141, 33, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4794, 2141, 17, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4795, 2141, 18, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4796, 2141, 33, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4797, 2142, 17, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4798, 2142, 18, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4799, 2142, 33, 1, 6.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4800, 2142, 17, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4801, 2142, 18, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4802, 2142, 33, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4041, 2011, 17, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4042, 2011, 18, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4803, 2011, 33, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4043, 2011, 17, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4044, 2011, 18, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4804, 2011, 33, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4805, 2143, 17, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4806, 2143, 18, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4807, 2143, 33, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4808, 2143, 17, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4809, 2143, 18, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4810, 2143, 33, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4811, 2144, 17, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4812, 2144, 18, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4813, 2144, 33, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4814, 2144, 17, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4815, 2144, 18, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4816, 2144, 33, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4817, 2145, 17, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4818, 2145, 18, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4819, 2145, 33, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4820, 2145, 17, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4821, 2145, 18, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4822, 2145, 33, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4823, 2146, 17, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4824, 2146, 18, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4825, 2146, 33, 1, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4826, 2146, 17, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4827, 2146, 18, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4828, 2146, 33, 2, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4829, 2147, 19, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4830, 2147, 20, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4831, 2147, 34, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4832, 2147, 19, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4833, 2147, 20, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4834, 2147, 34, 2, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4835, 2148, 19, 1, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4836, 2148, 20, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4837, 2148, 34, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4838, 2148, 19, 2, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4839, 2148, 20, 2, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4840, 2148, 34, 2, 6.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4841, 2149, 19, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4842, 2149, 20, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4843, 2149, 34, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4844, 2149, 19, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4845, 2149, 20, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4846, 2149, 34, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4847, 2150, 19, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4848, 2150, 20, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4849, 2150, 34, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4850, 2150, 19, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4851, 2150, 20, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4852, 2150, 34, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4853, 2151, 19, 1, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4854, 2151, 20, 1, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4855, 2151, 34, 1, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4856, 2151, 19, 2, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4857, 2151, 20, 2, 3.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4858, 2151, 34, 2, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4859, 2152, 19, 1, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4860, 2152, 20, 1, 2.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4861, 2152, 34, 1, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4862, 2152, 19, 2, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4863, 2152, 20, 2, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4864, 2152, 34, 2, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4865, 2153, 19, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4866, 2153, 20, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4867, 2153, 34, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4868, 2153, 19, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4869, 2153, 20, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4870, 2153, 34, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4871, 2154, 19, 1, 6.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4872, 2154, 20, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4873, 2154, 34, 1, 6.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4874, 2154, 19, 2, 6.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4875, 2154, 20, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4876, 2154, 34, 2, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4877, 2155, 19, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4878, 2155, 20, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4879, 2155, 34, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4880, 2155, 19, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4881, 2155, 20, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4882, 2155, 34, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4883, 2156, 19, 1, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4884, 2156, 20, 1, 6.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4885, 2156, 34, 1, 6.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4886, 2156, 19, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4887, 2156, 20, 2, 6.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4888, 2156, 34, 2, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4889, 2158, 19, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4890, 2158, 20, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4891, 2158, 34, 1, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4892, 2158, 19, 2, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4893, 2158, 20, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4894, 2158, 34, 2, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4895, 2159, 19, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4896, 2159, 20, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4897, 2159, 34, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4898, 2159, 19, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4899, 2159, 20, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4900, 2159, 34, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4901, 2160, 19, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4902, 2160, 20, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4903, 2160, 34, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4904, 2160, 19, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4905, 2160, 20, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4906, 2160, 34, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4907, 2161, 19, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4908, 2161, 20, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4909, 2161, 34, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4910, 2161, 19, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4911, 2161, 20, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4912, 2161, 34, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4913, 2162, 21, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4914, 2162, 22, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4915, 2162, 35, 1, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4916, 2162, 21, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4917, 2162, 22, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4918, 2162, 35, 2, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4919, 2163, 21, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4920, 2163, 22, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4921, 2163, 35, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4922, 2163, 21, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4923, 2163, 22, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4924, 2163, 35, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4925, 2164, 21, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4926, 2164, 22, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4927, 2164, 35, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4928, 2164, 21, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4929, 2164, 22, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4930, 2164, 35, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4931, 2165, 21, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4932, 2165, 22, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4933, 2165, 35, 1, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4934, 2165, 21, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4935, 2165, 22, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4936, 2165, 35, 2, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4937, 2166, 21, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4938, 2166, 22, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4939, 2166, 35, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4940, 2166, 21, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4941, 2166, 22, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4942, 2166, 35, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4943, 2167, 21, 1, 6.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4944, 2167, 22, 1, 6.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4945, 2167, 35, 1, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4946, 2167, 21, 2, 6.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4947, 2167, 22, 2, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4948, 2167, 35, 2, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4949, 2168, 21, 1, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4950, 2168, 22, 1, 3.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4951, 2168, 35, 1, 2.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4952, 2168, 21, 2, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4953, 2168, 22, 2, 3.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4954, 2168, 35, 2, 2.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4955, 2169, 21, 1, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4956, 2169, 22, 1, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4957, 2169, 35, 1, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4958, 2169, 21, 2, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4959, 2169, 22, 2, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4960, 2169, 35, 2, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4961, 2170, 21, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4962, 2170, 22, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4963, 2170, 35, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4964, 2170, 21, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4965, 2170, 22, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4966, 2170, 35, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4967, 2171, 21, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4968, 2171, 22, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4969, 2171, 35, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4970, 2171, 21, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4971, 2171, 22, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4972, 2171, 35, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4973, 2172, 21, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4974, 2172, 22, 1, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4975, 2172, 35, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4976, 2172, 21, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4977, 2172, 22, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4978, 2172, 35, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4979, 2173, 21, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4980, 2173, 22, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4981, 2173, 35, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4982, 2173, 21, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4983, 2173, 22, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4984, 2173, 35, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4985, 2174, 21, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4986, 2174, 22, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4987, 2174, 35, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4988, 2174, 21, 2, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4989, 2174, 22, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4990, 2174, 35, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4991, 2175, 21, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4992, 2175, 22, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4993, 2175, 35, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4994, 2175, 21, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4995, 2175, 22, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4996, 2175, 35, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4997, 2176, 21, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4998, 2176, 22, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4999, 2176, 35, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5000, 2176, 21, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5001, 2176, 22, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5002, 2176, 35, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5003, 2177, 23, 1, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5004, 2177, 24, 1, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5005, 2177, 36, 1, 3.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5006, 2177, 23, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5007, 2177, 24, 2, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5008, 2177, 36, 2, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5009, 2178, 23, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5010, 2178, 24, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5011, 2178, 36, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5012, 2178, 23, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5013, 2178, 24, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5014, 2178, 36, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5015, 2179, 23, 1, 2.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5016, 2179, 24, 1, 3.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5017, 2179, 36, 1, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5018, 2179, 23, 2, 2.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5019, 2179, 24, 2, 2.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5020, 2179, 36, 2, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5021, 2180, 23, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5022, 2180, 24, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5023, 2180, 36, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5024, 2180, 23, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5025, 2180, 24, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5026, 2180, 36, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5027, 2181, 23, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5028, 2181, 24, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5029, 2181, 36, 1, 6.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5030, 2181, 23, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5031, 2181, 24, 2, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5032, 2181, 36, 2, 6.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5033, 2182, 23, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5034, 2182, 24, 1, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5035, 2182, 36, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5036, 2182, 23, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5037, 2182, 24, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5038, 2182, 36, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5039, 2183, 23, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5040, 2183, 24, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5041, 2183, 36, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5042, 2183, 23, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5043, 2183, 24, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5044, 2183, 36, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5045, 2184, 23, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5046, 2184, 24, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5047, 2184, 36, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5048, 2184, 23, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5049, 2184, 24, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5050, 2184, 36, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5051, 2185, 23, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5052, 2185, 24, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5053, 2185, 36, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5054, 2185, 23, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5055, 2185, 24, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5056, 2185, 36, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5057, 2186, 23, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5058, 2186, 24, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5059, 2186, 36, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5060, 2186, 23, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5061, 2186, 24, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5062, 2186, 36, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4049, 2013, 23, 1, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4050, 2013, 24, 1, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5063, 2013, 36, 1, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4051, 2013, 23, 2, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4052, 2013, 24, 2, 6.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5064, 2013, 36, 2, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5065, 2187, 23, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5066, 2187, 24, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5067, 2187, 36, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5068, 2187, 23, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5069, 2187, 24, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5070, 2187, 36, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5071, 2188, 23, 1, 6.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5072, 2188, 24, 1, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5073, 2188, 36, 1, 6.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5074, 2188, 23, 2, 6.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5075, 2188, 24, 2, 6.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5076, 2188, 36, 2, 6.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5077, 2189, 23, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5078, 2189, 24, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5079, 2189, 36, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5080, 2189, 23, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5081, 2189, 24, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5082, 2189, 36, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5083, 2190, 23, 1, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5084, 2190, 24, 1, 6.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5085, 2190, 36, 1, 6.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5086, 2190, 23, 2, 6.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5087, 2190, 24, 2, 6.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5088, 2190, 36, 2, 6.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5089, 2191, 1, 1, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5090, 2191, 2, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5091, 2191, 25, 1, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5092, 2191, 1, 2, 2.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5093, 2191, 2, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5094, 2191, 25, 2, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5095, 2192, 1, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5096, 2192, 2, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5097, 2192, 25, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5098, 2192, 1, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5099, 2192, 2, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5100, 2192, 25, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5101, 2193, 1, 1, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5102, 2193, 2, 1, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5103, 2193, 25, 1, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5104, 2193, 1, 2, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5105, 2193, 2, 2, 3.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5106, 2193, 25, 2, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5107, 2194, 1, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5108, 2194, 2, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5109, 2194, 25, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5110, 2194, 1, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5111, 2194, 2, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5112, 2194, 25, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5113, 2195, 1, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5114, 2195, 2, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5115, 2195, 25, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5116, 2195, 1, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5117, 2195, 2, 2, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5118, 2195, 25, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5119, 2196, 1, 1, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5120, 2196, 2, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5121, 2196, 25, 1, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5122, 2196, 1, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5123, 2196, 2, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5124, 2196, 25, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5125, 2197, 1, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5126, 2197, 2, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5127, 2197, 25, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5128, 2197, 1, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5129, 2197, 2, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5130, 2197, 25, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5131, 2198, 1, 1, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5132, 2198, 2, 1, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5133, 2198, 25, 1, 6.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5134, 2198, 1, 2, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5135, 2198, 2, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5136, 2198, 25, 2, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5137, 2199, 1, 1, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5138, 2199, 2, 1, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5139, 2199, 25, 1, 3.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5140, 2199, 1, 2, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5141, 2199, 2, 2, 3.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5142, 2199, 25, 2, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5143, 2200, 1, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5144, 2200, 2, 1, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5145, 2200, 25, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5146, 2200, 1, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5147, 2200, 2, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5148, 2200, 25, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5149, 2201, 1, 1, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5150, 2201, 2, 1, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5151, 2201, 25, 1, 3.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5152, 2201, 1, 2, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5153, 2201, 2, 2, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5154, 2201, 25, 2, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5155, 2202, 1, 1, 2.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5156, 2202, 2, 1, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5157, 2202, 25, 1, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5158, 2202, 1, 2, 2.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5159, 2202, 2, 2, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5160, 2202, 25, 2, 3.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5161, 2203, 1, 1, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5162, 2203, 2, 1, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5163, 2203, 25, 1, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5164, 2203, 1, 2, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5165, 2203, 2, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5166, 2203, 25, 2, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5167, 2204, 1, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5168, 2204, 2, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5169, 2204, 25, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5170, 2204, 1, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5171, 2204, 2, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5172, 2204, 25, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5173, 2205, 1, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5174, 2205, 2, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5175, 2205, 25, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5176, 2205, 1, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5177, 2205, 2, 2, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5178, 2205, 25, 2, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5179, 2207, 3, 1, 3.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5180, 2207, 4, 1, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5181, 2207, 26, 1, 2.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5182, 2207, 3, 2, 2.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5183, 2207, 4, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5184, 2207, 26, 2, 2.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5185, 2208, 3, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5186, 2208, 4, 1, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5187, 2208, 26, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5188, 2208, 3, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5189, 2208, 4, 2, 3.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5190, 2208, 26, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5191, 2209, 3, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5192, 2209, 4, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5193, 2209, 26, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5194, 2209, 3, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5195, 2209, 4, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5196, 2209, 26, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5197, 2210, 3, 1, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5198, 2210, 4, 1, 3.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5199, 2210, 26, 1, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5200, 2210, 3, 2, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5201, 2210, 4, 2, 3.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5202, 2210, 26, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5203, 2206, 3, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5204, 2206, 4, 1, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5205, 2206, 26, 1, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5206, 2206, 3, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5207, 2206, 4, 2, 6.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5208, 2206, 26, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5209, 2211, 3, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5210, 2211, 4, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5211, 2211, 26, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5212, 2211, 3, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5213, 2211, 4, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5214, 2211, 26, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5215, 2212, 3, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5216, 2212, 4, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5217, 2212, 26, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5218, 2212, 3, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5219, 2212, 4, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5220, 2212, 26, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5221, 2213, 3, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5222, 2213, 4, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5223, 2213, 26, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5224, 2213, 3, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5225, 2213, 4, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5226, 2213, 26, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5227, 2214, 3, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5228, 2214, 4, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5229, 2214, 26, 1, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5230, 2214, 3, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5231, 2214, 4, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5232, 2214, 26, 2, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5233, 2215, 3, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5234, 2215, 4, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5235, 2215, 26, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5236, 2215, 3, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5237, 2215, 4, 2, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5238, 2215, 26, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5239, 2217, 3, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5240, 2217, 4, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5241, 2217, 26, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5242, 2217, 3, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5243, 2217, 4, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5244, 2217, 26, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5245, 2218, 3, 1, 3.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5246, 2218, 4, 1, 3.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5247, 2218, 26, 1, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5248, 2218, 3, 2, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5249, 2218, 4, 2, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5250, 2218, 26, 2, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5251, 2219, 3, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5252, 2219, 4, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5253, 2219, 26, 1, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5254, 2219, 3, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5255, 2219, 4, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5256, 2219, 26, 2, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5257, 2220, 3, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5258, 2220, 4, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5259, 2220, 26, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5260, 2220, 3, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5261, 2220, 4, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5262, 2220, 26, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5263, 2221, 5, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5264, 2221, 6, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5265, 2221, 27, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5266, 2222, 5, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5267, 2222, 6, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5268, 2222, 27, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5269, 2222, 5, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5270, 2222, 6, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5271, 2222, 27, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5272, 2223, 5, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5273, 2223, 6, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5274, 2223, 27, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5275, 2223, 5, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5276, 2223, 6, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5277, 2223, 27, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5278, 2224, 5, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5279, 2224, 6, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5280, 2224, 27, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5281, 2224, 5, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5282, 2224, 6, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5283, 2224, 27, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5284, 2225, 5, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5285, 2225, 6, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5286, 2225, 27, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5287, 2225, 5, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5288, 2225, 6, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5289, 2225, 27, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4059, 2016, 5, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4060, 2016, 6, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5290, 2016, 27, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4061, 2016, 5, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4062, 2016, 6, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5291, 2016, 27, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5292, 2227, 5, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5293, 2227, 6, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5294, 2227, 27, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5295, 2227, 5, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5296, 2227, 6, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5297, 2227, 27, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5298, 2228, 5, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5299, 2228, 6, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5300, 2228, 27, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5301, 2228, 5, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5302, 2228, 6, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5303, 2228, 27, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5304, 2229, 5, 1, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5305, 2229, 6, 1, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5306, 2229, 27, 1, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5307, 2229, 5, 2, 6.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5308, 2229, 6, 2, 6.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5309, 2229, 27, 2, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5310, 2226, 5, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5311, 2226, 6, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5312, 2226, 27, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5313, 2226, 5, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5314, 2226, 6, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5315, 2226, 27, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5316, 2230, 5, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5317, 2230, 6, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5318, 2230, 27, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5319, 2230, 5, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5320, 2230, 6, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5321, 2230, 27, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5322, 2231, 5, 1, 1.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5323, 2231, 6, 1, 2.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5324, 2231, 27, 1, 2.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5325, 2231, 5, 2, 1.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5326, 2231, 6, 2, 2.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5327, 2231, 27, 2, 2.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5328, 2232, 5, 1, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5329, 2232, 6, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5330, 2232, 27, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5331, 2232, 5, 2, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5332, 2232, 6, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5333, 2232, 27, 2, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5334, 2233, 5, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5335, 2233, 6, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5336, 2233, 27, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5337, 2233, 5, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5338, 2233, 6, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5339, 2233, 27, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5340, 2234, 5, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5341, 2234, 6, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5342, 2234, 27, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5343, 2234, 5, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5344, 2234, 6, 2, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5345, 2234, 27, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5346, 2250, 7, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5347, 2250, 8, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5348, 2250, 28, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5349, 2250, 7, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5350, 2250, 8, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5351, 2250, 28, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5352, 2235, 7, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5353, 2235, 8, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5354, 2235, 28, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5355, 2235, 7, 2, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5356, 2235, 8, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5357, 2235, 28, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5358, 2236, 7, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5359, 2236, 8, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5360, 2236, 28, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5361, 2236, 7, 2, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5362, 2236, 8, 2, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5363, 2236, 28, 2, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5364, 2237, 7, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5365, 2237, 8, 1, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5366, 2237, 28, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5367, 2237, 7, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5368, 2237, 8, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5369, 2237, 28, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5370, 2238, 7, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5371, 2238, 8, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5372, 2238, 28, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5373, 2238, 7, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5374, 2238, 8, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5375, 2238, 28, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5376, 2239, 7, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5377, 2239, 8, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5378, 2239, 28, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5379, 2239, 7, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5380, 2239, 8, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5381, 2239, 28, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5382, 2240, 7, 1, 3.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5383, 2240, 8, 1, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5384, 2240, 28, 1, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5385, 2240, 7, 2, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5386, 2240, 8, 2, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5387, 2240, 28, 2, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5388, 2241, 7, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5389, 2241, 8, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5390, 2241, 28, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5391, 2241, 7, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5392, 2241, 8, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5393, 2241, 28, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5394, 2242, 7, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5395, 2242, 8, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5396, 2242, 28, 1, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5397, 2242, 7, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5398, 2242, 8, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5399, 2242, 28, 2, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5400, 2243, 7, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5401, 2243, 8, 1, 6.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5402, 2243, 28, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5403, 2243, 7, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5404, 2243, 8, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5405, 2243, 28, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5406, 2244, 7, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5407, 2244, 8, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5408, 2244, 28, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5409, 2244, 7, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5410, 2244, 8, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5411, 2244, 28, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5412, 2245, 7, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5413, 2245, 8, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5414, 2245, 28, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5415, 2245, 7, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5416, 2245, 8, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5417, 2245, 28, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5418, 2246, 7, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5419, 2246, 8, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5420, 2246, 28, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5421, 2246, 7, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5422, 2246, 8, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5423, 2246, 28, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5424, 2247, 7, 1, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5425, 2247, 8, 1, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5426, 2247, 28, 1, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5427, 2247, 7, 2, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5428, 2247, 8, 2, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5429, 2247, 28, 2, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5430, 2248, 7, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5431, 2248, 8, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5432, 2248, 28, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5433, 2248, 7, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5434, 2248, 8, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5435, 2248, 28, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5436, 2249, 7, 1, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5437, 2249, 8, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5438, 2249, 28, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5439, 2249, 7, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5440, 2249, 8, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5441, 2249, 28, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5442, 2260, 9, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5443, 2260, 10, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5444, 2260, 29, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5445, 2260, 9, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5446, 2260, 10, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5447, 2260, 29, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5448, 2251, 9, 1, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5449, 2251, 10, 1, 6.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5450, 2251, 29, 1, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5451, 2251, 9, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5452, 2251, 10, 2, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5453, 2251, 29, 2, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5454, 2252, 9, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5455, 2252, 10, 1, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5456, 2252, 29, 1, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5457, 2252, 9, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5458, 2252, 10, 2, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5459, 2252, 29, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5460, 2253, 9, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5461, 2253, 10, 1, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5462, 2253, 29, 1, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5463, 2253, 9, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5464, 2253, 10, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5465, 2253, 29, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5466, 2254, 9, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5467, 2254, 10, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5468, 2254, 29, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5469, 2254, 9, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5470, 2254, 10, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5471, 2254, 29, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5472, 2256, 9, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5473, 2256, 10, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5474, 2256, 29, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5475, 2256, 9, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5476, 2256, 10, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5477, 2256, 29, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5478, 2257, 9, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5479, 2257, 10, 1, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5480, 2257, 29, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5481, 2257, 9, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5482, 2257, 10, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5483, 2257, 29, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5484, 2258, 9, 1, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5485, 2258, 10, 1, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5486, 2258, 29, 1, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5487, 2258, 9, 2, 2.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5488, 2258, 10, 2, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5489, 2258, 29, 2, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5490, 2259, 9, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5491, 2259, 10, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5492, 2259, 29, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5493, 2259, 9, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5494, 2259, 10, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5495, 2259, 29, 2, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5496, 2261, 9, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5497, 2261, 10, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5498, 2261, 29, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5499, 2261, 9, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5500, 2261, 10, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5501, 2261, 29, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5502, 2262, 9, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5503, 2262, 10, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5504, 2262, 29, 1, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5505, 2262, 9, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5506, 2262, 10, 2, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5507, 2262, 29, 2, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5508, 2263, 9, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5509, 2263, 10, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5510, 2263, 29, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5511, 2263, 9, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5512, 2263, 10, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5513, 2263, 29, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5514, 2264, 9, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5515, 2264, 10, 1, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5516, 2264, 29, 1, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5517, 2264, 9, 2, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5518, 2264, 10, 2, 6.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5519, 2264, 29, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5520, 2265, 11, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5521, 2265, 12, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5522, 2265, 30, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5523, 2265, 11, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5524, 2265, 12, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5525, 2265, 30, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5526, 2266, 11, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5527, 2266, 12, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5528, 2266, 30, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5529, 2266, 11, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5530, 2266, 12, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5531, 2266, 30, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5532, 2267, 11, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5533, 2267, 12, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5534, 2267, 30, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5535, 2267, 11, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5536, 2267, 12, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5537, 2267, 30, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5538, 2268, 11, 1, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5539, 2268, 12, 1, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5540, 2268, 30, 1, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5541, 2268, 11, 2, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5542, 2268, 12, 2, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5543, 2268, 30, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5544, 2269, 11, 1, 6.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5545, 2269, 12, 1, 6.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5546, 2269, 30, 1, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5547, 2269, 11, 2, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5548, 2269, 12, 2, 6.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5549, 2269, 30, 2, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5550, 2284, 11, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5551, 2284, 12, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5552, 2284, 30, 1, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5553, 2284, 11, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5554, 2284, 12, 2, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5555, 2284, 30, 2, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5556, 2270, 11, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5557, 2270, 12, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5558, 2270, 30, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5559, 2270, 11, 2, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5560, 2270, 12, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5561, 2270, 30, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5562, 2271, 11, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5563, 2271, 12, 1, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5564, 2271, 30, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5565, 2271, 11, 2, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5566, 2271, 12, 2, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5567, 2271, 30, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5568, 2272, 11, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5569, 2272, 12, 1, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5570, 2272, 30, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5571, 2272, 11, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5572, 2272, 12, 2, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5573, 2272, 30, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5574, 2273, 11, 1, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5575, 2273, 12, 1, 6.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5576, 2273, 30, 1, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5577, 2273, 11, 2, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5578, 2273, 12, 2, 6.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5579, 2273, 30, 2, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5580, 2274, 11, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5581, 2274, 12, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5582, 2274, 30, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5583, 2274, 11, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5584, 2274, 12, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5585, 2274, 30, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5586, 2275, 11, 1, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5587, 2275, 12, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5588, 2275, 30, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5589, 2275, 11, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5590, 2275, 12, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5591, 2275, 30, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5592, 2276, 11, 1, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5593, 2276, 12, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5594, 2276, 30, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5595, 2276, 11, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5596, 2276, 12, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5597, 2276, 30, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5598, 2277, 11, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5599, 2277, 12, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5600, 2277, 30, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5601, 2277, 11, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5602, 2277, 12, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5603, 2277, 30, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5604, 2278, 11, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5605, 2278, 12, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5606, 2278, 30, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5607, 2278, 11, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5608, 2278, 12, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5609, 2278, 30, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5610, 2279, 11, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5611, 2279, 12, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5612, 2279, 30, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5613, 2279, 11, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5614, 2279, 12, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5615, 2279, 30, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4005, 2002, 13, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4006, 2002, 14, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5616, 2002, 31, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4007, 2002, 13, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4008, 2002, 14, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5617, 2002, 31, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5618, 2281, 13, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5619, 2281, 14, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5620, 2281, 31, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5621, 2281, 13, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5622, 2281, 14, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5623, 2281, 31, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5624, 2282, 13, 1, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5625, 2282, 14, 1, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5626, 2282, 31, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5627, 2282, 13, 2, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5628, 2282, 14, 2, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5629, 2282, 31, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5630, 2283, 13, 1, 6.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5631, 2283, 14, 1, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5632, 2283, 31, 1, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5633, 2283, 13, 2, 6.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5634, 2283, 14, 2, 6.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5635, 2283, 31, 2, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4029, 2008, 13, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4030, 2008, 14, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5636, 2008, 31, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4031, 2008, 13, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4032, 2008, 14, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5637, 2008, 31, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5638, 2285, 13, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5639, 2285, 14, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5640, 2285, 31, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5641, 2285, 13, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5642, 2285, 14, 2, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5643, 2285, 31, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5644, 2286, 13, 1, 2.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5645, 2286, 14, 1, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5646, 2286, 31, 1, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5647, 2286, 13, 2, 3.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5648, 2286, 14, 2, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5649, 2286, 31, 2, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5650, 2287, 13, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5651, 2287, 14, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5652, 2287, 31, 1, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5653, 2287, 13, 2, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5654, 2287, 14, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5655, 2287, 31, 2, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5656, 2288, 13, 1, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5657, 2288, 14, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5658, 2288, 31, 1, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5659, 2288, 13, 2, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5660, 2288, 14, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5661, 2288, 31, 2, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5662, 2289, 13, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5663, 2289, 14, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5664, 2289, 31, 1, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5665, 2289, 13, 2, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5666, 2289, 14, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5667, 2289, 31, 2, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5668, 2290, 13, 1, 6.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5669, 2290, 14, 1, 6.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5670, 2290, 31, 1, 6.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5671, 2290, 13, 2, 6.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5672, 2290, 14, 2, 6.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5673, 2290, 31, 2, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5674, 2291, 13, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5675, 2291, 14, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5676, 2291, 31, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5677, 2291, 13, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5678, 2291, 14, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5679, 2291, 31, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5680, 2292, 13, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5681, 2292, 14, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5682, 2292, 31, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5683, 2292, 13, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5684, 2292, 14, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5685, 2292, 31, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5686, 2293, 13, 1, 2.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5687, 2293, 14, 1, 2.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5688, 2293, 31, 1, 2.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5689, 2293, 13, 2, 2.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5690, 2293, 14, 2, 2.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5691, 2293, 31, 2, 2.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4013, 2004, 15, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4014, 2004, 16, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5692, 2004, 32, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4015, 2004, 15, 2, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4016, 2004, 16, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5693, 2004, 32, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4055, 2015, 15, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4056, 2015, 16, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5694, 2015, 32, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4057, 2015, 15, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4058, 2015, 16, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5695, 2015, 32, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5696, 2295, 15, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5697, 2295, 16, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5698, 2295, 32, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5699, 2295, 15, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5700, 2295, 16, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5701, 2295, 32, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5702, 2296, 15, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5703, 2296, 16, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5704, 2296, 32, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5705, 2296, 15, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5706, 2296, 16, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5707, 2296, 32, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5708, 2297, 15, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5709, 2297, 16, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5710, 2297, 32, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5711, 2297, 15, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5712, 2297, 16, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5713, 2297, 32, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5714, 2298, 15, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5715, 2298, 16, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5716, 2298, 32, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5717, 2298, 15, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5718, 2298, 16, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5719, 2298, 32, 2, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5720, 2299, 15, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5721, 2299, 16, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5722, 2299, 32, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5723, 2299, 15, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5724, 2299, 16, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5725, 2299, 32, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5726, 2300, 15, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5727, 2300, 16, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5728, 2300, 32, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5729, 2300, 15, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5730, 2300, 16, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5731, 2300, 32, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5732, 2301, 15, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5733, 2301, 16, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5734, 2301, 32, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5735, 2301, 15, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5736, 2301, 16, 2, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5737, 2301, 32, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5738, 2294, 15, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5739, 2294, 16, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5740, 2294, 32, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5741, 2294, 15, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5742, 2294, 16, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5743, 2294, 32, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5744, 2302, 15, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5745, 2302, 16, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5746, 2302, 32, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5747, 2302, 15, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5748, 2302, 16, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5749, 2302, 32, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5750, 2303, 15, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5751, 2303, 16, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5752, 2303, 32, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5753, 2303, 15, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5754, 2303, 16, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5755, 2303, 32, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5756, 2304, 15, 1, 6.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5757, 2304, 16, 1, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5758, 2304, 32, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5759, 2304, 15, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5760, 2304, 16, 2, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5761, 2304, 32, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5762, 2305, 15, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5763, 2305, 16, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5764, 2305, 32, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5765, 2305, 15, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5766, 2305, 16, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5767, 2305, 32, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5768, 2306, 17, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5769, 2306, 18, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5770, 2306, 33, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5771, 2306, 17, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5772, 2306, 18, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5773, 2306, 33, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5774, 2307, 17, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5775, 2307, 18, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5776, 2307, 33, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5777, 2307, 17, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5778, 2307, 18, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5779, 2307, 33, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5780, 2308, 17, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5781, 2308, 18, 1, 6.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5782, 2308, 33, 1, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5783, 2308, 17, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5784, 2308, 18, 2, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5785, 2308, 33, 2, 6.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5786, 2309, 17, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5787, 2309, 18, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5788, 2309, 33, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5789, 2309, 17, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5790, 2309, 18, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5791, 2309, 33, 2, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5792, 2310, 17, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5793, 2310, 18, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5794, 2310, 33, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5795, 2310, 17, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5796, 2310, 18, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5797, 2310, 33, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4021, 2006, 17, 1, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4022, 2006, 18, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5798, 2006, 33, 1, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4023, 2006, 17, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4024, 2006, 18, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5799, 2006, 33, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4053, 2014, 17, 1, 3.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4054, 2014, 18, 1, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5800, 2014, 33, 1, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5801, 2311, 17, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5802, 2311, 18, 1, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5803, 2311, 33, 1, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5804, 2311, 17, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5805, 2311, 18, 2, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5806, 2311, 33, 2, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5807, 2312, 17, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5808, 2312, 18, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5809, 2312, 33, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5810, 2312, 17, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5811, 2312, 18, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5812, 2312, 33, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5813, 2313, 17, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5814, 2313, 18, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5815, 2313, 33, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5816, 2313, 17, 2, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5817, 2313, 18, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5818, 2313, 33, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4037, 2010, 17, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4038, 2010, 18, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5819, 2010, 33, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4039, 2010, 17, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4040, 2010, 18, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5820, 2010, 33, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5821, 2314, 17, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5822, 2314, 18, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5823, 2314, 33, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5824, 2315, 17, 1, 2.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5825, 2315, 18, 1, 2.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5826, 2315, 33, 1, 2.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5827, 2315, 17, 2, 2.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5828, 2315, 18, 2, 2.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5829, 2315, 33, 2, 2.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5830, 2316, 17, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5831, 2316, 18, 1, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5832, 2316, 33, 1, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5833, 2316, 17, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5834, 2316, 18, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5835, 2316, 33, 2, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5836, 2317, 17, 1, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5837, 2317, 18, 1, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5838, 2317, 33, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5839, 2317, 17, 2, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5840, 2317, 18, 2, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5841, 2317, 33, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5842, 2318, 19, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5843, 2318, 20, 1, 3.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5844, 2318, 34, 1, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5845, 2318, 19, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5846, 2318, 20, 2, 2.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5847, 2318, 34, 2, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5848, 2319, 19, 1, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5849, 2319, 20, 1, 6.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5850, 2319, 34, 1, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5851, 2319, 19, 2, 6.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5852, 2319, 20, 2, 6.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5853, 2319, 34, 2, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5854, 2320, 19, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5855, 2320, 20, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5856, 2320, 34, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5857, 2320, 19, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5858, 2320, 20, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5859, 2320, 34, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5860, 2321, 19, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5861, 2321, 20, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5862, 2321, 34, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5863, 2321, 19, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5864, 2321, 20, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5865, 2321, 34, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5866, 2322, 19, 1, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5867, 2322, 20, 1, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5868, 2322, 34, 1, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5869, 2322, 19, 2, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5870, 2322, 20, 2, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5871, 2322, 34, 2, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5872, 2323, 19, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5873, 2323, 20, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5874, 2323, 34, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5875, 2323, 19, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5876, 2323, 20, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5877, 2323, 34, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5878, 2324, 19, 1, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5879, 2324, 20, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5880, 2324, 34, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5881, 2324, 19, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5882, 2324, 20, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5883, 2324, 34, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5884, 2325, 19, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5885, 2325, 20, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5886, 2325, 34, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5887, 2325, 19, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5888, 2325, 20, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5889, 2325, 34, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5890, 2326, 19, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5891, 2326, 20, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5892, 2326, 34, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5893, 2326, 19, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5894, 2326, 20, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5895, 2326, 34, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5896, 2327, 19, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5897, 2327, 20, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5898, 2327, 34, 1, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5899, 2327, 19, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5900, 2327, 20, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5901, 2327, 34, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4045, 2012, 19, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4046, 2012, 20, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5902, 2012, 34, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4047, 2012, 19, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4048, 2012, 20, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5903, 2012, 34, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5904, 2343, 19, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5905, 2343, 20, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5906, 2343, 34, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5907, 2343, 19, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5908, 2343, 20, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5909, 2343, 34, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5910, 2328, 19, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5911, 2328, 20, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5912, 2328, 34, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5913, 2328, 19, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5914, 2328, 20, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5915, 2328, 34, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5916, 2329, 19, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5917, 2329, 20, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5918, 2329, 34, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5919, 2329, 19, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5920, 2329, 20, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5921, 2329, 34, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5922, 2330, 19, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5923, 2330, 20, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5924, 2330, 34, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5925, 2330, 19, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5926, 2330, 20, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5927, 2330, 34, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5928, 2331, 19, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5929, 2331, 20, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5930, 2331, 34, 1, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5931, 2331, 19, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5932, 2331, 20, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5933, 2331, 34, 2, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5934, 2332, 21, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5935, 2332, 22, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5936, 2332, 35, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5937, 2332, 21, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5938, 2332, 22, 2, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5939, 2332, 35, 2, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5940, 2333, 21, 1, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5941, 2333, 22, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5942, 2333, 35, 1, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5943, 2333, 21, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5944, 2333, 22, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5945, 2333, 35, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5946, 2334, 21, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5947, 2334, 22, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5948, 2334, 35, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5949, 2334, 21, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5950, 2334, 22, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5951, 2334, 35, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5952, 2335, 21, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5953, 2335, 22, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5954, 2335, 35, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5955, 2335, 21, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5956, 2335, 22, 2, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5957, 2335, 35, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5958, 2336, 21, 1, 3.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5959, 2336, 22, 1, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5960, 2336, 35, 1, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5961, 2336, 21, 2, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5962, 2336, 22, 2, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5963, 2336, 35, 2, 3.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5964, 2337, 21, 1, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5965, 2337, 22, 1, 2.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5966, 2337, 35, 1, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5967, 2337, 21, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5968, 2337, 22, 2, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5969, 2337, 35, 2, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5970, 2338, 21, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5971, 2338, 22, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5972, 2338, 35, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5973, 2338, 21, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5974, 2338, 22, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5975, 2338, 35, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5976, 2339, 21, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5977, 2339, 22, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5978, 2339, 35, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5979, 2339, 21, 2, 6.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5980, 2339, 22, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5981, 2339, 35, 2, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5982, 2340, 21, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5983, 2340, 22, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5984, 2340, 35, 1, 4.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5985, 2340, 21, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5986, 2340, 22, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5987, 2340, 35, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5988, 2341, 21, 1, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5989, 2341, 22, 1, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5990, 2341, 35, 1, 6.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5991, 2341, 21, 2, 6.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5992, 2341, 22, 2, 6.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5993, 2341, 35, 2, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4063, 2017, 21, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4064, 2017, 22, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5994, 2017, 35, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4065, 2017, 21, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (4066, 2017, 22, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5995, 2017, 35, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5996, 2342, 21, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5997, 2342, 22, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5998, 2342, 35, 1, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (5999, 2342, 21, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6000, 2342, 22, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6001, 2342, 35, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6002, 2344, 21, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6003, 2344, 22, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6004, 2344, 35, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6005, 2344, 21, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6006, 2344, 22, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6007, 2344, 35, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6008, 2345, 21, 1, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6009, 2345, 22, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6010, 2345, 35, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6011, 2345, 21, 2, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6012, 2345, 22, 2, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6013, 2345, 35, 2, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6014, 2351, 23, 1, 7.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6015, 2351, 24, 1, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6016, 2351, 36, 1, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6017, 2351, 23, 2, 7.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6018, 2351, 24, 2, 6.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6019, 2351, 36, 2, 6.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6020, 2346, 23, 1, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6021, 2346, 24, 1, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6022, 2346, 36, 1, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6023, 2346, 23, 2, 4.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6024, 2346, 24, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6025, 2346, 36, 2, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6026, 2347, 23, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6027, 2347, 24, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6028, 2347, 36, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6029, 2347, 23, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6030, 2347, 24, 2, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6031, 2347, 36, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6032, 2348, 23, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6033, 2348, 24, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6034, 2348, 36, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6035, 2348, 23, 2, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6036, 2348, 24, 2, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6037, 2348, 36, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6038, 2349, 23, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6039, 2349, 24, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6040, 2349, 36, 1, 5.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6041, 2349, 23, 2, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6042, 2349, 24, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6043, 2349, 36, 2, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6044, 2350, 23, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6045, 2350, 24, 1, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6046, 2350, 36, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6047, 2350, 23, 2, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6048, 2350, 24, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6049, 2350, 36, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6050, 2352, 23, 1, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6051, 2352, 24, 1, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6052, 2352, 36, 1, 3.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6053, 2352, 23, 2, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6054, 2352, 24, 2, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6055, 2352, 36, 2, 3.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6056, 2353, 23, 1, 3.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6057, 2353, 24, 1, 3.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6058, 2353, 36, 1, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6059, 2353, 23, 2, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6060, 2353, 24, 2, 3.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6061, 2353, 36, 2, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6062, 2354, 23, 1, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6063, 2354, 24, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6064, 2354, 36, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6065, 2354, 23, 2, 3.9);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6066, 2354, 24, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6067, 2354, 36, 2, 3.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6068, 2355, 23, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6069, 2355, 24, 1, 4.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6070, 2355, 36, 1, 4.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6071, 2355, 23, 2, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6072, 2355, 24, 2, 4.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6073, 2355, 36, 2, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6074, 2357, 23, 1, 4.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6075, 2357, 24, 1, 4.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6076, 2357, 36, 1, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6077, 2357, 23, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6078, 2357, 24, 2, 4.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6079, 2357, 36, 2, 4.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6080, 2358, 23, 1, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6081, 2358, 24, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6082, 2358, 36, 1, 5.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6083, 2358, 23, 2, 6.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6084, 2358, 24, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6085, 2358, 36, 2, 6.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6086, 2359, 23, 1, 5.7);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6087, 2359, 24, 1, 5.6);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6088, 2359, 36, 1, 5.4);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6089, 2359, 23, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6090, 2359, 24, 2, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6091, 2359, 36, 2, 5.2);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6092, 2360, 23, 1, 4.8);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6093, 2360, 24, 1, 5.3);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6094, 2360, 36, 1, 5.1);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6095, 2360, 23, 2, 5.0);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6096, 2360, 24, 2, 5.5);
+
+INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
+VALUES (6097, 2360, 36, 2, 5.5);
 
 /* ============================================================
    INSERTS - DIAGNOSTICO_ESTUDIANTE
