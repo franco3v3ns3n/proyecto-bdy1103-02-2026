@@ -333,589 +333,589 @@ VALUES (3, 'Escuela Publica Valle Verde');
    ============================================================ */
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1012, 'Ayodele', 'Adeniran', DATE '2007-01-05', 'EGRESADO');
+VALUES (10001, 'Ayodele', 'Adeniran', DATE '2007-01-05', 'EGRESADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1013, 'Farai', 'Chigova', DATE '2007-01-29', 'EGRESADO');
+VALUES (10002, 'Farai', 'Chigova', DATE '2007-01-29', 'EGRESADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1014, 'Themba', 'Mthethwa', DATE '2007-02-20', 'EGRESADO');
+VALUES (10003, 'Themba', 'Mthethwa', DATE '2007-02-20', 'EGRESADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1015, 'Rehema', 'Mwakipesile', DATE '2007-03-16', 'EGRESADO');
+VALUES (10004, 'Rehema', 'Mwakipesile', DATE '2007-03-16', 'EGRESADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1016, 'Temitope', 'Balogun', DATE '2007-04-09', 'EGRESADO');
+VALUES (10005, 'Temitope', 'Balogun', DATE '2007-04-09', 'EGRESADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1017, 'Emeka', 'Umeh', DATE '2007-05-03', 'EGRESADO');
+VALUES (10006, 'Emeka', 'Umeh', DATE '2007-05-03', 'EGRESADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1018, 'Zodwa', 'Mhlongo', DATE '2007-05-27', 'EGRESADO');
+VALUES (10007, 'Zodwa', 'Mhlongo', DATE '2007-05-27', 'EGRESADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1007, 'Fatima', 'Traore', DATE '2007-06-19', 'EGRESADO');
+VALUES (10008, 'Fatima', 'Traore', DATE '2007-06-19', 'EGRESADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1019, 'Nolwazi', 'Zulu', DATE '2007-07-14', 'EGRESADO');
+VALUES (10009, 'Nolwazi', 'Zulu', DATE '2007-07-14', 'EGRESADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1020, 'Bukola', 'Akinola', DATE '2007-08-07', 'EGRESADO');
+VALUES (10010, 'Bukola', 'Akinola', DATE '2007-08-07', 'EGRESADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1021, 'Modupe', 'Salami', DATE '2007-08-31', 'EGRESADO');
+VALUES (10011, 'Modupe', 'Salami', DATE '2007-08-31', 'EGRESADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1022, 'Kalkidan', 'Hagos', DATE '2007-09-24', 'EGRESADO');
+VALUES (10012, 'Kalkidan', 'Hagos', DATE '2007-09-24', 'EGRESADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1023, 'Nnamdi', 'Madu', DATE '2007-10-18', 'EGRESADO');
+VALUES (10013, 'Nnamdi', 'Madu', DATE '2007-10-18', 'EGRESADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1024, 'Yonatan', 'Wolde', DATE '2007-11-11', 'EGRESADO');
+VALUES (10014, 'Yonatan', 'Wolde', DATE '2007-11-11', 'EGRESADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1025, 'Ato', 'Quartey', DATE '2007-12-05', 'EGRESADO');
+VALUES (10015, 'Ato', 'Quartey', DATE '2007-12-05', 'EGRESADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1026, 'Abebe', 'Desta', DATE '2008-01-05', 'ACTIVO');
+VALUES (10016, 'Abebe', 'Desta', DATE '2008-01-05', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1027, 'Adjoa', 'Nyarko', DATE '2008-01-29', 'RETIRADO');
+VALUES (10017, 'Adjoa', 'Nyarko', DATE '2008-01-29', 'RETIRADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1028, 'Saba', 'Tesfaye', DATE '2008-02-20', 'ACTIVO');
+VALUES (10018, 'Saba', 'Tesfaye', DATE '2008-02-20', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1029, 'Yaa', 'Opoku', DATE '2008-03-16', 'ACTIVO');
+VALUES (10019, 'Yaa', 'Opoku', DATE '2008-03-16', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1030, 'Munashe', 'Mangwende', DATE '2008-04-09', 'ACTIVO');
+VALUES (10020, 'Munashe', 'Mangwende', DATE '2008-04-09', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1031, 'Binta', 'Diarra', DATE '2008-05-03', 'ACTIVO');
+VALUES (10021, 'Binta', 'Diarra', DATE '2008-05-03', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1032, 'Hamisi', 'Kimaro', DATE '2008-05-27', 'ACTIVO');
+VALUES (10022, 'Hamisi', 'Kimaro', DATE '2008-05-27', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1033, 'Henok', 'Tekle', DATE '2008-07-02', 'ACTIVO');
+VALUES (10023, 'Henok', 'Tekle', DATE '2008-07-02', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1034, 'Kelechi', 'Udeh', DATE '2008-07-26', 'ACTIVO');
+VALUES (10024, 'Kelechi', 'Udeh', DATE '2008-07-26', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1035, 'Onyeka', 'Nwankwo', DATE '2008-08-19', 'ACTIVO');
+VALUES (10025, 'Onyeka', 'Nwankwo', DATE '2008-08-19', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1036, 'Zuberi', 'Mrema', DATE '2008-09-12', 'ACTIVO');
+VALUES (10026, 'Zuberi', 'Mrema', DATE '2008-09-12', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1037, 'Ngozi', 'Chukwu', DATE '2008-10-06', 'ACTIVO');
+VALUES (10027, 'Ngozi', 'Chukwu', DATE '2008-10-06', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1038, 'Hamisi', 'Bakari', DATE '2008-10-30', 'ACTIVO');
+VALUES (10028, 'Hamisi', 'Bakari', DATE '2008-10-30', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1039, 'Salim', 'Mussa', DATE '2008-11-23', 'ACTIVO');
+VALUES (10029, 'Salim', 'Mussa', DATE '2008-11-23', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1040, 'Esi', 'Danso', DATE '2008-12-17', 'ACTIVO');
+VALUES (10030, 'Esi', 'Danso', DATE '2008-12-17', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1041, 'Zuberi', 'Suleiman', DATE '2009-01-05', 'ACTIVO');
+VALUES (10031, 'Zuberi', 'Suleiman', DATE '2009-01-05', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1042, 'Uche', 'Ekwueme', DATE '2009-01-29', 'ACTIVO');
+VALUES (10032, 'Uche', 'Ekwueme', DATE '2009-01-29', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1043, 'Asha', 'Mhando', DATE '2009-02-20', 'ACTIVO');
+VALUES (10033, 'Asha', 'Mhando', DATE '2009-02-20', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1044, 'Thandiwe', 'Tshabalala', DATE '2009-03-16', 'ACTIVO');
+VALUES (10034, 'Thandiwe', 'Tshabalala', DATE '2009-03-16', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1011, 'Ibrahim', 'Sesay', DATE '2009-04-12', 'ACTIVO');
+VALUES (10035, 'Ibrahim', 'Sesay', DATE '2009-04-12', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1045, 'Ibrahima', 'Diallo', DATE '2009-04-21', 'ACTIVO');
+VALUES (10036, 'Ibrahima', 'Diallo', DATE '2009-04-21', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1046, 'Akosua', 'Acheampong', DATE '2009-05-15', 'ACTIVO');
+VALUES (10037, 'Akosua', 'Acheampong', DATE '2009-05-15', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1047, 'Subira', 'Suleiman', DATE '2009-06-20', 'ACTIVO');
+VALUES (10038, 'Subira', 'Suleiman', DATE '2009-06-20', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1048, 'Asha', 'Rashidi', DATE '2009-07-14', 'ACTIVO');
+VALUES (10039, 'Asha', 'Rashidi', DATE '2009-07-14', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1049, 'Aminata', 'Fall', DATE '2009-08-07', 'ACTIVO');
+VALUES (10040, 'Aminata', 'Fall', DATE '2009-08-07', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1050, 'Dawit', 'Haile', DATE '2009-08-31', 'ACTIVO');
+VALUES (10041, 'Dawit', 'Haile', DATE '2009-08-31', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1051, 'Rahel', 'Ayele', DATE '2009-09-24', 'ACTIVO');
+VALUES (10042, 'Rahel', 'Ayele', DATE '2009-09-24', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1052, 'Nnamdi', 'Okonkwo', DATE '2009-10-18', 'ACTIVO');
+VALUES (10043, 'Nnamdi', 'Okonkwo', DATE '2009-10-18', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1053, 'Sekou', 'Traore', DATE '2009-11-11', 'ACTIVO');
+VALUES (10044, 'Sekou', 'Traore', DATE '2009-11-11', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1054, 'Amani', 'Mrema', DATE '2009-12-05', 'ACTIVO');
+VALUES (10045, 'Amani', 'Mrema', DATE '2009-12-05', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1055, 'Femi', 'Ajayi', DATE '2010-01-05', 'ACTIVO');
+VALUES (10046, 'Femi', 'Ajayi', DATE '2010-01-05', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1069, 'Funmilayo', 'Falade', DATE '2010-01-29', 'ACTIVO');
+VALUES (10047, 'Funmilayo', 'Falade', DATE '2010-01-29', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1056, 'Chinonso', 'Onoh', DATE '2010-02-08', 'ACTIVO');
+VALUES (10048, 'Chinonso', 'Onoh', DATE '2010-02-08', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1057, 'Subira', 'Hamisi', DATE '2010-03-04', 'ACTIVO');
+VALUES (10049, 'Subira', 'Hamisi', DATE '2010-03-04', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1058, 'Henok', 'Mekonnen', DATE '2010-03-28', 'ACTIVO');
+VALUES (10050, 'Henok', 'Mekonnen', DATE '2010-03-28', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1059, 'Neema', 'Mwakyembe', DATE '2010-04-21', 'ACTIVO');
+VALUES (10051, 'Neema', 'Mwakyembe', DATE '2010-04-21', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1060, 'Eden', 'Abraha', DATE '2010-05-15', 'ACTIVO');
+VALUES (10052, 'Eden', 'Abraha', DATE '2010-05-15', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1061, 'Abena', 'Antwi', DATE '2010-07-02', 'ACTIVO');
+VALUES (10053, 'Abena', 'Antwi', DATE '2010-07-02', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1062, 'Takudzwa', 'Chikore', DATE '2010-07-26', 'ACTIVO');
+VALUES (10054, 'Takudzwa', 'Chikore', DATE '2010-07-26', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1063, 'Mandla', 'Cele', DATE '2010-08-19', 'ACTIVO');
+VALUES (10055, 'Mandla', 'Cele', DATE '2010-08-19', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1064, 'Nahom', 'Alemu', DATE '2010-09-12', 'ACTIVO');
+VALUES (10056, 'Nahom', 'Alemu', DATE '2010-09-12', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1065, 'Chiamaka', 'Nwosu', DATE '2010-10-06', 'ACTIVO');
+VALUES (10057, 'Chiamaka', 'Nwosu', DATE '2010-10-06', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1066, 'Poku', 'Frimpong', DATE '2010-10-30', 'ACTIVO');
+VALUES (10058, 'Poku', 'Frimpong', DATE '2010-10-30', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1006, 'Kwame', 'Boateng', DATE '2010-11-30', 'ACTIVO');
+VALUES (10059, 'Kwame', 'Boateng', DATE '2010-11-30', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1067, 'Malaika', 'Kweka', DATE '2010-12-05', 'ACTIVO');
+VALUES (10060, 'Malaika', 'Kweka', DATE '2010-12-05', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1068, 'Araba', 'Asante', DATE '2011-01-05', 'ACTIVO');
+VALUES (10061, 'Araba', 'Asante', DATE '2011-01-05', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1008, 'Joseph', 'Okoro', DATE '2011-01-25', 'RETIRADO');
+VALUES (10062, 'Joseph', 'Okoro', DATE '2011-01-25', 'RETIRADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1070, 'Kehinde', 'Ojo', DATE '2011-02-20', 'RETIRADO');
+VALUES (10063, 'Kehinde', 'Ojo', DATE '2011-02-20', 'RETIRADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1071, 'Kelechi', 'Kalu', DATE '2011-03-16', 'ACTIVO');
+VALUES (10064, 'Kelechi', 'Kalu', DATE '2011-03-16', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1072, 'Tapiwa', 'Mupfumi', DATE '2011-04-09', 'ACTIVO');
+VALUES (10065, 'Tapiwa', 'Mupfumi', DATE '2011-04-09', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1073, 'Nuru', 'Mrema', DATE '2011-05-03', 'ACTIVO');
+VALUES (10066, 'Nuru', 'Mrema', DATE '2011-05-03', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1074, 'Henok', 'Berhane', DATE '2011-05-27', 'ACTIVO');
+VALUES (10067, 'Henok', 'Berhane', DATE '2011-05-27', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1005, 'Grace', 'Ndlovu', DATE '2011-07-08', 'ACTIVO');
+VALUES (10068, 'Grace', 'Ndlovu', DATE '2011-07-08', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1075, 'Uche', 'Okonkwo', DATE '2011-07-26', 'ACTIVO');
+VALUES (10069, 'Uche', 'Okonkwo', DATE '2011-07-26', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1076, 'Sena', 'Asante', DATE '2011-08-19', 'ACTIVO');
+VALUES (10070, 'Sena', 'Asante', DATE '2011-08-19', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1077, 'Yared', 'Bekele', DATE '2011-09-12', 'ACTIVO');
+VALUES (10071, 'Yared', 'Bekele', DATE '2011-09-12', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1078, 'Modupe', 'Akande', DATE '2011-10-06', 'ACTIVO');
+VALUES (10072, 'Modupe', 'Akande', DATE '2011-10-06', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1079, 'Saida', 'Hamisi', DATE '2011-10-30', 'ACTIVO');
+VALUES (10073, 'Saida', 'Hamisi', DATE '2011-10-30', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1080, 'Vimbai', 'Chiwenga', DATE '2011-11-23', 'ACTIVO');
+VALUES (10074, 'Vimbai', 'Chiwenga', DATE '2011-11-23', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1003, 'Mariam', 'Diallo', DATE '2011-12-20', 'ACTIVO');
+VALUES (10075, 'Mariam', 'Diallo', DATE '2011-12-20', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1081, 'Adaeze', 'Ibe', DATE '2012-01-05', 'ACTIVO');
+VALUES (10076, 'Adaeze', 'Ibe', DATE '2012-01-05', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1082, 'Saida', 'Magesa', DATE '2012-01-29', 'ACTIVO');
+VALUES (10077, 'Saida', 'Magesa', DATE '2012-01-29', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1009, 'Esther', 'Adebayo', DATE '2012-02-10', 'ACTIVO');
+VALUES (10078, 'Esther', 'Adebayo', DATE '2012-02-10', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1004, 'Samuel', 'Kofi', DATE '2012-03-11', 'ACTIVO');
+VALUES (10079, 'Samuel', 'Kofi', DATE '2012-03-11', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1083, 'Damilola', 'Ajayi', DATE '2012-03-16', 'ACTIVO');
+VALUES (10080, 'Damilola', 'Ajayi', DATE '2012-03-16', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1084, 'Ikechukwu', 'Okonkwo', DATE '2012-04-09', 'ACTIVO');
+VALUES (10081, 'Ikechukwu', 'Okonkwo', DATE '2012-04-09', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1085, 'Vimbai', 'Mutasa', DATE '2012-05-15', 'ACTIVO');
+VALUES (10082, 'Vimbai', 'Mutasa', DATE '2012-05-15', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1086, 'Bahati', 'Hamisi', DATE '2012-06-20', 'ACTIVO');
+VALUES (10083, 'Bahati', 'Hamisi', DATE '2012-06-20', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1087, 'Adama', 'Jallow', DATE '2012-07-14', 'ACTIVO');
+VALUES (10084, 'Adama', 'Jallow', DATE '2012-07-14', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1088, 'Uzoma', 'Nwafor', DATE '2012-08-07', 'ACTIVO');
+VALUES (10085, 'Uzoma', 'Nwafor', DATE '2012-08-07', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1002, 'Daniel', 'Mensah', DATE '2012-09-02', 'ACTIVO');
+VALUES (10086, 'Daniel', 'Mensah', DATE '2012-09-02', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1089, 'Kofi', 'Sarpong', DATE '2012-09-24', 'ACTIVO');
+VALUES (10087, 'Kofi', 'Sarpong', DATE '2012-09-24', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1090, 'Lwazi', 'Gumede', DATE '2012-10-18', 'ACTIVO');
+VALUES (10088, 'Lwazi', 'Gumede', DATE '2012-10-18', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1091, 'Bahati', 'Mwakalinga', DATE '2012-11-11', 'ACTIVO');
+VALUES (10089, 'Bahati', 'Mwakalinga', DATE '2012-11-11', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1092, 'Kobina', 'Badu', DATE '2012-12-05', 'ACTIVO');
+VALUES (10090, 'Kobina', 'Badu', DATE '2012-12-05', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1093, 'Nkosazana', 'Mkhize', DATE '2013-01-05', 'RETIRADO');
+VALUES (10091, 'Nkosazana', 'Mkhize', DATE '2013-01-05', 'RETIRADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1094, 'Tanaka', 'Chikore', DATE '2013-01-29', 'ACTIVO');
+VALUES (10092, 'Tanaka', 'Chikore', DATE '2013-01-29', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1095, 'Yaw', 'Badu', DATE '2013-02-20', 'ACTIVO');
+VALUES (10093, 'Yaw', 'Badu', DATE '2013-02-20', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1096, 'Hamisi', 'Juma', DATE '2013-03-16', 'ACTIVO');
+VALUES (10094, 'Hamisi', 'Juma', DATE '2013-03-16', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1097, 'Kwesi', 'Amankwah', DATE '2013-04-09', 'ACTIVO');
+VALUES (10095, 'Kwesi', 'Amankwah', DATE '2013-04-09', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1001, 'Amina', 'Kamara', DATE '2013-05-14', 'ACTIVO');
+VALUES (10096, 'Amina', 'Kamara', DATE '2013-05-14', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1098, 'Morenike', 'Ajayi', DATE '2013-05-15', 'ACTIVO');
+VALUES (10097, 'Morenike', 'Ajayi', DATE '2013-05-15', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1099, 'Jabari', 'Mwakyembe', DATE '2013-06-20', 'ACTIVO');
+VALUES (10098, 'Jabari', 'Mwakyembe', DATE '2013-06-20', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1100, 'Efua', 'Owusu', DATE '2013-07-14', 'ACTIVO');
+VALUES (10099, 'Efua', 'Owusu', DATE '2013-07-14', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1101, 'Tapiwa', 'Matiza', DATE '2013-08-07', 'ACTIVO');
+VALUES (10100, 'Tapiwa', 'Matiza', DATE '2013-08-07', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1102, 'Nahom', 'Yohannes', DATE '2013-08-31', 'ACTIVO');
+VALUES (10101, 'Nahom', 'Yohannes', DATE '2013-08-31', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1103, 'Araba', 'Opoku', DATE '2013-09-24', 'ACTIVO');
+VALUES (10102, 'Araba', 'Opoku', DATE '2013-09-24', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1104, 'Ato', 'Asante', DATE '2013-10-18', 'ACTIVO');
+VALUES (10103, 'Ato', 'Asante', DATE '2013-10-18', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1105, 'Abena', 'Nyarko', DATE '2013-11-11', 'ACTIVO');
+VALUES (10104, 'Abena', 'Nyarko', DATE '2013-11-11', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1106, 'Yaa', 'Appiah', DATE '2013-12-05', 'ACTIVO');
+VALUES (10105, 'Yaa', 'Appiah', DATE '2013-12-05', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1107, 'Ato', 'Darko', DATE '2014-01-05', 'ACTIVO');
+VALUES (10106, 'Ato', 'Darko', DATE '2014-01-05', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1108, 'Zanele', 'Mthembu', DATE '2014-01-29', 'ACTIVO');
+VALUES (10107, 'Zanele', 'Mthembu', DATE '2014-01-29', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1109, 'Akosua', 'Agyeman', DATE '2014-02-20', 'ACTIVO');
+VALUES (10108, 'Akosua', 'Agyeman', DATE '2014-02-20', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1110, 'Neema', 'Mussa', DATE '2014-03-16', 'ACTIVO');
+VALUES (10109, 'Neema', 'Mussa', DATE '2014-03-16', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1111, 'Sipho', 'Dlamini', DATE '2014-04-09', 'ACTIVO');
+VALUES (10110, 'Sipho', 'Dlamini', DATE '2014-04-09', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1112, 'Nandi', 'Ndlovu', DATE '2014-05-03', 'ACTIVO');
+VALUES (10111, 'Nandi', 'Ndlovu', DATE '2014-05-03', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1113, 'Ousmane', 'Fall', DATE '2014-05-27', 'ACTIVO');
+VALUES (10112, 'Ousmane', 'Fall', DATE '2014-05-27', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1114, 'Getachew', 'Haile', DATE '2014-07-02', 'ACTIVO');
+VALUES (10113, 'Getachew', 'Haile', DATE '2014-07-02', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1115, 'Modibo', 'Bah', DATE '2014-07-26', 'ACTIVO');
+VALUES (10114, 'Modibo', 'Bah', DATE '2014-07-26', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1116, 'Adwoa', 'Frimpong', DATE '2014-08-19', 'ACTIVO');
+VALUES (10115, 'Adwoa', 'Frimpong', DATE '2014-08-19', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1117, 'Kalkidan', 'Tekle', DATE '2014-09-12', 'ACTIVO');
+VALUES (10116, 'Kalkidan', 'Tekle', DATE '2014-09-12', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1118, 'Bakari', 'Kimaro', DATE '2014-10-06', 'ACTIVO');
+VALUES (10117, 'Bakari', 'Kimaro', DATE '2014-10-06', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1119, 'Rumbidzai', 'Manyika', DATE '2014-10-30', 'ACTIVO');
+VALUES (10118, 'Rumbidzai', 'Manyika', DATE '2014-10-30', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1120, 'Baraka', 'Mfaume', DATE '2014-11-23', 'ACTIVO');
+VALUES (10119, 'Baraka', 'Mfaume', DATE '2014-11-23', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1121, 'Lamine', 'Sissoko', DATE '2014-12-17', 'ACTIVO');
+VALUES (10120, 'Lamine', 'Sissoko', DATE '2014-12-17', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1122, 'Chibuzo', 'Nwafor', DATE '2015-01-05', 'ACTIVO');
+VALUES (10121, 'Chibuzo', 'Nwafor', DATE '2015-01-05', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1123, 'Kwesi', 'Frimpong', DATE '2015-01-29', 'ACTIVO');
+VALUES (10122, 'Kwesi', 'Frimpong', DATE '2015-01-29', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1124, 'Temitope', 'Fashola', DATE '2015-02-20', 'RETIRADO');
+VALUES (10123, 'Temitope', 'Fashola', DATE '2015-02-20', 'RETIRADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1125, 'Lamine', 'Jallow', DATE '2015-03-16', 'ACTIVO');
+VALUES (10124, 'Lamine', 'Jallow', DATE '2015-03-16', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1126, 'Fatoumata', 'Sowe', DATE '2015-04-09', 'ACTIVO');
+VALUES (10125, 'Fatoumata', 'Sowe', DATE '2015-04-09', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1127, 'Morenike', 'Falade', DATE '2015-05-03', 'ACTIVO');
+VALUES (10126, 'Morenike', 'Falade', DATE '2015-05-03', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1128, 'Zodwa', 'Khumalo', DATE '2015-05-27', 'ACTIVO');
+VALUES (10127, 'Zodwa', 'Khumalo', DATE '2015-05-27', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1129, 'Folake', 'Akinola', DATE '2015-07-02', 'ACTIVO');
+VALUES (10128, 'Folake', 'Akinola', DATE '2015-07-02', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1130, 'Kofi', 'Gyasi', DATE '2015-07-26', 'ACTIVO');
+VALUES (10129, 'Kofi', 'Gyasi', DATE '2015-07-26', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1131, 'Yonatan', 'Haile', DATE '2015-08-19', 'ACTIVO');
+VALUES (10130, 'Yonatan', 'Haile', DATE '2015-08-19', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1132, 'Tanaka', 'Matiza', DATE '2015-09-12', 'ACTIVO');
+VALUES (10131, 'Tanaka', 'Matiza', DATE '2015-09-12', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1133, 'Binta', 'Camara', DATE '2015-10-06', 'ACTIVO');
+VALUES (10132, 'Binta', 'Camara', DATE '2015-10-06', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1134, 'Malaika', 'Mwakipesile', DATE '2015-10-30', 'ACTIVO');
+VALUES (10133, 'Malaika', 'Mwakipesile', DATE '2015-10-30', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1135, 'Alemayehu', 'Tesfaye', DATE '2015-11-23', 'ACTIVO');
+VALUES (10134, 'Alemayehu', 'Tesfaye', DATE '2015-11-23', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1136, 'Adjoa', 'Adjei', DATE '2015-12-17', 'ACTIVO');
+VALUES (10135, 'Adjoa', 'Adjei', DATE '2015-12-17', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1137, 'Souleymane', 'Fofana', DATE '2016-01-05', 'ACTIVO');
+VALUES (10136, 'Souleymane', 'Fofana', DATE '2016-01-05', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1138, 'Rehema', 'Mkapa', DATE '2016-01-29', 'ACTIVO');
+VALUES (10137, 'Rehema', 'Mkapa', DATE '2016-01-29', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1139, 'Rehema', 'Kimaro', DATE '2016-02-20', 'ACTIVO');
+VALUES (10138, 'Rehema', 'Kimaro', DATE '2016-02-20', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1140, 'Nnamdi', 'Ezeani', DATE '2016-03-16', 'ACTIVO');
+VALUES (10139, 'Nnamdi', 'Ezeani', DATE '2016-03-16', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1141, 'Bahati', 'Mfinanga', DATE '2016-04-09', 'ACTIVO');
+VALUES (10140, 'Bahati', 'Mfinanga', DATE '2016-04-09', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1142, 'Poku', 'Appiah', DATE '2016-05-03', 'ACTIVO');
+VALUES (10141, 'Poku', 'Appiah', DATE '2016-05-03', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1143, 'Kamaria', 'Mushi', DATE '2016-05-27', 'ACTIVO');
+VALUES (10142, 'Kamaria', 'Mushi', DATE '2016-05-27', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1144, 'Ermias', 'Negash', DATE '2016-07-02', 'ACTIVO');
+VALUES (10143, 'Ermias', 'Negash', DATE '2016-07-02', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1145, 'Vimbai', 'Chikore', DATE '2016-07-26', 'ACTIVO');
+VALUES (10144, 'Vimbai', 'Chikore', DATE '2016-07-26', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1146, 'Chidinma', 'Kalu', DATE '2016-08-19', 'ACTIVO');
+VALUES (10145, 'Chidinma', 'Kalu', DATE '2016-08-19', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1147, 'Vuyani', 'Ngcobo', DATE '2016-09-12', 'ACTIVO');
+VALUES (10146, 'Vuyani', 'Ngcobo', DATE '2016-09-12', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1148, 'Ebuka', 'Madu', DATE '2016-10-06', 'ACTIVO');
+VALUES (10147, 'Ebuka', 'Madu', DATE '2016-10-06', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1149, 'Vuyani', 'Mahlangu', DATE '2016-10-30', 'ACTIVO');
+VALUES (10148, 'Vuyani', 'Mahlangu', DATE '2016-10-30', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1150, 'Nyasha', 'Manyika', DATE '2016-11-23', 'ACTIVO');
+VALUES (10149, 'Nyasha', 'Manyika', DATE '2016-11-23', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1151, 'Selamawit', 'Berhane', DATE '2016-12-17', 'ACTIVO');
+VALUES (10150, 'Selamawit', 'Berhane', DATE '2016-12-17', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1152, 'Adjoa', 'Osei', DATE '2017-01-05', 'ACTIVO');
+VALUES (10151, 'Adjoa', 'Osei', DATE '2017-01-05', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1153, 'Bongani', 'Gumede', DATE '2017-01-29', 'ACTIVO');
+VALUES (10152, 'Bongani', 'Gumede', DATE '2017-01-29', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1154, 'Ikechukwu', 'Ibe', DATE '2017-02-20', 'RETIRADO');
+VALUES (10153, 'Ikechukwu', 'Ibe', DATE '2017-02-20', 'RETIRADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1155, 'Sira', 'Cisse', DATE '2017-03-16', 'ACTIVO');
+VALUES (10154, 'Sira', 'Cisse', DATE '2017-03-16', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1156, 'Tadiwa', 'Mutasa', DATE '2017-04-09', 'ACTIVO');
+VALUES (10155, 'Tadiwa', 'Mutasa', DATE '2017-04-09', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1157, 'Ekow', 'Sarpong', DATE '2017-05-03', 'ACTIVO');
+VALUES (10156, 'Ekow', 'Sarpong', DATE '2017-05-03', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1158, 'Nnamdi', 'Anozie', DATE '2017-05-27', 'ACTIVO');
+VALUES (10157, 'Nnamdi', 'Anozie', DATE '2017-05-27', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1159, 'Bakari', 'Rashidi', DATE '2017-07-02', 'ACTIVO');
+VALUES (10158, 'Bakari', 'Rashidi', DATE '2017-07-02', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1160, 'Themba', 'Cele', DATE '2017-07-26', 'ACTIVO');
+VALUES (10159, 'Themba', 'Cele', DATE '2017-07-26', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1010, 'Nia', 'Mbeki', DATE '2017-08-21', 'ACTIVO');
+VALUES (10160, 'Nia', 'Mbeki', DATE '2017-08-21', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1161, 'Juma', 'Bakari', DATE '2017-08-31', 'ACTIVO');
+VALUES (10161, 'Juma', 'Bakari', DATE '2017-08-31', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1162, 'Nyasha', 'Matiza', DATE '2017-09-24', 'ACTIVO');
+VALUES (10162, 'Nyasha', 'Matiza', DATE '2017-09-24', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1163, 'Siyabonga', 'Nkosi', DATE '2017-10-18', 'ACTIVO');
+VALUES (10163, 'Siyabonga', 'Nkosi', DATE '2017-10-18', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1164, 'Amarachi', 'Eze', DATE '2017-11-11', 'ACTIVO');
+VALUES (10164, 'Amarachi', 'Eze', DATE '2017-11-11', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1165, 'Nkiru', 'Nwafor', DATE '2017-12-05', 'ACTIVO');
+VALUES (10165, 'Nkiru', 'Nwafor', DATE '2017-12-05', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1166, 'Obinna', 'Okafor', DATE '2018-01-05', 'RETIRADO');
+VALUES (10166, 'Obinna', 'Okafor', DATE '2018-01-05', 'RETIRADO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1167, 'Kemi', 'Akande', DATE '2018-01-29', 'ACTIVO');
+VALUES (10167, 'Kemi', 'Akande', DATE '2018-01-29', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1168, 'Lamine', 'Njie', DATE '2018-02-20', 'ACTIVO');
+VALUES (10168, 'Lamine', 'Njie', DATE '2018-02-20', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1169, 'Zodwa', 'Mahlangu', DATE '2018-03-16', 'ACTIVO');
+VALUES (10169, 'Zodwa', 'Mahlangu', DATE '2018-03-16', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1170, 'Chinedu', 'Okafor', DATE '2018-04-09', 'ACTIVO');
+VALUES (10170, 'Chinedu', 'Okafor', DATE '2018-04-09', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1171, 'Kofi', 'Asante', DATE '2018-05-03', 'ACTIVO');
+VALUES (10171, 'Kofi', 'Asante', DATE '2018-05-03', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1172, 'Dayo', 'Lawal', DATE '2018-05-27', 'ACTIVO');
+VALUES (10172, 'Dayo', 'Lawal', DATE '2018-05-27', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1173, 'Tunde', 'Akande', DATE '2018-07-02', 'ACTIVO');
+VALUES (10173, 'Tunde', 'Akande', DATE '2018-07-02', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1174, 'Tinashe', 'Chikore', DATE '2018-07-26', 'ACTIVO');
+VALUES (10174, 'Tinashe', 'Chikore', DATE '2018-07-26', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1175, 'Boubacar', 'Gueye', DATE '2018-08-19', 'ACTIVO');
+VALUES (10175, 'Boubacar', 'Gueye', DATE '2018-08-19', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1176, 'Rudo', 'Gono', DATE '2018-09-12', 'ACTIVO');
+VALUES (10176, 'Rudo', 'Gono', DATE '2018-09-12', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1177, 'Vimbai', 'Marufu', DATE '2018-10-06', 'ACTIVO');
+VALUES (10177, 'Vimbai', 'Marufu', DATE '2018-10-06', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1178, 'Uche', 'Chukwu', DATE '2018-10-30', 'ACTIVO');
+VALUES (10178, 'Uche', 'Chukwu', DATE '2018-10-30', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1179, 'Rudo', 'Chibanda', DATE '2018-11-23', 'ACTIVO');
+VALUES (10179, 'Rudo', 'Chibanda', DATE '2018-11-23', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1180, 'Fatoumata', 'Sissoko', DATE '2018-12-17', 'ACTIVO');
+VALUES (10180, 'Fatoumata', 'Sissoko', DATE '2018-12-17', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1181, 'Ayanda', 'Tshabalala', DATE '2019-01-05', 'ACTIVO');
+VALUES (10181, 'Ayanda', 'Tshabalala', DATE '2019-01-05', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1182, 'Yared', 'Meles', DATE '2019-01-29', 'ACTIVO');
+VALUES (10182, 'Yared', 'Meles', DATE '2019-01-29', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1183, 'Salim', 'Suleiman', DATE '2019-02-20', 'ACTIVO');
+VALUES (10183, 'Salim', 'Suleiman', DATE '2019-02-20', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1184, 'Tanaka', 'Mutasa', DATE '2019-03-16', 'ACTIVO');
+VALUES (10184, 'Tanaka', 'Mutasa', DATE '2019-03-16', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1185, 'Subira', 'Mponda', DATE '2019-04-09', 'ACTIVO');
+VALUES (10185, 'Subira', 'Mponda', DATE '2019-04-09', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1186, 'Sira', 'Diallo', DATE '2019-05-03', 'ACTIVO');
+VALUES (10186, 'Sira', 'Diallo', DATE '2019-05-03', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1187, 'Fiifi', 'Addo', DATE '2019-05-27', 'ACTIVO');
+VALUES (10187, 'Fiifi', 'Addo', DATE '2019-05-27', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1188, 'Mandla', 'Mthethwa', DATE '2019-07-02', 'ACTIVO');
+VALUES (10188, 'Mandla', 'Mthethwa', DATE '2019-07-02', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1189, 'Hasani', 'Rashidi', DATE '2019-07-26', 'ACTIVO');
+VALUES (10189, 'Hasani', 'Rashidi', DATE '2019-07-26', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1190, 'Kemi', 'Adeniran', DATE '2019-08-19', 'ACTIVO');
+VALUES (10190, 'Kemi', 'Adeniran', DATE '2019-08-19', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1191, 'Tafadzwa', 'Zimunya', DATE '2019-09-12', 'ACTIVO');
+VALUES (10191, 'Tafadzwa', 'Zimunya', DATE '2019-09-12', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1192, 'Amahle', 'Molefe', DATE '2019-10-06', 'ACTIVO');
+VALUES (10192, 'Amahle', 'Molefe', DATE '2019-10-06', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1193, 'Rashidi', 'Mwinyi', DATE '2019-10-30', 'ACTIVO');
+VALUES (10193, 'Rashidi', 'Mwinyi', DATE '2019-10-30', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1194, 'Ermias', 'Wolde', DATE '2019-11-23', 'ACTIVO');
+VALUES (10194, 'Ermias', 'Wolde', DATE '2019-11-23', 'ACTIVO');
 
 INSERT INTO ESTUDIANTE (id_estudiante, nombres, apellidos, fecha_nacimiento, estado)
-VALUES (1195, 'Aminata', 'Diallo', DATE '2019-12-17', 'ACTIVO');
+VALUES (10195, 'Aminata', 'Diallo', DATE '2019-12-17', 'ACTIVO');
 
 
 /* ============================================================
@@ -964,1122 +964,1170 @@ VALUES (12, '4M', '4 Medio');
    ============================================================ */
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2018, 1167, 1, 1, 2025);
+VALUES (20001, 10167, 1, 1, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2019, 1170, 1, 1, 2025);
+VALUES (20002, 10170, 1, 1, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2020, 1173, 1, 1, 2025);
+VALUES (20003, 10173, 1, 1, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2021, 1176, 1, 1, 2025);
+VALUES (20004, 10176, 1, 1, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2022, 1179, 1, 1, 2025);
+VALUES (20005, 10179, 1, 1, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2023, 1168, 2, 1, 2025);
+VALUES (20006, 10168, 2, 1, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2024, 1171, 2, 1, 2025);
+VALUES (20007, 10171, 2, 1, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2025, 1174, 2, 1, 2025);
+VALUES (20008, 10174, 2, 1, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2026, 1177, 2, 1, 2025);
+VALUES (20009, 10177, 2, 1, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2027, 1180, 2, 1, 2025);
+VALUES (20010, 10180, 2, 1, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2028, 1166, 3, 1, 2025);
+VALUES (20011, 10166, 3, 1, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2029, 1169, 3, 1, 2025);
+VALUES (20012, 10169, 3, 1, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2030, 1172, 3, 1, 2025);
+VALUES (20013, 10172, 3, 1, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2031, 1175, 3, 1, 2025);
+VALUES (20014, 10175, 3, 1, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2032, 1178, 3, 1, 2025);
+VALUES (20015, 10178, 3, 1, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2033, 1154, 1, 2, 2025);
+VALUES (20016, 10153, 1, 2, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2034, 1157, 1, 2, 2025);
+VALUES (20017, 10156, 1, 2, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2035, 1160, 1, 2, 2025);
+VALUES (20018, 10159, 1, 2, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2036, 1163, 1, 2, 2025);
+VALUES (20019, 10163, 1, 2, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2037, 1165, 1, 2, 2025);
+VALUES (20020, 10165, 1, 2, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2039, 1152, 2, 2, 2025);
+VALUES (20021, 10151, 2, 2, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2040, 1155, 2, 2, 2025);
+VALUES (20022, 10154, 2, 2, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2041, 1158, 2, 2, 2025);
+VALUES (20023, 10157, 2, 2, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2042, 1161, 2, 2, 2025);
+VALUES (20024, 10161, 2, 2, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2043, 1153, 3, 2, 2025);
+VALUES (20025, 10152, 3, 2, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2044, 1156, 3, 2, 2025);
+VALUES (20026, 10155, 3, 2, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2045, 1159, 3, 2, 2025);
+VALUES (20027, 10158, 3, 2, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2046, 1162, 3, 2, 2025);
+VALUES (20028, 10162, 3, 2, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2047, 1164, 3, 2, 2025);
+VALUES (20029, 10164, 3, 2, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2048, 1137, 1, 3, 2025);
+VALUES (20030, 10136, 1, 3, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2049, 1140, 1, 3, 2025);
+VALUES (20031, 10139, 1, 3, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2050, 1143, 1, 3, 2025);
+VALUES (20032, 10142, 1, 3, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2051, 1146, 1, 3, 2025);
+VALUES (20033, 10145, 1, 3, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2052, 1149, 1, 3, 2025);
+VALUES (20034, 10148, 1, 3, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2053, 1138, 2, 3, 2025);
+VALUES (20035, 10137, 2, 3, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2054, 1141, 2, 3, 2025);
+VALUES (20036, 10140, 2, 3, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2055, 1144, 2, 3, 2025);
+VALUES (20037, 10143, 2, 3, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2056, 1147, 2, 3, 2025);
+VALUES (20038, 10146, 2, 3, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2057, 1150, 2, 3, 2025);
+VALUES (20039, 10149, 2, 3, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2058, 1139, 3, 3, 2025);
+VALUES (20040, 10138, 3, 3, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2059, 1142, 3, 3, 2025);
+VALUES (20041, 10141, 3, 3, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2060, 1145, 3, 3, 2025);
+VALUES (20042, 10144, 3, 3, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2061, 1148, 3, 3, 2025);
+VALUES (20043, 10147, 3, 3, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2062, 1151, 3, 3, 2025);
+VALUES (20044, 10150, 3, 3, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2063, 1123, 1, 4, 2025);
+VALUES (20045, 10122, 1, 4, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2064, 1126, 1, 4, 2025);
+VALUES (20046, 10125, 1, 4, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2065, 1129, 1, 4, 2025);
+VALUES (20047, 10128, 1, 4, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2066, 1132, 1, 4, 2025);
+VALUES (20048, 10131, 1, 4, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2067, 1135, 1, 4, 2025);
+VALUES (20049, 10134, 1, 4, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2068, 1124, 2, 4, 2025);
+VALUES (20050, 10123, 2, 4, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2069, 1127, 2, 4, 2025);
+VALUES (20051, 10126, 2, 4, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2070, 1130, 2, 4, 2025);
+VALUES (20052, 10129, 2, 4, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2071, 1133, 2, 4, 2025);
+VALUES (20053, 10132, 2, 4, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2072, 1136, 2, 4, 2025);
+VALUES (20054, 10135, 2, 4, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2073, 1122, 3, 4, 2025);
+VALUES (20055, 10121, 3, 4, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2074, 1125, 3, 4, 2025);
+VALUES (20056, 10124, 3, 4, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2075, 1128, 3, 4, 2025);
+VALUES (20057, 10127, 3, 4, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2076, 1131, 3, 4, 2025);
+VALUES (20058, 10130, 3, 4, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2077, 1134, 3, 4, 2025);
+VALUES (20059, 10133, 3, 4, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2079, 1112, 1, 5, 2025);
+VALUES (20060, 10111, 1, 5, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2080, 1115, 1, 5, 2025);
+VALUES (20061, 10114, 1, 5, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2081, 1118, 1, 5, 2025);
+VALUES (20062, 10117, 1, 5, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2082, 1121, 1, 5, 2025);
+VALUES (20063, 10120, 1, 5, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2083, 1107, 2, 5, 2025);
+VALUES (20064, 10106, 2, 5, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2084, 1110, 2, 5, 2025);
+VALUES (20065, 10109, 2, 5, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2085, 1113, 2, 5, 2025);
+VALUES (20066, 10112, 2, 5, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2086, 1116, 2, 5, 2025);
+VALUES (20067, 10115, 2, 5, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2087, 1119, 2, 5, 2025);
+VALUES (20068, 10118, 2, 5, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2088, 1108, 3, 5, 2025);
+VALUES (20069, 10107, 3, 5, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2089, 1111, 3, 5, 2025);
+VALUES (20070, 10110, 3, 5, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2090, 1114, 3, 5, 2025);
+VALUES (20071, 10113, 3, 5, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2091, 1117, 3, 5, 2025);
+VALUES (20072, 10116, 3, 5, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2092, 1120, 3, 5, 2025);
+VALUES (20073, 10119, 3, 5, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2001, 1001, 1, 6, 2025);
+VALUES (20074, 10091, 1, 6, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2093, 1093, 1, 6, 2025);
+VALUES (20075, 10094, 1, 6, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2094, 1096, 1, 6, 2025);
+VALUES (20076, 10096, 1, 6, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2095, 1099, 1, 6, 2025);
+VALUES (20077, 10098, 1, 6, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2096, 1102, 1, 6, 2025);
+VALUES (20078, 10101, 1, 6, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2097, 1094, 2, 6, 2025);
+VALUES (20079, 10092, 2, 6, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2098, 1097, 2, 6, 2025);
+VALUES (20080, 10095, 2, 6, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2099, 1100, 2, 6, 2025);
+VALUES (20081, 10099, 2, 6, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2100, 1103, 2, 6, 2025);
+VALUES (20082, 10102, 2, 6, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2101, 1105, 2, 6, 2025);
+VALUES (20083, 10104, 2, 6, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2102, 1095, 3, 6, 2025);
+VALUES (20084, 10093, 3, 6, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2103, 1098, 3, 6, 2025);
+VALUES (20085, 10097, 3, 6, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2104, 1101, 3, 6, 2025);
+VALUES (20086, 10100, 3, 6, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2105, 1104, 3, 6, 2025);
+VALUES (20087, 10103, 3, 6, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2106, 1106, 3, 6, 2025);
+VALUES (20088, 10105, 3, 6, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2003, 1002, 1, 7, 2025);
+VALUES (20089, 10077, 1, 7, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2108, 1082, 1, 7, 2025);
+VALUES (20090, 10082, 1, 7, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2109, 1085, 1, 7, 2025);
+VALUES (20091, 10085, 1, 7, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2110, 1088, 1, 7, 2025);
+VALUES (20092, 10086, 1, 7, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2007, 1004, 2, 7, 2025);
+VALUES (20093, 10079, 2, 7, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2111, 1083, 2, 7, 2025);
+VALUES (20094, 10080, 2, 7, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2112, 1086, 2, 7, 2025);
+VALUES (20095, 10083, 2, 7, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2113, 1089, 2, 7, 2025);
+VALUES (20096, 10087, 2, 7, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2114, 1091, 2, 7, 2025);
+VALUES (20097, 10089, 2, 7, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2115, 1081, 3, 7, 2025);
+VALUES (20098, 10076, 3, 7, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2116, 1084, 3, 7, 2025);
+VALUES (20099, 10081, 3, 7, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2117, 1087, 3, 7, 2025);
+VALUES (20100, 10084, 3, 7, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2118, 1090, 3, 7, 2025);
+VALUES (20101, 10088, 3, 7, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2119, 1092, 3, 7, 2025);
+VALUES (20102, 10090, 3, 7, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2009, 1005, 1, 8, 2025);
+VALUES (20103, 10064, 1, 8, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2120, 1071, 1, 8, 2025);
+VALUES (20104, 10067, 1, 8, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2121, 1074, 1, 8, 2025);
+VALUES (20105, 10068, 1, 8, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2122, 1077, 1, 8, 2025);
+VALUES (20106, 10071, 1, 8, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2123, 1079, 1, 8, 2025);
+VALUES (20107, 10073, 1, 8, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2124, 1080, 1, 8, 2025);
+VALUES (20108, 10074, 1, 8, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2005, 1003, 2, 8, 2025);
+VALUES (20109, 10061, 2, 8, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2125, 1008, 2, 8, 2025);
+VALUES (20110, 10062, 2, 8, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2126, 1068, 2, 8, 2025);
+VALUES (20111, 10065, 2, 8, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2127, 1072, 2, 8, 2025);
+VALUES (20112, 10069, 2, 8, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2128, 1075, 2, 8, 2025);
+VALUES (20113, 10075, 2, 8, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2129, 1070, 3, 8, 2025);
+VALUES (20114, 10063, 3, 8, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2130, 1073, 3, 8, 2025);
+VALUES (20115, 10066, 3, 8, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2131, 1076, 3, 8, 2025);
+VALUES (20116, 10070, 3, 8, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2132, 1078, 3, 8, 2025);
+VALUES (20117, 10072, 3, 8, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2133, 1055, 1, 9, 2025);
+VALUES (20118, 10046, 1, 9, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2134, 1058, 1, 9, 2025);
+VALUES (20119, 10050, 1, 9, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2135, 1061, 1, 9, 2025);
+VALUES (20120, 10053, 1, 9, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2136, 1064, 1, 9, 2025);
+VALUES (20121, 10056, 1, 9, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2137, 1067, 1, 9, 2025);
+VALUES (20122, 10060, 1, 9, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2139, 1059, 2, 9, 2025);
+VALUES (20123, 10047, 2, 9, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2140, 1062, 2, 9, 2025);
+VALUES (20124, 10051, 2, 9, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2141, 1065, 2, 9, 2025);
+VALUES (20125, 10054, 2, 9, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2142, 1069, 2, 9, 2025);
+VALUES (20126, 10057, 2, 9, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2011, 1006, 3, 9, 2025);
+VALUES (20127, 10049, 3, 9, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2143, 1057, 3, 9, 2025);
+VALUES (20128, 10052, 3, 9, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2144, 1060, 3, 9, 2025);
+VALUES (20129, 10055, 3, 9, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2145, 1063, 3, 9, 2025);
+VALUES (20130, 10058, 3, 9, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2146, 1066, 3, 9, 2025);
+VALUES (20131, 10059, 3, 9, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2147, 1042, 1, 10, 2025);
+VALUES (20132, 10032, 1, 10, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2148, 1045, 1, 10, 2025);
+VALUES (20133, 10036, 1, 10, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2149, 1048, 1, 10, 2025);
+VALUES (20134, 10039, 1, 10, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2150, 1051, 1, 10, 2025);
+VALUES (20135, 10042, 1, 10, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2151, 1053, 1, 10, 2025);
+VALUES (20136, 10044, 1, 10, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2152, 1043, 2, 10, 2025);
+VALUES (20137, 10033, 2, 10, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2153, 1046, 2, 10, 2025);
+VALUES (20138, 10037, 2, 10, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2154, 1049, 2, 10, 2025);
+VALUES (20139, 10040, 2, 10, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2155, 1052, 2, 10, 2025);
+VALUES (20140, 10043, 2, 10, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2156, 1054, 2, 10, 2025);
+VALUES (20141, 10045, 2, 10, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2158, 1041, 3, 10, 2025);
+VALUES (20142, 10031, 3, 10, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2159, 1044, 3, 10, 2025);
+VALUES (20143, 10034, 3, 10, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2160, 1047, 3, 10, 2025);
+VALUES (20144, 10038, 3, 10, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2161, 1050, 3, 10, 2025);
+VALUES (20145, 10041, 3, 10, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2162, 1028, 1, 11, 2025);
+VALUES (20146, 10018, 1, 11, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2163, 1031, 1, 11, 2025);
+VALUES (20147, 10021, 1, 11, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2164, 1034, 1, 11, 2025);
+VALUES (20148, 10024, 1, 11, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2165, 1037, 1, 11, 2025);
+VALUES (20149, 10027, 1, 11, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2166, 1040, 1, 11, 2025);
+VALUES (20150, 10030, 1, 11, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2167, 1026, 2, 11, 2025);
+VALUES (20151, 10016, 2, 11, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2168, 1029, 2, 11, 2025);
+VALUES (20152, 10019, 2, 11, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2169, 1032, 2, 11, 2025);
+VALUES (20153, 10022, 2, 11, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2170, 1035, 2, 11, 2025);
+VALUES (20154, 10025, 2, 11, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2171, 1038, 2, 11, 2025);
+VALUES (20155, 10028, 2, 11, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2172, 1027, 3, 11, 2025);
+VALUES (20156, 10017, 3, 11, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2173, 1030, 3, 11, 2025);
+VALUES (20157, 10020, 3, 11, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2174, 1033, 3, 11, 2025);
+VALUES (20158, 10023, 3, 11, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2175, 1036, 3, 11, 2025);
+VALUES (20159, 10026, 3, 11, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2176, 1039, 3, 11, 2025);
+VALUES (20160, 10029, 3, 11, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2177, 1012, 1, 12, 2025);
+VALUES (20161, 10001, 1, 12, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2178, 1015, 1, 12, 2025);
+VALUES (20162, 10004, 1, 12, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2179, 1018, 1, 12, 2025);
+VALUES (20163, 10007, 1, 12, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2180, 1021, 1, 12, 2025);
+VALUES (20164, 10011, 1, 12, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2181, 1024, 1, 12, 2025);
+VALUES (20165, 10014, 1, 12, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2182, 1013, 2, 12, 2025);
+VALUES (20166, 10002, 2, 12, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2183, 1016, 2, 12, 2025);
+VALUES (20167, 10005, 2, 12, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2184, 1019, 2, 12, 2025);
+VALUES (20168, 10009, 2, 12, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2185, 1022, 2, 12, 2025);
+VALUES (20169, 10012, 2, 12, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2186, 1025, 2, 12, 2025);
+VALUES (20170, 10015, 2, 12, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2013, 1007, 3, 12, 2025);
+VALUES (20171, 10003, 3, 12, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2187, 1014, 3, 12, 2025);
+VALUES (20172, 10006, 3, 12, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2188, 1017, 3, 12, 2025);
+VALUES (20173, 10008, 3, 12, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2189, 1020, 3, 12, 2025);
+VALUES (20174, 10010, 3, 12, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2190, 1023, 3, 12, 2025);
+VALUES (20175, 10013, 3, 12, 2025);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2191, 1181, 1, 1, 2026);
+VALUES (20176, 10181, 1, 1, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2192, 1184, 1, 1, 2026);
+VALUES (20177, 10184, 1, 1, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2193, 1187, 1, 1, 2026);
+VALUES (20178, 10187, 1, 1, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2194, 1190, 1, 1, 2026);
+VALUES (20179, 10190, 1, 1, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2195, 1193, 1, 1, 2026);
+VALUES (20180, 10193, 1, 1, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2196, 1182, 2, 1, 2026);
+VALUES (20181, 10182, 2, 1, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2197, 1185, 2, 1, 2026);
+VALUES (20182, 10185, 2, 1, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2198, 1188, 2, 1, 2026);
+VALUES (20183, 10188, 2, 1, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2199, 1191, 2, 1, 2026);
+VALUES (20184, 10191, 2, 1, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2200, 1194, 2, 1, 2026);
+VALUES (20185, 10194, 2, 1, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2201, 1183, 3, 1, 2026);
+VALUES (20186, 10183, 3, 1, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2202, 1186, 3, 1, 2026);
+VALUES (20187, 10186, 3, 1, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2203, 1189, 3, 1, 2026);
+VALUES (20188, 10189, 3, 1, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2204, 1192, 3, 1, 2026);
+VALUES (20189, 10192, 3, 1, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2205, 1195, 3, 1, 2026);
+VALUES (20190, 10195, 3, 1, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2207, 1170, 1, 2, 2026);
+VALUES (20191, 10170, 1, 2, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2208, 1173, 1, 2, 2026);
+VALUES (20192, 10173, 1, 2, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2209, 1176, 1, 2, 2026);
+VALUES (20193, 10176, 1, 2, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2210, 1179, 1, 2, 2026);
+VALUES (20194, 10179, 1, 2, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2206, 1167, 2, 2, 2026);
+VALUES (20195, 10167, 2, 2, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2211, 1168, 2, 2, 2026);
+VALUES (20196, 10168, 2, 2, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2212, 1171, 2, 2, 2026);
+VALUES (20197, 10171, 2, 2, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2213, 1174, 2, 2, 2026);
+VALUES (20198, 10174, 2, 2, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2214, 1177, 2, 2, 2026);
+VALUES (20199, 10177, 2, 2, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2215, 1180, 2, 2, 2026);
+VALUES (20200, 10180, 2, 2, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2217, 1169, 3, 2, 2026);
+VALUES (20201, 10169, 3, 2, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2218, 1172, 3, 2, 2026);
+VALUES (20202, 10172, 3, 2, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2219, 1175, 3, 2, 2026);
+VALUES (20203, 10175, 3, 2, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2220, 1178, 3, 2, 2026);
+VALUES (20204, 10178, 3, 2, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2221, 1154, 1, 3, 2026);
+VALUES (20205, 10153, 1, 3, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2222, 1157, 1, 3, 2026);
+VALUES (20206, 10156, 1, 3, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2223, 1160, 1, 3, 2026);
+VALUES (20207, 10159, 1, 3, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2224, 1163, 1, 3, 2026);
+VALUES (20208, 10163, 1, 3, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2225, 1165, 1, 3, 2026);
+VALUES (20209, 10165, 1, 3, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2016, 1010, 2, 3, 2026);
+VALUES (20210, 10154, 2, 3, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2227, 1155, 2, 3, 2026);
+VALUES (20211, 10157, 2, 3, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2228, 1158, 2, 3, 2026);
+VALUES (20212, 10160, 2, 3, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2229, 1161, 2, 3, 2026);
+VALUES (20213, 10161, 2, 3, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2226, 1152, 3, 3, 2026);
+VALUES (20214, 10151, 3, 3, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2230, 1153, 3, 3, 2026);
+VALUES (20215, 10152, 3, 3, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2231, 1156, 3, 3, 2026);
+VALUES (20216, 10155, 3, 3, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2232, 1159, 3, 3, 2026);
+VALUES (20217, 10158, 3, 3, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2233, 1162, 3, 3, 2026);
+VALUES (20218, 10162, 3, 3, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2234, 1164, 3, 3, 2026);
+VALUES (20219, 10164, 3, 3, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2250, 1123, 1, 4, 2026);
+VALUES (20220, 10122, 1, 4, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2235, 1137, 1, 4, 2026);
+VALUES (20221, 10136, 1, 4, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2236, 1140, 1, 4, 2026);
+VALUES (20222, 10139, 1, 4, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2237, 1143, 1, 4, 2026);
+VALUES (20223, 10142, 1, 4, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2238, 1146, 1, 4, 2026);
+VALUES (20224, 10145, 1, 4, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2239, 1149, 1, 4, 2026);
+VALUES (20225, 10148, 1, 4, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2240, 1138, 2, 4, 2026);
+VALUES (20226, 10137, 2, 4, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2241, 1141, 2, 4, 2026);
+VALUES (20227, 10140, 2, 4, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2242, 1144, 2, 4, 2026);
+VALUES (20228, 10143, 2, 4, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2243, 1147, 2, 4, 2026);
+VALUES (20229, 10146, 2, 4, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2244, 1150, 2, 4, 2026);
+VALUES (20230, 10149, 2, 4, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2245, 1139, 3, 4, 2026);
+VALUES (20231, 10138, 3, 4, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2246, 1142, 3, 4, 2026);
+VALUES (20232, 10141, 3, 4, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2247, 1145, 3, 4, 2026);
+VALUES (20233, 10144, 3, 4, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2248, 1148, 3, 4, 2026);
+VALUES (20234, 10147, 3, 4, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2249, 1151, 3, 4, 2026);
+VALUES (20235, 10150, 3, 4, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2260, 1122, 1, 5, 2026);
+VALUES (20236, 10121, 1, 5, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2251, 1126, 1, 5, 2026);
+VALUES (20237, 10125, 1, 5, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2252, 1129, 1, 5, 2026);
+VALUES (20238, 10128, 1, 5, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2253, 1132, 1, 5, 2026);
+VALUES (20239, 10131, 1, 5, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2254, 1135, 1, 5, 2026);
+VALUES (20240, 10134, 1, 5, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2256, 1127, 2, 5, 2026);
+VALUES (20241, 10126, 2, 5, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2257, 1130, 2, 5, 2026);
+VALUES (20242, 10129, 2, 5, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2258, 1133, 2, 5, 2026);
+VALUES (20243, 10132, 2, 5, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2259, 1136, 2, 5, 2026);
+VALUES (20244, 10135, 2, 5, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2261, 1125, 3, 5, 2026);
+VALUES (20245, 10124, 3, 5, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2262, 1128, 3, 5, 2026);
+VALUES (20246, 10127, 3, 5, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2263, 1131, 3, 5, 2026);
+VALUES (20247, 10130, 3, 5, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2264, 1134, 3, 5, 2026);
+VALUES (20248, 10133, 3, 5, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2265, 1109, 1, 6, 2026);
+VALUES (20249, 10108, 1, 6, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2266, 1112, 1, 6, 2026);
+VALUES (20250, 10111, 1, 6, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2267, 1115, 1, 6, 2026);
+VALUES (20251, 10114, 1, 6, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2268, 1118, 1, 6, 2026);
+VALUES (20252, 10117, 1, 6, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2269, 1121, 1, 6, 2026);
+VALUES (20253, 10120, 1, 6, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2284, 1094, 2, 6, 2026);
+VALUES (20254, 10092, 2, 6, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2270, 1107, 2, 6, 2026);
+VALUES (20255, 10106, 2, 6, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2271, 1110, 2, 6, 2026);
+VALUES (20256, 10109, 2, 6, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2272, 1113, 2, 6, 2026);
+VALUES (20257, 10112, 2, 6, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2273, 1116, 2, 6, 2026);
+VALUES (20258, 10115, 2, 6, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2274, 1119, 2, 6, 2026);
+VALUES (20259, 10118, 2, 6, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2275, 1108, 3, 6, 2026);
+VALUES (20260, 10107, 3, 6, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2276, 1111, 3, 6, 2026);
+VALUES (20261, 10110, 3, 6, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2277, 1114, 3, 6, 2026);
+VALUES (20262, 10113, 3, 6, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2278, 1117, 3, 6, 2026);
+VALUES (20263, 10116, 3, 6, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2279, 1120, 3, 6, 2026);
+VALUES (20264, 10119, 3, 6, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2002, 1001, 1, 7, 2026);
+VALUES (20265, 10094, 1, 7, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2281, 1096, 1, 7, 2026);
+VALUES (20266, 10096, 1, 7, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2282, 1099, 1, 7, 2026);
+VALUES (20267, 10098, 1, 7, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2283, 1102, 1, 7, 2026);
+VALUES (20268, 10101, 1, 7, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2008, 1004, 2, 7, 2026);
+VALUES (20269, 10079, 2, 7, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2285, 1097, 2, 7, 2026);
+VALUES (20270, 10095, 2, 7, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2286, 1100, 2, 7, 2026);
+VALUES (20271, 10099, 2, 7, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2287, 1103, 2, 7, 2026);
+VALUES (20272, 10102, 2, 7, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2288, 1105, 2, 7, 2026);
+VALUES (20273, 10104, 2, 7, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2289, 1095, 3, 7, 2026);
+VALUES (20274, 10093, 3, 7, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2290, 1098, 3, 7, 2026);
+VALUES (20275, 10097, 3, 7, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2291, 1101, 3, 7, 2026);
+VALUES (20276, 10100, 3, 7, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2292, 1104, 3, 7, 2026);
+VALUES (20277, 10103, 3, 7, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2293, 1106, 3, 7, 2026);
+VALUES (20278, 10105, 3, 7, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2004, 1002, 1, 8, 2026);
+VALUES (20279, 10078, 1, 8, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2015, 1009, 1, 8, 2026);
+VALUES (20280, 10082, 1, 8, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2295, 1085, 1, 8, 2026);
+VALUES (20281, 10085, 1, 8, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2296, 1088, 1, 8, 2026);
+VALUES (20282, 10086, 1, 8, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2297, 1083, 2, 8, 2026);
+VALUES (20283, 10080, 2, 8, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2298, 1086, 2, 8, 2026);
+VALUES (20284, 10083, 2, 8, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2299, 1089, 2, 8, 2026);
+VALUES (20285, 10087, 2, 8, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2300, 1091, 2, 8, 2026);
+VALUES (20286, 10089, 2, 8, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2301, 1081, 3, 8, 2026);
+VALUES (20287, 10076, 3, 8, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2294, 1082, 3, 8, 2026);
+VALUES (20288, 10077, 3, 8, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2302, 1084, 3, 8, 2026);
+VALUES (20289, 10081, 3, 8, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2303, 1087, 3, 8, 2026);
+VALUES (20290, 10084, 3, 8, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2304, 1090, 3, 8, 2026);
+VALUES (20291, 10088, 3, 8, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2305, 1092, 3, 8, 2026);
+VALUES (20292, 10090, 3, 8, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2306, 1071, 1, 9, 2026);
+VALUES (20293, 10064, 1, 9, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2307, 1074, 1, 9, 2026);
+VALUES (20294, 10067, 1, 9, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2308, 1077, 1, 9, 2026);
+VALUES (20295, 10071, 1, 9, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2309, 1079, 1, 9, 2026);
+VALUES (20296, 10073, 1, 9, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2310, 1080, 1, 9, 2026);
+VALUES (20297, 10074, 1, 9, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2006, 1003, 2, 9, 2026);
+VALUES (20298, 10061, 2, 9, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2014, 1008, 2, 9, 2026);
+VALUES (20299, 10062, 2, 9, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2311, 1068, 2, 9, 2026);
+VALUES (20300, 10065, 2, 9, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2312, 1072, 2, 9, 2026);
+VALUES (20301, 10069, 2, 9, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2313, 1075, 2, 9, 2026);
+VALUES (20302, 10075, 2, 9, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2010, 1005, 3, 9, 2026);
+VALUES (20303, 10063, 3, 9, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2314, 1070, 3, 9, 2026);
+VALUES (20304, 10066, 3, 9, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2315, 1073, 3, 9, 2026);
+VALUES (20305, 10068, 3, 9, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2316, 1076, 3, 9, 2026);
+VALUES (20306, 10070, 3, 9, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2317, 1078, 3, 9, 2026);
+VALUES (20307, 10072, 3, 9, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2318, 1055, 1, 10, 2026);
+VALUES (20308, 10046, 1, 10, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2319, 1058, 1, 10, 2026);
+VALUES (20309, 10050, 1, 10, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2320, 1061, 1, 10, 2026);
+VALUES (20310, 10053, 1, 10, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2321, 1064, 1, 10, 2026);
+VALUES (20311, 10056, 1, 10, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2322, 1067, 1, 10, 2026);
+VALUES (20312, 10060, 1, 10, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2323, 1056, 2, 10, 2026);
+VALUES (20313, 10047, 2, 10, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2324, 1059, 2, 10, 2026);
+VALUES (20314, 10048, 2, 10, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2325, 1062, 2, 10, 2026);
+VALUES (20315, 10051, 2, 10, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2326, 1065, 2, 10, 2026);
+VALUES (20316, 10054, 2, 10, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2327, 1069, 2, 10, 2026);
+VALUES (20317, 10057, 2, 10, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2012, 1006, 3, 10, 2026);
+VALUES (20318, 10034, 3, 10, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2343, 1044, 3, 10, 2026);
+VALUES (20319, 10049, 3, 10, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2328, 1057, 3, 10, 2026);
+VALUES (20320, 10052, 3, 10, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2329, 1060, 3, 10, 2026);
+VALUES (20321, 10055, 3, 10, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2330, 1063, 3, 10, 2026);
+VALUES (20322, 10058, 3, 10, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2331, 1066, 3, 10, 2026);
+VALUES (20323, 10059, 3, 10, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2332, 1042, 1, 11, 2026);
+VALUES (20324, 10032, 1, 11, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2333, 1045, 1, 11, 2026);
+VALUES (20325, 10036, 1, 11, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2334, 1048, 1, 11, 2026);
+VALUES (20326, 10039, 1, 11, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2335, 1051, 1, 11, 2026);
+VALUES (20327, 10042, 1, 11, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2336, 1053, 1, 11, 2026);
+VALUES (20328, 10044, 1, 11, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2337, 1043, 2, 11, 2026);
+VALUES (20329, 10033, 2, 11, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2338, 1046, 2, 11, 2026);
+VALUES (20330, 10037, 2, 11, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2339, 1049, 2, 11, 2026);
+VALUES (20331, 10040, 2, 11, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2340, 1052, 2, 11, 2026);
+VALUES (20332, 10043, 2, 11, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2341, 1054, 2, 11, 2026);
+VALUES (20333, 10045, 2, 11, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2017, 1011, 3, 11, 2026);
+VALUES (20334, 10031, 3, 11, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2342, 1041, 3, 11, 2026);
+VALUES (20335, 10035, 3, 11, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2344, 1047, 3, 11, 2026);
+VALUES (20336, 10038, 3, 11, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2345, 1050, 3, 11, 2026);
+VALUES (20337, 10041, 3, 11, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2351, 1026, 1, 12, 2026);
+VALUES (20338, 10016, 1, 12, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2346, 1028, 1, 12, 2026);
+VALUES (20339, 10018, 1, 12, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2347, 1031, 1, 12, 2026);
+VALUES (20340, 10021, 1, 12, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2348, 1034, 1, 12, 2026);
+VALUES (20341, 10024, 1, 12, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2349, 1037, 1, 12, 2026);
+VALUES (20342, 10027, 1, 12, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2350, 1040, 1, 12, 2026);
+VALUES (20343, 10030, 1, 12, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2352, 1029, 2, 12, 2026);
+VALUES (20344, 10019, 2, 12, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2353, 1032, 2, 12, 2026);
+VALUES (20345, 10022, 2, 12, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2354, 1035, 2, 12, 2026);
+VALUES (20346, 10025, 2, 12, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2355, 1038, 2, 12, 2026);
+VALUES (20347, 10028, 2, 12, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2357, 1030, 3, 12, 2026);
+VALUES (20348, 10020, 3, 12, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2358, 1033, 3, 12, 2026);
+VALUES (20349, 10023, 3, 12, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2359, 1036, 3, 12, 2026);
+VALUES (20350, 10026, 3, 12, 2026);
 
 INSERT INTO MATRICULA (id_matricula, id_estudiante, id_escuela, id_curso, anio)
-VALUES (2360, 1039, 3, 12, 2026);
+VALUES (20351, 10029, 3, 12, 2026);
 
 
 /* ============================================================
    INSERTS - ASIGNATURA
    ============================================================ */
 
-/* 1 Basico */
-INSERT INTO ASIGNATURA VALUES (1, 1, 'MAT_1B', 'Matematica 1 Basico');
-INSERT INTO ASIGNATURA VALUES (2, 1, 'LEN_1B', 'Lenguaje 1 Basico');
-INSERT INTO ASIGNATURA VALUES (25, 1, 'HIS_1B', 'Historia 1 Basico');
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30001, 1, 'MAT_1B', 'Matematica 1 Basico');
 
-/* 2 Basico */
-INSERT INTO ASIGNATURA VALUES (3, 2, 'MAT_2B', 'Matematica 2 Basico');
-INSERT INTO ASIGNATURA VALUES (4, 2, 'LEN_2B', 'Lenguaje 2 Basico');
-INSERT INTO ASIGNATURA VALUES (26, 2, 'HIS_2B', 'Historia 2 Basico');
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30002, 1, 'LEN_1B', 'Lenguaje 1 Basico');
 
-/* 3 Basico */
-INSERT INTO ASIGNATURA VALUES (5, 3, 'MAT_3B', 'Matematica 3 Basico');
-INSERT INTO ASIGNATURA VALUES (6, 3, 'LEN_3B', 'Lenguaje 3 Basico');
-INSERT INTO ASIGNATURA VALUES (27, 3, 'HIS_3B', 'Historia 3 Basico');
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30003, 1, 'HIS_1B', 'Historia 1 Basico');
 
-/* 4 Basico */
-INSERT INTO ASIGNATURA VALUES (7, 4, 'MAT_4B', 'Matematica 4 Basico');
-INSERT INTO ASIGNATURA VALUES (8, 4, 'LEN_4B', 'Lenguaje 4 Basico');
-INSERT INTO ASIGNATURA VALUES (28, 4, 'HIS_4B', 'Historia 4 Basico');
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30004, 2, 'MAT_2B', 'Matematica 2 Basico');
 
-/* 5 Basico */
-INSERT INTO ASIGNATURA VALUES (9, 5, 'MAT_5B', 'Matematica 5 Basico');
-INSERT INTO ASIGNATURA VALUES (10, 5, 'LEN_5B', 'Lenguaje 5 Basico');
-INSERT INTO ASIGNATURA VALUES (29, 5, 'HIS_5B', 'Historia 5 Basico');
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30005, 2, 'LEN_2B', 'Lenguaje 2 Basico');
 
-/* 6 Basico */
-INSERT INTO ASIGNATURA VALUES (11, 6, 'MAT_6B', 'Matematica 6 Basico');
-INSERT INTO ASIGNATURA VALUES (12, 6, 'LEN_6B', 'Lenguaje 6 Basico');
-INSERT INTO ASIGNATURA VALUES (30, 6, 'HIS_6B', 'Historia 6 Basico');
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30006, 2, 'HIS_2B', 'Historia 2 Basico');
 
-/* 7 Basico */
-INSERT INTO ASIGNATURA VALUES (13, 7, 'MAT_7B', 'Matematica 7 Basico');
-INSERT INTO ASIGNATURA VALUES (14, 7, 'LEN_7B', 'Lenguaje 7 Basico');
-INSERT INTO ASIGNATURA VALUES (31, 7, 'HIS_7B', 'Historia 7 Basico');
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30007, 3, 'MAT_3B', 'Matematica 3 Basico');
 
-/* 8 Basico */
-INSERT INTO ASIGNATURA VALUES (15, 8, 'MAT_8B', 'Matematica 8 Basico');
-INSERT INTO ASIGNATURA VALUES (16, 8, 'LEN_8B', 'Lenguaje 8 Basico');
-INSERT INTO ASIGNATURA VALUES (32, 8, 'HIS_8B', 'Historia 8 Basico');
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30008, 3, 'LEN_3B', 'Lenguaje 3 Basico');
 
-/* 1 Medio */
-INSERT INTO ASIGNATURA VALUES (17, 9, 'MAT_1M', 'Matematica 1 Medio');
-INSERT INTO ASIGNATURA VALUES (18, 9, 'LEN_1M', 'Lenguaje 1 Medio');
-INSERT INTO ASIGNATURA VALUES (33, 9, 'HIS_1M', 'Historia 1 Medio');
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30009, 3, 'HIS_3B', 'Historia 3 Basico');
 
-/* 2 Medio */
-INSERT INTO ASIGNATURA VALUES (19, 10, 'MAT_2M', 'Matematica 2 Medio');
-INSERT INTO ASIGNATURA VALUES (20, 10, 'LEN_2M', 'Lenguaje 2 Medio');
-INSERT INTO ASIGNATURA VALUES (34, 10, 'HIS_2M', 'Historia 2 Medio');
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30010, 4, 'MAT_4B', 'Matematica 4 Basico');
 
-/* 3 Medio */
-INSERT INTO ASIGNATURA VALUES (21, 11, 'MAT_3M', 'Matematica 3 Medio');
-INSERT INTO ASIGNATURA VALUES (22, 11, 'LEN_3M', 'Lenguaje 3 Medio');
-INSERT INTO ASIGNATURA VALUES (35, 11, 'HIS_3M', 'Historia 3 Medio');
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30011, 4, 'LEN_4B', 'Lenguaje 4 Basico');
 
-/* 4 Medio */
-INSERT INTO ASIGNATURA VALUES (23, 12, 'MAT_4M', 'Matematica 4 Medio');
-INSERT INTO ASIGNATURA VALUES (24, 12, 'LEN_4M', 'Lenguaje 4 Medio');
-INSERT INTO ASIGNATURA VALUES (36, 12, 'HIS_4M', 'Historia 4 Medio');
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30012, 4, 'HIS_4B', 'Historia 4 Basico');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30013, 5, 'MAT_5B', 'Matematica 5 Basico');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30014, 5, 'LEN_5B', 'Lenguaje 5 Basico');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30015, 5, 'HIS_5B', 'Historia 5 Basico');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30016, 6, 'MAT_6B', 'Matematica 6 Basico');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30017, 6, 'LEN_6B', 'Lenguaje 6 Basico');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30018, 6, 'HIS_6B', 'Historia 6 Basico');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30019, 7, 'MAT_7B', 'Matematica 7 Basico');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30020, 7, 'LEN_7B', 'Lenguaje 7 Basico');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30021, 7, 'HIS_7B', 'Historia 7 Basico');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30022, 8, 'MAT_8B', 'Matematica 8 Basico');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30023, 8, 'LEN_8B', 'Lenguaje 8 Basico');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30024, 8, 'HIS_8B', 'Historia 8 Basico');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30025, 9, 'MAT_1M', 'Matematica 1 Medio');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30026, 9, 'LEN_1M', 'Lenguaje 1 Medio');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30027, 9, 'HIS_1M', 'Historia 1 Medio');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30028, 10, 'MAT_2M', 'Matematica 2 Medio');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30029, 10, 'LEN_2M', 'Lenguaje 2 Medio');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30030, 10, 'HIS_2M', 'Historia 2 Medio');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30031, 11, 'MAT_3M', 'Matematica 3 Medio');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30032, 11, 'LEN_3M', 'Lenguaje 3 Medio');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30033, 11, 'HIS_3M', 'Historia 3 Medio');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30034, 12, 'MAT_4M', 'Matematica 4 Medio');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30035, 12, 'LEN_4M', 'Lenguaje 4 Medio');
+
+INSERT INTO ASIGNATURA (id_asignatura, id_curso, codigo, nombre)
+VALUES (30036, 12, 'HIS_4M', 'Historia 4 Medio');
 
 
 /* ============================================================
@@ -2087,8396 +2135,8396 @@ INSERT INTO ASIGNATURA VALUES (36, 12, 'HIS_4M', 'Historia 4 Medio');
    ============================================================ */
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4067, 2018, 1, 1, 5.4);
+VALUES (40001, 20001, 30001, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4068, 2018, 2, 1, 6.1);
+VALUES (40002, 20001, 30002, 1, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4069, 2018, 25, 1, 6.1);
+VALUES (40003, 20001, 30003, 1, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4070, 2018, 1, 2, 5.5);
+VALUES (40004, 20001, 30001, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4071, 2018, 2, 2, 6.2);
+VALUES (40005, 20001, 30002, 2, 6.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4072, 2018, 25, 2, 6.1);
+VALUES (40006, 20001, 30003, 2, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4073, 2019, 1, 1, 3.2);
+VALUES (40007, 20002, 30001, 1, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4074, 2019, 2, 1, 4.1);
+VALUES (40008, 20002, 30002, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4075, 2019, 25, 1, 3.0);
+VALUES (40009, 20002, 30003, 1, 3.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4076, 2019, 1, 2, 3.3);
+VALUES (40010, 20002, 30001, 2, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4077, 2019, 2, 2, 4.3);
+VALUES (40011, 20002, 30002, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4078, 2019, 25, 2, 3.2);
+VALUES (40012, 20002, 30003, 2, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4079, 2020, 1, 1, 4.1);
+VALUES (40013, 20003, 30001, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4080, 2020, 2, 1, 3.2);
+VALUES (40014, 20003, 30002, 1, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4081, 2020, 25, 1, 4.2);
+VALUES (40015, 20003, 30003, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4082, 2020, 1, 2, 4.3);
+VALUES (40016, 20003, 30001, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4083, 2020, 2, 2, 3.3);
+VALUES (40017, 20003, 30002, 2, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4084, 2020, 25, 2, 4.3);
+VALUES (40018, 20003, 30003, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4085, 2021, 1, 1, 4.6);
+VALUES (40019, 20004, 30001, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4086, 2021, 2, 1, 5.1);
+VALUES (40020, 20004, 30002, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4087, 2021, 25, 1, 5.2);
+VALUES (40021, 20004, 30003, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4088, 2021, 1, 2, 5.0);
+VALUES (40022, 20004, 30001, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4089, 2021, 2, 2, 5.4);
+VALUES (40023, 20004, 30002, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4090, 2021, 25, 2, 5.4);
+VALUES (40024, 20004, 30003, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4091, 2022, 1, 1, 3.9);
+VALUES (40025, 20005, 30001, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4092, 2022, 2, 1, 3.3);
+VALUES (40026, 20005, 30002, 1, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4093, 2022, 25, 1, 3.8);
+VALUES (40027, 20005, 30003, 1, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4094, 2022, 1, 2, 4.0);
+VALUES (40028, 20005, 30001, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4095, 2022, 2, 2, 3.4);
+VALUES (40029, 20005, 30002, 2, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4096, 2022, 25, 2, 4.1);
+VALUES (40030, 20005, 30003, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4097, 2023, 1, 1, 4.3);
+VALUES (40031, 20006, 30001, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4098, 2023, 2, 1, 4.5);
+VALUES (40032, 20006, 30002, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4099, 2023, 25, 1, 4.6);
+VALUES (40033, 20006, 30003, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4100, 2023, 1, 2, 4.7);
+VALUES (40034, 20006, 30001, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4101, 2023, 2, 2, 4.7);
+VALUES (40035, 20006, 30002, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4102, 2023, 25, 2, 5.0);
+VALUES (40036, 20006, 30003, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4103, 2024, 1, 1, 4.9);
+VALUES (40037, 20007, 30001, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4104, 2024, 2, 1, 5.3);
+VALUES (40038, 20007, 30002, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4105, 2024, 25, 1, 5.9);
+VALUES (40039, 20007, 30003, 1, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4106, 2024, 1, 2, 4.8);
+VALUES (40040, 20007, 30001, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4107, 2024, 2, 2, 4.9);
+VALUES (40041, 20007, 30002, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4108, 2024, 25, 2, 5.6);
+VALUES (40042, 20007, 30003, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4109, 2025, 1, 1, 4.6);
+VALUES (40043, 20008, 30001, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4110, 2025, 2, 1, 4.0);
+VALUES (40044, 20008, 30002, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4111, 2025, 25, 1, 4.8);
+VALUES (40045, 20008, 30003, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4112, 2025, 1, 2, 5.0);
+VALUES (40046, 20008, 30001, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4113, 2025, 2, 2, 4.2);
+VALUES (40047, 20008, 30002, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4114, 2025, 25, 2, 5.1);
+VALUES (40048, 20008, 30003, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4115, 2026, 1, 1, 5.5);
+VALUES (40049, 20009, 30001, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4116, 2026, 2, 1, 5.3);
+VALUES (40050, 20009, 30002, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4117, 2026, 25, 1, 6.1);
+VALUES (40051, 20009, 30003, 1, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4118, 2026, 1, 2, 5.3);
+VALUES (40052, 20009, 30001, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4119, 2026, 2, 2, 5.2);
+VALUES (40053, 20009, 30002, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4120, 2026, 25, 2, 5.8);
+VALUES (40054, 20009, 30003, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4121, 2027, 1, 1, 4.8);
+VALUES (40055, 20010, 30001, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4122, 2027, 2, 1, 4.0);
+VALUES (40056, 20010, 30002, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4123, 2027, 25, 1, 4.5);
+VALUES (40057, 20010, 30003, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4124, 2027, 1, 2, 5.2);
+VALUES (40058, 20010, 30001, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4125, 2027, 2, 2, 4.3);
+VALUES (40059, 20010, 30002, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4126, 2027, 25, 2, 4.6);
+VALUES (40060, 20010, 30003, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4127, 2028, 1, 1, 5.2);
+VALUES (40061, 20011, 30001, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4128, 2028, 2, 1, 5.1);
+VALUES (40062, 20011, 30002, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4129, 2028, 25, 1, 5.6);
+VALUES (40063, 20011, 30003, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4130, 2028, 1, 2, 5.5);
+VALUES (40064, 20011, 30001, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4131, 2028, 2, 2, 5.3);
+VALUES (40065, 20011, 30002, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4132, 2028, 25, 2, 5.8);
+VALUES (40066, 20011, 30003, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4133, 2029, 1, 1, 5.2);
+VALUES (40067, 20012, 30001, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4134, 2029, 2, 1, 5.4);
+VALUES (40068, 20012, 30002, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4135, 2029, 25, 1, 5.5);
+VALUES (40069, 20012, 30003, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4136, 2029, 1, 2, 5.5);
+VALUES (40070, 20012, 30001, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4137, 2029, 2, 2, 5.6);
+VALUES (40071, 20012, 30002, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4138, 2029, 25, 2, 5.5);
+VALUES (40072, 20012, 30003, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4139, 2030, 1, 1, 3.5);
+VALUES (40073, 20013, 30001, 1, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4140, 2030, 2, 1, 3.1);
+VALUES (40074, 20013, 30002, 1, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4141, 2030, 25, 1, 3.3);
+VALUES (40075, 20013, 30003, 1, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4142, 2030, 1, 2, 3.5);
+VALUES (40076, 20013, 30001, 2, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4143, 2030, 2, 2, 3.5);
+VALUES (40077, 20013, 30002, 2, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4144, 2030, 25, 2, 3.7);
+VALUES (40078, 20013, 30003, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4145, 2031, 1, 1, 5.4);
+VALUES (40079, 20014, 30001, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4146, 2031, 2, 1, 5.2);
+VALUES (40080, 20014, 30002, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4147, 2031, 25, 1, 5.7);
+VALUES (40081, 20014, 30003, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4148, 2031, 1, 2, 5.5);
+VALUES (40082, 20014, 30001, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4149, 2031, 2, 2, 5.5);
+VALUES (40083, 20014, 30002, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4150, 2031, 25, 2, 5.9);
+VALUES (40084, 20014, 30003, 2, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4151, 2032, 1, 1, 5.1);
+VALUES (40085, 20015, 30001, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4152, 2032, 2, 1, 4.3);
+VALUES (40086, 20015, 30002, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4153, 2032, 25, 1, 4.6);
+VALUES (40087, 20015, 30003, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4154, 2032, 1, 2, 4.9);
+VALUES (40088, 20015, 30001, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4155, 2032, 2, 2, 4.2);
+VALUES (40089, 20015, 30002, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4156, 2032, 25, 2, 4.6);
+VALUES (40090, 20015, 30003, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4157, 2033, 3, 1, 5.0);
+VALUES (40091, 20016, 30004, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4158, 2033, 4, 1, 5.0);
+VALUES (40092, 20016, 30005, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4159, 2033, 26, 1, 4.8);
+VALUES (40093, 20016, 30006, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4160, 2033, 3, 2, 5.4);
+VALUES (40094, 20016, 30004, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4161, 2033, 4, 2, 5.1);
+VALUES (40095, 20016, 30005, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4162, 2033, 26, 2, 4.9);
+VALUES (40096, 20016, 30006, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4163, 2034, 3, 1, 4.6);
+VALUES (40097, 20017, 30004, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4164, 2034, 4, 1, 5.0);
+VALUES (40098, 20017, 30005, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4165, 2034, 26, 1, 4.8);
+VALUES (40099, 20017, 30006, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4166, 2034, 3, 2, 4.7);
+VALUES (40100, 20017, 30004, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4167, 2034, 4, 2, 5.0);
+VALUES (40101, 20017, 30005, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4168, 2034, 26, 2, 4.7);
+VALUES (40102, 20017, 30006, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4169, 2035, 3, 1, 4.0);
+VALUES (40103, 20018, 30004, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4170, 2035, 4, 1, 4.1);
+VALUES (40104, 20018, 30005, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4171, 2035, 26, 1, 4.6);
+VALUES (40105, 20018, 30006, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4172, 2035, 3, 2, 4.0);
+VALUES (40106, 20018, 30004, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4173, 2035, 4, 2, 4.2);
+VALUES (40107, 20018, 30005, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4174, 2035, 26, 2, 4.6);
+VALUES (40108, 20018, 30006, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4175, 2036, 3, 1, 4.4);
+VALUES (40109, 20019, 30004, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4176, 2036, 4, 1, 4.4);
+VALUES (40110, 20019, 30005, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4177, 2036, 26, 1, 4.3);
+VALUES (40111, 20019, 30006, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4178, 2036, 3, 2, 4.2);
+VALUES (40112, 20019, 30004, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4179, 2036, 4, 2, 4.2);
+VALUES (40113, 20019, 30005, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4180, 2036, 26, 2, 4.3);
+VALUES (40114, 20019, 30006, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4181, 2037, 3, 1, 5.7);
+VALUES (40115, 20020, 30004, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4182, 2037, 4, 1, 6.0);
+VALUES (40116, 20020, 30005, 1, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4183, 2037, 26, 1, 5.8);
+VALUES (40117, 20020, 30006, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4184, 2037, 3, 2, 6.0);
+VALUES (40118, 20020, 30004, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4185, 2037, 4, 2, 6.0);
+VALUES (40119, 20020, 30005, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4186, 2037, 26, 2, 5.8);
+VALUES (40120, 20020, 30006, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4187, 2039, 3, 1, 5.1);
+VALUES (40121, 20021, 30004, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4188, 2039, 4, 1, 4.5);
+VALUES (40122, 20021, 30005, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4189, 2039, 26, 1, 5.1);
+VALUES (40123, 20021, 30006, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4190, 2039, 3, 2, 5.3);
+VALUES (40124, 20021, 30004, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4191, 2039, 4, 2, 4.7);
+VALUES (40125, 20021, 30005, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4192, 2039, 26, 2, 5.3);
+VALUES (40126, 20021, 30006, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4193, 2040, 3, 1, 5.3);
+VALUES (40127, 20022, 30004, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4194, 2040, 4, 1, 5.1);
+VALUES (40128, 20022, 30005, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4195, 2040, 26, 1, 4.6);
+VALUES (40129, 20022, 30006, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4196, 2040, 3, 2, 5.2);
+VALUES (40130, 20022, 30004, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4197, 2040, 4, 2, 5.2);
+VALUES (40131, 20022, 30005, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4198, 2040, 26, 2, 4.8);
+VALUES (40132, 20022, 30006, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4199, 2041, 3, 1, 4.7);
+VALUES (40133, 20023, 30004, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4200, 2041, 4, 1, 5.0);
+VALUES (40134, 20023, 30005, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4201, 2041, 26, 1, 4.7);
+VALUES (40135, 20023, 30006, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4202, 2041, 3, 2, 4.8);
+VALUES (40136, 20023, 30004, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4203, 2041, 4, 2, 5.2);
+VALUES (40137, 20023, 30005, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4204, 2041, 26, 2, 4.8);
+VALUES (40138, 20023, 30006, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4205, 2042, 3, 1, 6.0);
+VALUES (40139, 20024, 30004, 1, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4206, 2042, 4, 1, 6.7);
+VALUES (40140, 20024, 30005, 1, 6.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4207, 2042, 26, 1, 5.9);
+VALUES (40141, 20024, 30006, 1, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4208, 2042, 3, 2, 5.6);
+VALUES (40142, 20024, 30004, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4209, 2042, 4, 2, 6.4);
+VALUES (40143, 20024, 30005, 2, 6.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4210, 2042, 26, 2, 5.5);
+VALUES (40144, 20024, 30006, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4211, 2043, 3, 1, 5.8);
+VALUES (40145, 20025, 30004, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4212, 2043, 4, 1, 5.7);
+VALUES (40146, 20025, 30005, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4213, 2043, 26, 1, 5.0);
+VALUES (40147, 20025, 30006, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4214, 2043, 3, 2, 5.8);
+VALUES (40148, 20025, 30004, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4215, 2043, 4, 2, 5.7);
+VALUES (40149, 20025, 30005, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4216, 2043, 26, 2, 5.2);
+VALUES (40150, 20025, 30006, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4217, 2044, 3, 1, 2.2);
+VALUES (40151, 20026, 30004, 1, 2.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4218, 2044, 4, 1, 2.7);
+VALUES (40152, 20026, 30005, 1, 2.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4219, 2044, 26, 1, 2.2);
+VALUES (40153, 20026, 30006, 1, 2.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4220, 2044, 3, 2, 2.2);
+VALUES (40154, 20026, 30004, 2, 2.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4221, 2044, 4, 2, 2.9);
+VALUES (40155, 20026, 30005, 2, 2.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4222, 2044, 26, 2, 2.1);
+VALUES (40156, 20026, 30006, 2, 2.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4223, 2045, 3, 1, 5.7);
+VALUES (40157, 20027, 30004, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4224, 2045, 4, 1, 5.7);
+VALUES (40158, 20027, 30005, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4225, 2045, 26, 1, 5.8);
+VALUES (40159, 20027, 30006, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4226, 2045, 3, 2, 5.9);
+VALUES (40160, 20027, 30004, 2, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4227, 2045, 4, 2, 5.6);
+VALUES (40161, 20027, 30005, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4228, 2045, 26, 2, 5.8);
+VALUES (40162, 20027, 30006, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4229, 2046, 3, 1, 4.8);
+VALUES (40163, 20028, 30004, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4230, 2046, 4, 1, 5.0);
+VALUES (40164, 20028, 30005, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4231, 2046, 26, 1, 4.8);
+VALUES (40165, 20028, 30006, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4232, 2046, 3, 2, 4.6);
+VALUES (40166, 20028, 30004, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4233, 2046, 4, 2, 4.4);
+VALUES (40167, 20028, 30005, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4234, 2046, 26, 2, 4.5);
+VALUES (40168, 20028, 30006, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4235, 2047, 3, 1, 6.0);
+VALUES (40169, 20029, 30004, 1, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4236, 2047, 4, 1, 6.1);
+VALUES (40170, 20029, 30005, 1, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4237, 2047, 26, 1, 6.0);
+VALUES (40171, 20029, 30006, 1, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4238, 2047, 3, 2, 5.7);
+VALUES (40172, 20029, 30004, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4239, 2047, 4, 2, 5.8);
+VALUES (40173, 20029, 30005, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4240, 2047, 26, 2, 5.7);
+VALUES (40174, 20029, 30006, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4241, 2048, 5, 1, 3.9);
+VALUES (40175, 20030, 30007, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4242, 2048, 6, 1, 4.9);
+VALUES (40176, 20030, 30008, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4243, 2048, 27, 1, 4.9);
+VALUES (40177, 20030, 30009, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4244, 2048, 5, 2, 4.0);
+VALUES (40178, 20030, 30007, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4245, 2048, 6, 2, 5.0);
+VALUES (40179, 20030, 30008, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4246, 2048, 27, 2, 4.7);
+VALUES (40180, 20030, 30009, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4247, 2049, 5, 1, 4.0);
+VALUES (40181, 20031, 30007, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4248, 2049, 6, 1, 4.1);
+VALUES (40182, 20031, 30008, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4249, 2049, 27, 1, 4.1);
+VALUES (40183, 20031, 30009, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4250, 2049, 5, 2, 4.1);
+VALUES (40184, 20031, 30007, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4251, 2049, 6, 2, 4.0);
+VALUES (40185, 20031, 30008, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4252, 2049, 27, 2, 4.1);
+VALUES (40186, 20031, 30009, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4253, 2050, 5, 1, 4.1);
+VALUES (40187, 20032, 30007, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4254, 2050, 6, 1, 3.7);
+VALUES (40188, 20032, 30008, 1, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4255, 2050, 27, 1, 4.1);
+VALUES (40189, 20032, 30009, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4256, 2050, 5, 2, 4.0);
+VALUES (40190, 20032, 30007, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4257, 2050, 6, 2, 3.8);
+VALUES (40191, 20032, 30008, 2, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4258, 2050, 27, 2, 4.2);
+VALUES (40192, 20032, 30009, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4259, 2051, 5, 1, 5.0);
+VALUES (40193, 20033, 30007, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4260, 2051, 6, 1, 5.2);
+VALUES (40194, 20033, 30008, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4261, 2051, 27, 1, 4.6);
+VALUES (40195, 20033, 30009, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4262, 2051, 5, 2, 4.9);
+VALUES (40196, 20033, 30007, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4263, 2051, 6, 2, 5.2);
+VALUES (40197, 20033, 30008, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4264, 2051, 27, 2, 4.5);
+VALUES (40198, 20033, 30009, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4265, 2052, 5, 1, 4.5);
+VALUES (40199, 20034, 30007, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4266, 2052, 6, 1, 5.0);
+VALUES (40200, 20034, 30008, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4267, 2052, 27, 1, 4.5);
+VALUES (40201, 20034, 30009, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4268, 2052, 5, 2, 4.5);
+VALUES (40202, 20034, 30007, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4269, 2052, 6, 2, 4.8);
+VALUES (40203, 20034, 30008, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4270, 2052, 27, 2, 4.3);
+VALUES (40204, 20034, 30009, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4271, 2053, 5, 1, 3.5);
+VALUES (40205, 20035, 30007, 1, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4272, 2053, 6, 1, 3.7);
+VALUES (40206, 20035, 30008, 1, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4273, 2053, 27, 1, 3.9);
+VALUES (40207, 20035, 30009, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4274, 2053, 5, 2, 3.6);
+VALUES (40208, 20035, 30007, 2, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4275, 2053, 6, 2, 3.7);
+VALUES (40209, 20035, 30008, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4276, 2053, 27, 2, 4.0);
+VALUES (40210, 20035, 30009, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4277, 2054, 5, 1, 3.9);
+VALUES (40211, 20036, 30007, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4278, 2054, 6, 1, 3.7);
+VALUES (40212, 20036, 30008, 1, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4279, 2054, 27, 1, 3.9);
+VALUES (40213, 20036, 30009, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4280, 2054, 5, 2, 3.9);
+VALUES (40214, 20036, 30007, 2, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4281, 2054, 6, 2, 3.7);
+VALUES (40215, 20036, 30008, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4282, 2054, 27, 2, 3.9);
+VALUES (40216, 20036, 30009, 2, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4283, 2055, 5, 1, 5.3);
+VALUES (40217, 20037, 30007, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4284, 2055, 6, 1, 5.3);
+VALUES (40218, 20037, 30008, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4285, 2055, 27, 1, 6.2);
+VALUES (40219, 20037, 30009, 1, 6.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4286, 2055, 5, 2, 5.2);
+VALUES (40220, 20037, 30007, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4287, 2055, 6, 2, 5.0);
+VALUES (40221, 20037, 30008, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4288, 2055, 27, 2, 5.8);
+VALUES (40222, 20037, 30009, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4289, 2056, 5, 1, 5.3);
+VALUES (40223, 20038, 30007, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4290, 2056, 6, 1, 5.9);
+VALUES (40224, 20038, 30008, 1, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4291, 2056, 27, 1, 5.6);
+VALUES (40225, 20038, 30009, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4292, 2056, 5, 2, 5.1);
+VALUES (40226, 20038, 30007, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4293, 2056, 6, 2, 5.8);
+VALUES (40227, 20038, 30008, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4294, 2056, 27, 2, 5.5);
+VALUES (40228, 20038, 30009, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4295, 2057, 5, 1, 5.2);
+VALUES (40229, 20039, 30007, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4296, 2057, 6, 1, 5.4);
+VALUES (40230, 20039, 30008, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4297, 2057, 27, 1, 5.1);
+VALUES (40231, 20039, 30009, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4298, 2057, 5, 2, 5.4);
+VALUES (40232, 20039, 30007, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4299, 2057, 6, 2, 5.5);
+VALUES (40233, 20039, 30008, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4300, 2057, 27, 2, 5.0);
+VALUES (40234, 20039, 30009, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4301, 2058, 5, 1, 4.4);
+VALUES (40235, 20040, 30007, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4302, 2058, 6, 1, 4.5);
+VALUES (40236, 20040, 30008, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4303, 2058, 27, 1, 4.3);
+VALUES (40237, 20040, 30009, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4304, 2058, 5, 2, 4.1);
+VALUES (40238, 20040, 30007, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4305, 2058, 6, 2, 4.1);
+VALUES (40239, 20040, 30008, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4306, 2058, 27, 2, 3.8);
+VALUES (40240, 20040, 30009, 2, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4307, 2059, 5, 1, 5.0);
+VALUES (40241, 20041, 30007, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4308, 2059, 6, 1, 5.2);
+VALUES (40242, 20041, 30008, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4309, 2059, 27, 1, 5.0);
+VALUES (40243, 20041, 30009, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4310, 2059, 5, 2, 5.1);
+VALUES (40244, 20041, 30007, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4311, 2059, 6, 2, 5.2);
+VALUES (40245, 20041, 30008, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4312, 2059, 27, 2, 4.9);
+VALUES (40246, 20041, 30009, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4313, 2060, 5, 1, 3.5);
+VALUES (40247, 20042, 30007, 1, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4314, 2060, 6, 1, 3.6);
+VALUES (40248, 20042, 30008, 1, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4315, 2060, 27, 1, 3.7);
+VALUES (40249, 20042, 30009, 1, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4316, 2060, 5, 2, 3.2);
+VALUES (40250, 20042, 30007, 2, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4317, 2060, 6, 2, 3.4);
+VALUES (40251, 20042, 30008, 2, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4318, 2060, 27, 2, 3.3);
+VALUES (40252, 20042, 30009, 2, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4319, 2061, 5, 1, 4.5);
+VALUES (40253, 20043, 30007, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4320, 2061, 6, 1, 4.8);
+VALUES (40254, 20043, 30008, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4321, 2061, 27, 1, 4.9);
+VALUES (40255, 20043, 30009, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4322, 2061, 5, 2, 4.6);
+VALUES (40256, 20043, 30007, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4323, 2061, 6, 2, 5.0);
+VALUES (40257, 20043, 30008, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4324, 2061, 27, 2, 5.3);
+VALUES (40258, 20043, 30009, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4325, 2062, 5, 1, 5.8);
+VALUES (40259, 20044, 30007, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4326, 2062, 6, 1, 5.4);
+VALUES (40260, 20044, 30008, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4327, 2062, 27, 1, 5.4);
+VALUES (40261, 20044, 30009, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4328, 2062, 5, 2, 6.0);
+VALUES (40262, 20044, 30007, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4329, 2062, 6, 2, 5.6);
+VALUES (40263, 20044, 30008, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4330, 2062, 27, 2, 5.6);
+VALUES (40264, 20044, 30009, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4331, 2063, 7, 1, 4.8);
+VALUES (40265, 20045, 30010, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4332, 2063, 8, 1, 4.4);
+VALUES (40266, 20045, 30011, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4333, 2063, 28, 1, 4.6);
+VALUES (40267, 20045, 30012, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4334, 2063, 7, 2, 4.3);
+VALUES (40268, 20045, 30010, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4335, 2063, 8, 2, 4.3);
+VALUES (40269, 20045, 30011, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4336, 2063, 28, 2, 4.4);
+VALUES (40270, 20045, 30012, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4337, 2064, 7, 1, 6.0);
+VALUES (40271, 20046, 30010, 1, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4338, 2064, 8, 1, 6.6);
+VALUES (40272, 20046, 30011, 1, 6.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4339, 2064, 28, 1, 6.6);
+VALUES (40273, 20046, 30012, 1, 6.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4340, 2064, 7, 2, 5.7);
+VALUES (40274, 20046, 30010, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4341, 2064, 8, 2, 6.2);
+VALUES (40275, 20046, 30011, 2, 6.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4342, 2064, 28, 2, 6.1);
+VALUES (40276, 20046, 30012, 2, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4343, 2065, 7, 1, 4.7);
+VALUES (40277, 20047, 30010, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4344, 2065, 8, 1, 4.0);
+VALUES (40278, 20047, 30011, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4345, 2065, 28, 1, 3.9);
+VALUES (40279, 20047, 30012, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4346, 2065, 7, 2, 4.3);
+VALUES (40280, 20047, 30010, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4347, 2065, 8, 2, 3.8);
+VALUES (40281, 20047, 30011, 2, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4348, 2065, 28, 2, 3.9);
+VALUES (40282, 20047, 30012, 2, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4349, 2066, 7, 1, 3.9);
+VALUES (40283, 20048, 30010, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4350, 2066, 8, 1, 3.4);
+VALUES (40284, 20048, 30011, 1, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4351, 2066, 28, 1, 3.7);
+VALUES (40285, 20048, 30012, 1, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4352, 2066, 7, 2, 3.9);
+VALUES (40286, 20048, 30010, 2, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4353, 2066, 8, 2, 3.4);
+VALUES (40287, 20048, 30011, 2, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4354, 2066, 28, 2, 3.5);
+VALUES (40288, 20048, 30012, 2, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4355, 2067, 7, 1, 5.6);
+VALUES (40289, 20049, 30010, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4356, 2067, 8, 1, 5.9);
+VALUES (40290, 20049, 30011, 1, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4357, 2067, 28, 1, 5.3);
+VALUES (40291, 20049, 30012, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4358, 2067, 7, 2, 5.8);
+VALUES (40292, 20049, 30010, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4359, 2067, 8, 2, 6.3);
+VALUES (40293, 20049, 30011, 2, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4360, 2067, 28, 2, 5.6);
+VALUES (40294, 20049, 30012, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4361, 2068, 7, 1, 5.2);
+VALUES (40295, 20050, 30010, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4362, 2068, 8, 1, 5.3);
+VALUES (40296, 20050, 30011, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4363, 2068, 28, 1, 5.4);
+VALUES (40297, 20050, 30012, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4364, 2068, 7, 2, 5.1);
+VALUES (40298, 20050, 30010, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4365, 2068, 8, 2, 5.1);
+VALUES (40299, 20050, 30011, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4366, 2068, 28, 2, 5.4);
+VALUES (40300, 20050, 30012, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4367, 2069, 7, 1, 4.9);
+VALUES (40301, 20051, 30010, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4368, 2069, 8, 1, 4.7);
+VALUES (40302, 20051, 30011, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4369, 2069, 28, 1, 4.9);
+VALUES (40303, 20051, 30012, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4370, 2069, 7, 2, 5.1);
+VALUES (40304, 20051, 30010, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4371, 2069, 8, 2, 4.7);
+VALUES (40305, 20051, 30011, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4372, 2069, 28, 2, 4.9);
+VALUES (40306, 20051, 30012, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4373, 2070, 7, 1, 5.6);
+VALUES (40307, 20052, 30010, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4374, 2070, 8, 1, 6.1);
+VALUES (40308, 20052, 30011, 1, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4375, 2070, 28, 1, 5.4);
+VALUES (40309, 20052, 30012, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4376, 2070, 7, 2, 5.7);
+VALUES (40310, 20052, 30010, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4377, 2070, 8, 2, 6.0);
+VALUES (40311, 20052, 30011, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4378, 2070, 28, 2, 5.0);
+VALUES (40312, 20052, 30012, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4379, 2071, 7, 1, 3.2);
+VALUES (40313, 20053, 30010, 1, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4380, 2071, 8, 1, 3.4);
+VALUES (40314, 20053, 30011, 1, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4381, 2071, 28, 1, 3.5);
+VALUES (40315, 20053, 30012, 1, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4382, 2071, 7, 2, 2.7);
+VALUES (40316, 20053, 30010, 2, 2.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4383, 2071, 8, 2, 3.0);
+VALUES (40317, 20053, 30011, 2, 3.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4384, 2071, 28, 2, 3.0);
+VALUES (40318, 20053, 30012, 2, 3.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4385, 2072, 7, 1, 4.3);
+VALUES (40319, 20054, 30010, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4386, 2072, 8, 1, 4.3);
+VALUES (40320, 20054, 30011, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4387, 2072, 28, 1, 4.0);
+VALUES (40321, 20054, 30012, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4388, 2072, 7, 2, 4.1);
+VALUES (40322, 20054, 30010, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4389, 2072, 8, 2, 4.0);
+VALUES (40323, 20054, 30011, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4390, 2072, 28, 2, 3.7);
+VALUES (40324, 20054, 30012, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4391, 2073, 7, 1, 4.4);
+VALUES (40325, 20055, 30010, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4392, 2073, 8, 1, 4.8);
+VALUES (40326, 20055, 30011, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4393, 2073, 28, 1, 5.2);
+VALUES (40327, 20055, 30012, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4394, 2073, 7, 2, 4.1);
+VALUES (40328, 20055, 30010, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4395, 2073, 8, 2, 4.3);
+VALUES (40329, 20055, 30011, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4396, 2073, 28, 2, 4.9);
+VALUES (40330, 20055, 30012, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4397, 2074, 7, 1, 5.2);
+VALUES (40331, 20056, 30010, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4398, 2074, 8, 1, 5.6);
+VALUES (40332, 20056, 30011, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4399, 2074, 28, 1, 5.4);
+VALUES (40333, 20056, 30012, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4400, 2074, 7, 2, 5.4);
+VALUES (40334, 20056, 30010, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4401, 2074, 8, 2, 5.9);
+VALUES (40335, 20056, 30011, 2, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4402, 2074, 28, 2, 5.5);
+VALUES (40336, 20056, 30012, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4403, 2075, 7, 1, 4.3);
+VALUES (40337, 20057, 30010, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4404, 2075, 8, 1, 3.4);
+VALUES (40338, 20057, 30011, 1, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4405, 2075, 28, 1, 3.5);
+VALUES (40339, 20057, 30012, 1, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4406, 2075, 7, 2, 4.7);
+VALUES (40340, 20057, 30010, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4407, 2075, 8, 2, 3.7);
+VALUES (40341, 20057, 30011, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4408, 2075, 28, 2, 3.9);
+VALUES (40342, 20057, 30012, 2, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4409, 2076, 7, 1, 4.3);
+VALUES (40343, 20058, 30010, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4410, 2076, 8, 1, 4.4);
+VALUES (40344, 20058, 30011, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4411, 2076, 28, 1, 4.1);
+VALUES (40345, 20058, 30012, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4412, 2076, 7, 2, 4.1);
+VALUES (40346, 20058, 30010, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4413, 2076, 8, 2, 4.2);
+VALUES (40347, 20058, 30011, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4414, 2076, 28, 2, 4.1);
+VALUES (40348, 20058, 30012, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4415, 2077, 7, 1, 5.7);
+VALUES (40349, 20059, 30010, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4416, 2077, 8, 1, 6.1);
+VALUES (40350, 20059, 30011, 1, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4417, 2077, 28, 1, 5.7);
+VALUES (40351, 20059, 30012, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4418, 2077, 7, 2, 5.9);
+VALUES (40352, 20059, 30010, 2, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4419, 2077, 8, 2, 6.1);
+VALUES (40353, 20059, 30011, 2, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4420, 2077, 28, 2, 5.9);
+VALUES (40354, 20059, 30012, 2, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4421, 2079, 9, 1, 5.5);
+VALUES (40355, 20060, 30013, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4422, 2079, 10, 1, 5.8);
+VALUES (40356, 20060, 30014, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4423, 2079, 29, 1, 5.3);
+VALUES (40357, 20060, 30015, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4424, 2079, 9, 2, 5.5);
+VALUES (40358, 20060, 30013, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4425, 2079, 10, 2, 5.5);
+VALUES (40359, 20060, 30014, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4426, 2079, 29, 2, 5.4);
+VALUES (40360, 20060, 30015, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4427, 2080, 9, 1, 5.6);
+VALUES (40361, 20061, 30013, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4428, 2080, 10, 1, 5.2);
+VALUES (40362, 20061, 30014, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4429, 2080, 29, 1, 5.6);
+VALUES (40363, 20061, 30015, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4430, 2080, 9, 2, 5.6);
+VALUES (40364, 20061, 30013, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4431, 2080, 10, 2, 5.2);
+VALUES (40365, 20061, 30014, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4432, 2080, 29, 2, 5.7);
+VALUES (40366, 20061, 30015, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4433, 2081, 9, 1, 3.9);
+VALUES (40367, 20062, 30013, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4434, 2081, 10, 1, 3.1);
+VALUES (40368, 20062, 30014, 1, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4435, 2081, 29, 1, 3.4);
+VALUES (40369, 20062, 30015, 1, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4436, 2081, 9, 2, 3.8);
+VALUES (40370, 20062, 30013, 2, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4437, 2081, 10, 2, 3.4);
+VALUES (40371, 20062, 30014, 2, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4438, 2081, 29, 2, 3.5);
+VALUES (40372, 20062, 30015, 2, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4439, 2082, 9, 1, 6.6);
+VALUES (40373, 20063, 30013, 1, 6.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4440, 2082, 10, 1, 7.0);
+VALUES (40374, 20063, 30014, 1, 7.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4441, 2082, 29, 1, 6.3);
+VALUES (40375, 20063, 30015, 1, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4442, 2082, 9, 2, 6.8);
+VALUES (40376, 20063, 30013, 2, 6.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4443, 2082, 10, 2, 6.9);
+VALUES (40377, 20063, 30014, 2, 6.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4444, 2082, 29, 2, 6.5);
+VALUES (40378, 20063, 30015, 2, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4445, 2083, 9, 1, 4.5);
+VALUES (40379, 20064, 30013, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4446, 2083, 10, 1, 4.5);
+VALUES (40380, 20064, 30014, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4447, 2083, 29, 1, 5.4);
+VALUES (40381, 20064, 30015, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4448, 2083, 9, 2, 4.4);
+VALUES (40382, 20064, 30013, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4449, 2083, 10, 2, 4.1);
+VALUES (40383, 20064, 30014, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4450, 2083, 29, 2, 5.1);
+VALUES (40384, 20064, 30015, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4451, 2084, 9, 1, 4.1);
+VALUES (40385, 20065, 30013, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4452, 2084, 10, 1, 3.8);
+VALUES (40386, 20065, 30014, 1, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4453, 2084, 29, 1, 4.0);
+VALUES (40387, 20065, 30015, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4454, 2084, 9, 2, 4.1);
+VALUES (40388, 20065, 30013, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4455, 2084, 10, 2, 3.5);
+VALUES (40389, 20065, 30014, 2, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4456, 2084, 29, 2, 3.9);
+VALUES (40390, 20065, 30015, 2, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4457, 2085, 9, 1, 5.3);
+VALUES (40391, 20066, 30013, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4458, 2085, 10, 1, 5.5);
+VALUES (40392, 20066, 30014, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4459, 2085, 29, 1, 5.6);
+VALUES (40393, 20066, 30015, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4460, 2085, 9, 2, 5.5);
+VALUES (40394, 20066, 30013, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4461, 2085, 10, 2, 5.6);
+VALUES (40395, 20066, 30014, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4462, 2085, 29, 2, 5.3);
+VALUES (40396, 20066, 30015, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4463, 2086, 9, 1, 6.2);
+VALUES (40397, 20067, 30013, 1, 6.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4464, 2086, 10, 1, 6.5);
+VALUES (40398, 20067, 30014, 1, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4465, 2086, 29, 1, 6.4);
+VALUES (40399, 20067, 30015, 1, 6.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4466, 2086, 9, 2, 6.2);
+VALUES (40400, 20067, 30013, 2, 6.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4467, 2086, 10, 2, 6.7);
+VALUES (40401, 20067, 30014, 2, 6.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4468, 2086, 29, 2, 6.3);
+VALUES (40402, 20067, 30015, 2, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4469, 2087, 9, 1, 4.7);
+VALUES (40403, 20068, 30013, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4470, 2087, 10, 1, 4.8);
+VALUES (40404, 20068, 30014, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4471, 2087, 29, 1, 4.7);
+VALUES (40405, 20068, 30015, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4472, 2087, 9, 2, 4.5);
+VALUES (40406, 20068, 30013, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4473, 2087, 10, 2, 4.4);
+VALUES (40407, 20068, 30014, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4474, 2087, 29, 2, 4.6);
+VALUES (40408, 20068, 30015, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4475, 2088, 9, 1, 3.9);
+VALUES (40409, 20069, 30013, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4476, 2088, 10, 1, 4.6);
+VALUES (40410, 20069, 30014, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4477, 2088, 29, 1, 4.5);
+VALUES (40411, 20069, 30015, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4478, 2088, 9, 2, 4.0);
+VALUES (40412, 20069, 30013, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4479, 2088, 10, 2, 4.8);
+VALUES (40413, 20069, 30014, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4480, 2088, 29, 2, 4.5);
+VALUES (40414, 20069, 30015, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4481, 2089, 9, 1, 5.8);
+VALUES (40415, 20070, 30013, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4482, 2089, 10, 1, 5.8);
+VALUES (40416, 20070, 30014, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4483, 2089, 29, 1, 6.0);
+VALUES (40417, 20070, 30015, 1, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4484, 2089, 9, 2, 5.8);
+VALUES (40418, 20070, 30013, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4485, 2089, 10, 2, 6.0);
+VALUES (40419, 20070, 30014, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4486, 2089, 29, 2, 6.0);
+VALUES (40420, 20070, 30015, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4487, 2090, 9, 1, 4.7);
+VALUES (40421, 20071, 30013, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4488, 2090, 10, 1, 5.0);
+VALUES (40422, 20071, 30014, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4489, 2090, 29, 1, 4.5);
+VALUES (40423, 20071, 30015, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4490, 2090, 9, 2, 4.9);
+VALUES (40424, 20071, 30013, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4491, 2090, 10, 2, 5.0);
+VALUES (40425, 20071, 30014, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4492, 2090, 29, 2, 4.7);
+VALUES (40426, 20071, 30015, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4493, 2091, 9, 1, 4.3);
+VALUES (40427, 20072, 30013, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4494, 2091, 10, 1, 4.8);
+VALUES (40428, 20072, 30014, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4495, 2091, 29, 1, 4.4);
+VALUES (40429, 20072, 30015, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4496, 2091, 9, 2, 4.5);
+VALUES (40430, 20072, 30013, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4497, 2091, 10, 2, 5.1);
+VALUES (40431, 20072, 30014, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4498, 2091, 29, 2, 4.3);
+VALUES (40432, 20072, 30015, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4499, 2092, 9, 1, 4.4);
+VALUES (40433, 20073, 30013, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4500, 2092, 10, 1, 4.3);
+VALUES (40434, 20073, 30014, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4501, 2092, 29, 1, 4.7);
+VALUES (40435, 20073, 30015, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4502, 2092, 9, 2, 4.3);
+VALUES (40436, 20073, 30013, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4503, 2092, 10, 2, 4.6);
+VALUES (40437, 20073, 30014, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4504, 2092, 29, 2, 4.6);
+VALUES (40438, 20073, 30015, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4001, 2001, 11, 1, 3.8);
+VALUES (40439, 20074, 30016, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4002, 2001, 12, 1, 4.9);
+VALUES (40440, 20074, 30017, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4505, 2001, 30, 1, 4.4);
+VALUES (40441, 20074, 30018, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4003, 2001, 11, 2, 4.4);
+VALUES (40442, 20074, 30016, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4004, 2001, 12, 2, 5.2);
+VALUES (40443, 20074, 30017, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4506, 2001, 30, 2, 4.6);
+VALUES (40444, 20074, 30018, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4507, 2093, 11, 1, 4.4);
+VALUES (40445, 20075, 30016, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4508, 2093, 12, 1, 4.5);
+VALUES (40446, 20075, 30017, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4509, 2093, 30, 1, 4.5);
+VALUES (40447, 20075, 30018, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4510, 2093, 11, 2, 4.4);
+VALUES (40448, 20075, 30016, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4511, 2093, 12, 2, 4.3);
+VALUES (40449, 20075, 30017, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4512, 2093, 30, 2, 4.8);
+VALUES (40450, 20075, 30018, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4513, 2094, 11, 1, 4.6);
+VALUES (40451, 20076, 30016, 1, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4514, 2094, 12, 1, 5.3);
+VALUES (40452, 20076, 30017, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4515, 2094, 30, 1, 4.5);
+VALUES (40453, 20076, 30018, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4516, 2094, 11, 2, 4.8);
+VALUES (40454, 20076, 30016, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4517, 2094, 12, 2, 5.6);
+VALUES (40455, 20076, 30017, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4518, 2094, 30, 2, 4.8);
+VALUES (40456, 20076, 30018, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4519, 2095, 11, 1, 3.6);
+VALUES (40457, 20077, 30016, 1, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4520, 2095, 12, 1, 3.9);
+VALUES (40458, 20077, 30017, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4521, 2095, 30, 1, 4.4);
+VALUES (40459, 20077, 30018, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4522, 2095, 11, 2, 3.7);
+VALUES (40460, 20077, 30016, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4523, 2095, 12, 2, 4.0);
+VALUES (40461, 20077, 30017, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4524, 2095, 30, 2, 4.4);
+VALUES (40462, 20077, 30018, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4525, 2096, 11, 1, 6.8);
+VALUES (40463, 20078, 30016, 1, 6.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4526, 2096, 12, 1, 6.3);
+VALUES (40464, 20078, 30017, 1, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4527, 2096, 30, 1, 5.9);
+VALUES (40465, 20078, 30018, 1, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4528, 2096, 11, 2, 7.0);
+VALUES (40466, 20078, 30016, 2, 7.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4529, 2096, 12, 2, 6.8);
+VALUES (40467, 20078, 30017, 2, 6.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4530, 2096, 30, 2, 6.5);
+VALUES (40468, 20078, 30018, 2, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4531, 2097, 11, 1, 4.2);
+VALUES (40469, 20079, 30016, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4532, 2097, 12, 1, 3.6);
+VALUES (40470, 20079, 30017, 1, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4533, 2097, 30, 1, 3.2);
+VALUES (40471, 20079, 30018, 1, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4534, 2097, 11, 2, 4.0);
+VALUES (40472, 20079, 30016, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4535, 2097, 12, 2, 3.6);
+VALUES (40473, 20079, 30017, 2, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4536, 2097, 30, 2, 3.0);
+VALUES (40474, 20079, 30018, 2, 3.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4537, 2098, 11, 1, 4.4);
+VALUES (40475, 20080, 30016, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4538, 2098, 12, 1, 3.7);
+VALUES (40476, 20080, 30017, 1, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4539, 2098, 30, 1, 3.9);
+VALUES (40477, 20080, 30018, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4540, 2098, 11, 2, 4.3);
+VALUES (40478, 20080, 30016, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4541, 2098, 12, 2, 3.4);
+VALUES (40479, 20080, 30017, 2, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4542, 2098, 30, 2, 3.5);
+VALUES (40480, 20080, 30018, 2, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4543, 2099, 11, 1, 3.1);
+VALUES (40481, 20081, 30016, 1, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4544, 2099, 12, 1, 3.7);
+VALUES (40482, 20081, 30017, 1, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4545, 2099, 30, 1, 3.2);
+VALUES (40483, 20081, 30018, 1, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4546, 2099, 11, 2, 3.3);
+VALUES (40484, 20081, 30016, 2, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4547, 2099, 12, 2, 3.7);
+VALUES (40485, 20081, 30017, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4548, 2099, 30, 2, 3.4);
+VALUES (40486, 20081, 30018, 2, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4549, 2100, 11, 1, 4.4);
+VALUES (40487, 20082, 30016, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4550, 2100, 12, 1, 4.2);
+VALUES (40488, 20082, 30017, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4551, 2100, 30, 1, 3.9);
+VALUES (40489, 20082, 30018, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4552, 2100, 11, 2, 4.6);
+VALUES (40490, 20082, 30016, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4553, 2100, 12, 2, 4.7);
+VALUES (40491, 20082, 30017, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4554, 2100, 30, 2, 4.3);
+VALUES (40492, 20082, 30018, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4555, 2101, 11, 1, 6.1);
+VALUES (40493, 20083, 30016, 1, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4556, 2101, 12, 1, 5.6);
+VALUES (40494, 20083, 30017, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4557, 2101, 30, 1, 6.1);
+VALUES (40495, 20083, 30018, 1, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4558, 2101, 11, 2, 6.3);
+VALUES (40496, 20083, 30016, 2, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4559, 2101, 12, 2, 6.0);
+VALUES (40497, 20083, 30017, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4560, 2101, 30, 2, 6.3);
+VALUES (40498, 20083, 30018, 2, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4561, 2102, 11, 1, 5.6);
+VALUES (40499, 20084, 30016, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4562, 2102, 12, 1, 5.2);
+VALUES (40500, 20084, 30017, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4563, 2102, 30, 1, 5.8);
+VALUES (40501, 20084, 30018, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4564, 2102, 11, 2, 5.4);
+VALUES (40502, 20084, 30016, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4565, 2102, 12, 2, 5.2);
+VALUES (40503, 20084, 30017, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4566, 2102, 30, 2, 5.7);
+VALUES (40504, 20084, 30018, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4567, 2103, 11, 1, 6.9);
+VALUES (40505, 20085, 30016, 1, 6.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4568, 2103, 12, 1, 6.4);
+VALUES (40506, 20085, 30017, 1, 6.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4569, 2103, 30, 1, 6.8);
+VALUES (40507, 20085, 30018, 1, 6.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4570, 2103, 11, 2, 6.9);
+VALUES (40508, 20085, 30016, 2, 6.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4571, 2103, 12, 2, 6.3);
+VALUES (40509, 20085, 30017, 2, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4572, 2103, 30, 2, 6.7);
+VALUES (40510, 20085, 30018, 2, 6.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4573, 2104, 11, 1, 5.3);
+VALUES (40511, 20086, 30016, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4574, 2104, 12, 1, 4.9);
+VALUES (40512, 20086, 30017, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4575, 2104, 30, 1, 5.1);
+VALUES (40513, 20086, 30018, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4576, 2104, 11, 2, 5.1);
+VALUES (40514, 20086, 30016, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4577, 2104, 12, 2, 4.9);
+VALUES (40515, 20086, 30017, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4578, 2104, 30, 2, 5.3);
+VALUES (40516, 20086, 30018, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4579, 2105, 11, 1, 4.0);
+VALUES (40517, 20087, 30016, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4580, 2105, 12, 1, 4.8);
+VALUES (40518, 20087, 30017, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4581, 2105, 30, 1, 4.8);
+VALUES (40519, 20087, 30018, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4582, 2105, 11, 2, 4.5);
+VALUES (40520, 20087, 30016, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4583, 2105, 12, 2, 4.9);
+VALUES (40521, 20087, 30017, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4584, 2105, 30, 2, 5.0);
+VALUES (40522, 20087, 30018, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4585, 2106, 11, 1, 2.5);
+VALUES (40523, 20088, 30016, 1, 2.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4586, 2106, 12, 1, 2.5);
+VALUES (40524, 20088, 30017, 1, 2.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4587, 2106, 30, 1, 2.5);
+VALUES (40525, 20088, 30018, 1, 2.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4588, 2106, 11, 2, 2.6);
+VALUES (40526, 20088, 30016, 2, 2.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4589, 2106, 12, 2, 2.7);
+VALUES (40527, 20088, 30017, 2, 2.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4590, 2106, 30, 2, 2.5);
+VALUES (40528, 20088, 30018, 2, 2.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4009, 2003, 13, 1, 5.6);
+VALUES (40529, 20089, 30019, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4010, 2003, 14, 1, 5.2);
+VALUES (40530, 20089, 30020, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4591, 2003, 31, 1, 5.2);
+VALUES (40531, 20089, 30021, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4011, 2003, 13, 2, 5.8);
+VALUES (40532, 20089, 30019, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4012, 2003, 14, 2, 5.5);
+VALUES (40533, 20089, 30020, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4592, 2003, 31, 2, 5.4);
+VALUES (40534, 20089, 30021, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4593, 2108, 13, 1, 5.2);
+VALUES (40535, 20090, 30019, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4594, 2108, 14, 1, 5.2);
+VALUES (40536, 20090, 30020, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4595, 2108, 31, 1, 5.3);
+VALUES (40537, 20090, 30021, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4596, 2108, 13, 2, 5.1);
+VALUES (40538, 20090, 30019, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4597, 2108, 14, 2, 5.1);
+VALUES (40539, 20090, 30020, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4598, 2108, 31, 2, 5.3);
+VALUES (40540, 20090, 30021, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4599, 2109, 13, 1, 5.4);
+VALUES (40541, 20091, 30019, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4600, 2109, 14, 1, 4.4);
+VALUES (40542, 20091, 30020, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4601, 2109, 31, 1, 4.7);
+VALUES (40543, 20091, 30021, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4602, 2109, 13, 2, 5.3);
+VALUES (40544, 20091, 30019, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4603, 2109, 14, 2, 4.8);
+VALUES (40545, 20091, 30020, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4604, 2109, 31, 2, 4.7);
+VALUES (40546, 20091, 30021, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4605, 2110, 13, 1, 4.1);
+VALUES (40547, 20092, 30019, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4606, 2110, 14, 1, 4.8);
+VALUES (40548, 20092, 30020, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4607, 2110, 31, 1, 4.3);
+VALUES (40549, 20092, 30021, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4608, 2110, 13, 2, 4.3);
+VALUES (40550, 20092, 30019, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4609, 2110, 14, 2, 5.0);
+VALUES (40551, 20092, 30020, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4610, 2110, 31, 2, 4.4);
+VALUES (40552, 20092, 30021, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4025, 2007, 13, 1, 3.3);
+VALUES (40553, 20093, 30019, 1, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4026, 2007, 14, 1, 3.8);
+VALUES (40554, 20093, 30020, 1, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4611, 2007, 31, 1, 3.7);
+VALUES (40555, 20093, 30021, 1, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4027, 2007, 13, 2, 3.5);
+VALUES (40556, 20093, 30019, 2, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4028, 2007, 14, 2, 3.9);
+VALUES (40557, 20093, 30020, 2, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4612, 2007, 31, 2, 3.6);
+VALUES (40558, 20093, 30021, 2, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4613, 2111, 13, 1, 4.6);
+VALUES (40559, 20094, 30019, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4614, 2111, 14, 1, 4.9);
+VALUES (40560, 20094, 30020, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4615, 2111, 31, 1, 4.7);
+VALUES (40561, 20094, 30021, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4616, 2111, 13, 2, 4.4);
+VALUES (40562, 20094, 30019, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4617, 2111, 14, 2, 4.5);
+VALUES (40563, 20094, 30020, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4618, 2111, 31, 2, 4.4);
+VALUES (40564, 20094, 30021, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4619, 2112, 13, 1, 5.0);
+VALUES (40565, 20095, 30019, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4620, 2112, 14, 1, 4.5);
+VALUES (40566, 20095, 30020, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4621, 2112, 31, 1, 4.3);
+VALUES (40567, 20095, 30021, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4622, 2112, 13, 2, 5.1);
+VALUES (40568, 20095, 30019, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4623, 2112, 14, 2, 4.6);
+VALUES (40569, 20095, 30020, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4624, 2112, 31, 2, 4.2);
+VALUES (40570, 20095, 30021, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4625, 2113, 13, 1, 4.3);
+VALUES (40571, 20096, 30019, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4626, 2113, 14, 1, 4.1);
+VALUES (40572, 20096, 30020, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4627, 2113, 31, 1, 4.9);
+VALUES (40573, 20096, 30021, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4628, 2113, 13, 2, 4.7);
+VALUES (40574, 20096, 30019, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4629, 2113, 14, 2, 4.4);
+VALUES (40575, 20096, 30020, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4630, 2113, 31, 2, 5.1);
+VALUES (40576, 20096, 30021, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4631, 2114, 13, 1, 5.1);
+VALUES (40577, 20097, 30019, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4632, 2114, 14, 1, 5.6);
+VALUES (40578, 20097, 30020, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4633, 2114, 31, 1, 4.9);
+VALUES (40579, 20097, 30021, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4634, 2114, 13, 2, 5.2);
+VALUES (40580, 20097, 30019, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4635, 2114, 14, 2, 5.8);
+VALUES (40581, 20097, 30020, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4636, 2114, 31, 2, 5.0);
+VALUES (40582, 20097, 30021, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4637, 2115, 13, 1, 5.2);
+VALUES (40583, 20098, 30019, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4638, 2115, 14, 1, 5.2);
+VALUES (40584, 20098, 30020, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4639, 2115, 31, 1, 4.7);
+VALUES (40585, 20098, 30021, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4640, 2115, 13, 2, 5.1);
+VALUES (40586, 20098, 30019, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4641, 2115, 14, 2, 5.2);
+VALUES (40587, 20098, 30020, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4642, 2115, 31, 2, 4.5);
+VALUES (40588, 20098, 30021, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4643, 2116, 13, 1, 5.2);
+VALUES (40589, 20099, 30019, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4644, 2116, 14, 1, 5.1);
+VALUES (40590, 20099, 30020, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4645, 2116, 31, 1, 5.1);
+VALUES (40591, 20099, 30021, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4646, 2116, 13, 2, 5.5);
+VALUES (40592, 20099, 30019, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4647, 2116, 14, 2, 5.7);
+VALUES (40593, 20099, 30020, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4648, 2116, 31, 2, 5.3);
+VALUES (40594, 20099, 30021, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4649, 2117, 13, 1, 4.9);
+VALUES (40595, 20100, 30019, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4650, 2117, 14, 1, 4.7);
+VALUES (40596, 20100, 30020, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4651, 2117, 31, 1, 4.5);
+VALUES (40597, 20100, 30021, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4652, 2117, 13, 2, 4.9);
+VALUES (40598, 20100, 30019, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4653, 2117, 14, 2, 4.5);
+VALUES (40599, 20100, 30020, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4654, 2117, 31, 2, 4.4);
+VALUES (40600, 20100, 30021, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4655, 2118, 13, 1, 6.3);
+VALUES (40601, 20101, 30019, 1, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4656, 2118, 14, 1, 6.8);
+VALUES (40602, 20101, 30020, 1, 6.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4657, 2118, 31, 1, 6.1);
+VALUES (40603, 20101, 30021, 1, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4658, 2118, 13, 2, 6.5);
+VALUES (40604, 20101, 30019, 2, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4659, 2118, 14, 2, 6.9);
+VALUES (40605, 20101, 30020, 2, 6.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4660, 2118, 31, 2, 6.4);
+VALUES (40606, 20101, 30021, 2, 6.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4661, 2119, 13, 1, 4.2);
+VALUES (40607, 20102, 30019, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4662, 2119, 14, 1, 4.7);
+VALUES (40608, 20102, 30020, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4663, 2119, 31, 1, 4.8);
+VALUES (40609, 20102, 30021, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4664, 2119, 13, 2, 4.0);
+VALUES (40610, 20102, 30019, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4665, 2119, 14, 2, 4.5);
+VALUES (40611, 20102, 30020, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4666, 2119, 31, 2, 4.9);
+VALUES (40612, 20102, 30021, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4033, 2009, 15, 1, 5.1);
+VALUES (40613, 20103, 30022, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4034, 2009, 16, 1, 5.8);
+VALUES (40614, 20103, 30023, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4667, 2009, 32, 1, 5.3);
+VALUES (40615, 20103, 30024, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4035, 2009, 15, 2, 5.4);
+VALUES (40616, 20103, 30022, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4036, 2009, 16, 2, 5.9);
+VALUES (40617, 20103, 30023, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4668, 2009, 32, 2, 5.7);
+VALUES (40618, 20103, 30024, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4669, 2120, 15, 1, 4.2);
+VALUES (40619, 20104, 30022, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4670, 2120, 16, 1, 4.9);
+VALUES (40620, 20104, 30023, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4671, 2120, 32, 1, 4.5);
+VALUES (40621, 20104, 30024, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4672, 2120, 15, 2, 4.4);
+VALUES (40622, 20104, 30022, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4673, 2120, 16, 2, 4.8);
+VALUES (40623, 20104, 30023, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4674, 2120, 32, 2, 4.5);
+VALUES (40624, 20104, 30024, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4675, 2121, 15, 1, 5.4);
+VALUES (40625, 20105, 30022, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4676, 2121, 16, 1, 5.6);
+VALUES (40626, 20105, 30023, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4677, 2121, 32, 1, 5.6);
+VALUES (40627, 20105, 30024, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4678, 2121, 15, 2, 5.8);
+VALUES (40628, 20105, 30022, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4679, 2121, 16, 2, 5.7);
+VALUES (40629, 20105, 30023, 2, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4680, 2121, 32, 2, 5.8);
+VALUES (40630, 20105, 30024, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4681, 2122, 15, 1, 5.7);
+VALUES (40631, 20106, 30022, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4682, 2122, 16, 1, 6.2);
+VALUES (40632, 20106, 30023, 1, 6.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4683, 2122, 32, 1, 6.5);
+VALUES (40633, 20106, 30024, 1, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4684, 2122, 15, 2, 5.9);
+VALUES (40634, 20106, 30022, 2, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4685, 2122, 16, 2, 5.9);
+VALUES (40635, 20106, 30023, 2, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4686, 2122, 32, 2, 6.5);
+VALUES (40636, 20106, 30024, 2, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4687, 2123, 15, 1, 4.5);
+VALUES (40637, 20107, 30022, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4688, 2123, 16, 1, 4.9);
+VALUES (40638, 20107, 30023, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4689, 2123, 32, 1, 4.1);
+VALUES (40639, 20107, 30024, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4690, 2123, 15, 2, 4.8);
+VALUES (40640, 20107, 30022, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4691, 2123, 16, 2, 4.9);
+VALUES (40641, 20107, 30023, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4692, 2123, 32, 2, 4.6);
+VALUES (40642, 20107, 30024, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4693, 2124, 15, 1, 5.5);
+VALUES (40643, 20108, 30022, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4694, 2124, 16, 1, 5.3);
+VALUES (40644, 20108, 30023, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4695, 2124, 32, 1, 5.1);
+VALUES (40645, 20108, 30024, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4696, 2124, 15, 2, 5.5);
+VALUES (40646, 20108, 30022, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4697, 2124, 16, 2, 5.5);
+VALUES (40647, 20108, 30023, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4698, 2124, 32, 2, 5.0);
+VALUES (40648, 20108, 30024, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4017, 2005, 15, 1, 4.1);
+VALUES (40649, 20109, 30022, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4018, 2005, 16, 1, 3.7);
+VALUES (40650, 20109, 30023, 1, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4699, 2005, 32, 1, 3.7);
+VALUES (40651, 20109, 30024, 1, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4019, 2005, 15, 2, 4.5);
+VALUES (40652, 20109, 30022, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4020, 2005, 16, 2, 4.2);
+VALUES (40653, 20109, 30023, 2, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4700, 2005, 32, 2, 4.4);
+VALUES (40654, 20109, 30024, 2, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4701, 2125, 15, 1, 5.6);
+VALUES (40655, 20110, 30022, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4702, 2125, 16, 1, 6.0);
+VALUES (40656, 20110, 30023, 1, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4703, 2125, 32, 1, 6.2);
+VALUES (40657, 20110, 30024, 1, 6.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4704, 2125, 15, 2, 5.2);
+VALUES (40658, 20110, 30022, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4705, 2125, 16, 2, 5.8);
+VALUES (40659, 20110, 30023, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4706, 2125, 32, 2, 5.8);
+VALUES (40660, 20110, 30024, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4707, 2126, 15, 1, 4.2);
+VALUES (40661, 20111, 30022, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4708, 2126, 16, 1, 3.7);
+VALUES (40662, 20111, 30023, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4709, 2126, 32, 1, 3.5);
+VALUES (40663, 20111, 30024, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4710, 2126, 15, 2, 4.2);
+VALUES (40664, 20111, 30022, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4711, 2126, 16, 2, 3.9);
+VALUES (40665, 20111, 30023, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4712, 2126, 32, 2, 3.8);
+VALUES (40666, 20111, 30024, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4713, 2127, 15, 1, 5.1);
+VALUES (40667, 20112, 30022, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4714, 2127, 16, 1, 4.3);
+VALUES (40668, 20112, 30023, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4715, 2127, 32, 1, 4.3);
+VALUES (40669, 20112, 30024, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4716, 2127, 15, 2, 5.1);
+VALUES (40670, 20112, 30022, 2, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4717, 2127, 16, 2, 4.2);
+VALUES (40671, 20112, 30023, 2, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4718, 2127, 32, 2, 4.3);
+VALUES (40672, 20112, 30024, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4719, 2128, 15, 1, 3.9);
+VALUES (40673, 20113, 30022, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4720, 2128, 16, 1, 4.5);
+VALUES (40674, 20113, 30023, 1, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4721, 2128, 32, 1, 4.4);
+VALUES (40675, 20113, 30024, 1, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4722, 2128, 15, 2, 3.5);
+VALUES (40676, 20113, 30022, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4723, 2128, 16, 2, 3.9);
+VALUES (40677, 20113, 30023, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4724, 2128, 32, 2, 4.3);
+VALUES (40678, 20113, 30024, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4725, 2129, 15, 1, 5.6);
+VALUES (40679, 20114, 30022, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4726, 2129, 16, 1, 5.0);
+VALUES (40680, 20114, 30023, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4727, 2129, 32, 1, 4.9);
+VALUES (40681, 20114, 30024, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4728, 2129, 15, 2, 5.3);
+VALUES (40682, 20114, 30022, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4729, 2129, 16, 2, 4.9);
+VALUES (40683, 20114, 30023, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4730, 2129, 32, 2, 4.8);
+VALUES (40684, 20114, 30024, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4731, 2130, 15, 1, 3.0);
+VALUES (40685, 20115, 30022, 1, 3.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4732, 2130, 16, 1, 2.9);
+VALUES (40686, 20115, 30023, 1, 2.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4733, 2130, 32, 1, 2.6);
+VALUES (40687, 20115, 30024, 1, 2.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4734, 2130, 15, 2, 3.2);
+VALUES (40688, 20115, 30022, 2, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4735, 2130, 16, 2, 2.7);
+VALUES (40689, 20115, 30023, 2, 2.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4736, 2130, 32, 2, 2.6);
+VALUES (40690, 20115, 30024, 2, 2.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4737, 2131, 15, 1, 5.4);
+VALUES (40691, 20116, 30022, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4738, 2131, 16, 1, 5.7);
+VALUES (40692, 20116, 30023, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4739, 2131, 32, 1, 6.4);
+VALUES (40693, 20116, 30024, 1, 6.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4740, 2131, 15, 2, 5.1);
+VALUES (40694, 20116, 30022, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4741, 2131, 16, 2, 5.8);
+VALUES (40695, 20116, 30023, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4742, 2131, 32, 2, 6.1);
+VALUES (40696, 20116, 30024, 2, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4743, 2132, 15, 1, 3.8);
+VALUES (40697, 20117, 30022, 1, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4744, 2132, 16, 1, 4.0);
+VALUES (40698, 20117, 30023, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4745, 2132, 32, 1, 4.6);
+VALUES (40699, 20117, 30024, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4746, 2132, 15, 2, 3.5);
+VALUES (40700, 20117, 30022, 2, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4747, 2132, 16, 2, 3.7);
+VALUES (40701, 20117, 30023, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4748, 2132, 32, 2, 4.3);
+VALUES (40702, 20117, 30024, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4749, 2133, 17, 1, 4.1);
+VALUES (40703, 20118, 30025, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4750, 2133, 18, 1, 3.2);
+VALUES (40704, 20118, 30026, 1, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4751, 2133, 33, 1, 3.3);
+VALUES (40705, 20118, 30027, 1, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4752, 2133, 17, 2, 4.2);
+VALUES (40706, 20118, 30025, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4753, 2133, 18, 2, 3.3);
+VALUES (40707, 20118, 30026, 2, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4754, 2133, 33, 2, 3.4);
+VALUES (40708, 20118, 30027, 2, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4755, 2134, 17, 1, 6.3);
+VALUES (40709, 20119, 30025, 1, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4756, 2134, 18, 1, 6.9);
+VALUES (40710, 20119, 30026, 1, 6.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4757, 2134, 33, 1, 6.2);
+VALUES (40711, 20119, 30027, 1, 6.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4758, 2134, 17, 2, 6.2);
+VALUES (40712, 20119, 30025, 2, 6.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4759, 2134, 18, 2, 6.8);
+VALUES (40713, 20119, 30026, 2, 6.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4760, 2134, 33, 2, 6.6);
+VALUES (40714, 20119, 30027, 2, 6.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4761, 2135, 17, 1, 4.1);
+VALUES (40715, 20120, 30025, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4762, 2135, 18, 1, 4.0);
+VALUES (40716, 20120, 30026, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4763, 2135, 33, 1, 4.4);
+VALUES (40717, 20120, 30027, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4764, 2135, 17, 2, 4.3);
+VALUES (40718, 20120, 30025, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4765, 2135, 18, 2, 4.4);
+VALUES (40719, 20120, 30026, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4766, 2135, 33, 2, 4.9);
+VALUES (40720, 20120, 30027, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4767, 2136, 17, 1, 4.3);
+VALUES (40721, 20121, 30025, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4768, 2136, 18, 1, 3.9);
+VALUES (40722, 20121, 30026, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4769, 2136, 33, 1, 4.6);
+VALUES (40723, 20121, 30027, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4770, 2136, 17, 2, 4.0);
+VALUES (40724, 20121, 30025, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4771, 2136, 18, 2, 3.7);
+VALUES (40725, 20121, 30026, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4772, 2136, 33, 2, 4.3);
+VALUES (40726, 20121, 30027, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4773, 2137, 17, 1, 3.1);
+VALUES (40727, 20122, 30025, 1, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4774, 2137, 18, 1, 3.1);
+VALUES (40728, 20122, 30026, 1, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4775, 2137, 33, 1, 3.4);
+VALUES (40729, 20122, 30027, 1, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4776, 2137, 17, 2, 3.1);
+VALUES (40730, 20122, 30025, 2, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4777, 2137, 18, 2, 3.1);
+VALUES (40731, 20122, 30026, 2, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4778, 2137, 33, 2, 3.1);
+VALUES (40732, 20122, 30027, 2, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4779, 2139, 17, 1, 5.1);
+VALUES (40733, 20123, 30025, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4780, 2139, 18, 1, 4.9);
+VALUES (40734, 20123, 30026, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4781, 2139, 33, 1, 4.9);
+VALUES (40735, 20123, 30027, 1, 6.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4782, 2139, 17, 2, 5.1);
+VALUES (40736, 20123, 30025, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4783, 2139, 18, 2, 4.5);
+VALUES (40737, 20123, 30026, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4784, 2139, 33, 2, 4.5);
+VALUES (40738, 20123, 30027, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4785, 2140, 17, 1, 4.5);
+VALUES (40739, 20124, 30025, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4786, 2140, 18, 1, 4.6);
+VALUES (40740, 20124, 30026, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4787, 2140, 33, 1, 5.3);
+VALUES (40741, 20124, 30027, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4788, 2140, 17, 2, 4.7);
+VALUES (40742, 20124, 30025, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4789, 2140, 18, 2, 4.6);
+VALUES (40743, 20124, 30026, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4790, 2140, 33, 2, 5.3);
+VALUES (40744, 20124, 30027, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4791, 2141, 17, 1, 4.5);
+VALUES (40745, 20125, 30025, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4792, 2141, 18, 1, 4.4);
+VALUES (40746, 20125, 30026, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4793, 2141, 33, 1, 4.2);
+VALUES (40747, 20125, 30027, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4794, 2141, 17, 2, 4.7);
+VALUES (40748, 20125, 30025, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4795, 2141, 18, 2, 4.4);
+VALUES (40749, 20125, 30026, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4796, 2141, 33, 2, 4.0);
+VALUES (40750, 20125, 30027, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4797, 2142, 17, 1, 5.6);
+VALUES (40751, 20126, 30025, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4798, 2142, 18, 1, 5.4);
+VALUES (40752, 20126, 30026, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4799, 2142, 33, 1, 6.2);
+VALUES (40753, 20126, 30027, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4800, 2142, 17, 2, 5.3);
+VALUES (40754, 20126, 30025, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4801, 2142, 18, 2, 5.1);
+VALUES (40755, 20126, 30026, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4802, 2142, 33, 2, 5.7);
+VALUES (40756, 20126, 30027, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4041, 2011, 17, 1, 4.6);
+VALUES (40757, 20127, 30025, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4042, 2011, 18, 1, 4.4);
+VALUES (40758, 20127, 30026, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4803, 2011, 33, 1, 4.7);
+VALUES (40759, 20127, 30027, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4043, 2011, 17, 2, 4.8);
+VALUES (40760, 20127, 30025, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4044, 2011, 18, 2, 4.7);
+VALUES (40761, 20127, 30026, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4804, 2011, 33, 2, 4.8);
+VALUES (40762, 20127, 30027, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4805, 2143, 17, 1, 5.2);
+VALUES (40763, 20128, 30025, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4806, 2143, 18, 1, 5.4);
+VALUES (40764, 20128, 30026, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4807, 2143, 33, 1, 5.1);
+VALUES (40765, 20128, 30027, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4808, 2143, 17, 2, 5.3);
+VALUES (40766, 20128, 30025, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4809, 2143, 18, 2, 5.5);
+VALUES (40767, 20128, 30026, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4810, 2143, 33, 2, 5.5);
+VALUES (40768, 20128, 30027, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4811, 2144, 17, 1, 4.4);
+VALUES (40769, 20129, 30025, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4812, 2144, 18, 1, 4.4);
+VALUES (40770, 20129, 30026, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4813, 2144, 33, 1, 4.6);
+VALUES (40771, 20129, 30027, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4814, 2144, 17, 2, 4.8);
+VALUES (40772, 20129, 30025, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4815, 2144, 18, 2, 4.9);
+VALUES (40773, 20129, 30026, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4816, 2144, 33, 2, 4.9);
+VALUES (40774, 20129, 30027, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4817, 2145, 17, 1, 4.6);
+VALUES (40775, 20130, 30025, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4818, 2145, 18, 1, 5.1);
+VALUES (40776, 20130, 30026, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4819, 2145, 33, 1, 4.3);
+VALUES (40777, 20130, 30027, 1, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4820, 2145, 17, 2, 4.2);
+VALUES (40778, 20130, 30025, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4821, 2145, 18, 2, 4.9);
+VALUES (40779, 20130, 30026, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4822, 2145, 33, 2, 4.0);
+VALUES (40780, 20130, 30027, 2, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4823, 2146, 17, 1, 4.1);
+VALUES (40781, 20131, 30025, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4824, 2146, 18, 1, 4.6);
+VALUES (40782, 20131, 30026, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4825, 2146, 33, 1, 3.8);
+VALUES (40783, 20131, 30027, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4826, 2146, 17, 2, 4.0);
+VALUES (40784, 20131, 30025, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4827, 2146, 18, 2, 4.5);
+VALUES (40785, 20131, 30026, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4828, 2146, 33, 2, 3.5);
+VALUES (40786, 20131, 30027, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4829, 2147, 19, 1, 4.8);
+VALUES (40787, 20132, 30028, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4830, 2147, 20, 1, 4.9);
+VALUES (40788, 20132, 30029, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4831, 2147, 34, 1, 4.2);
+VALUES (40789, 20132, 30030, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4832, 2147, 19, 2, 4.4);
+VALUES (40790, 20132, 30028, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4833, 2147, 20, 2, 4.7);
+VALUES (40791, 20132, 30029, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4834, 2147, 34, 2, 3.8);
+VALUES (40792, 20132, 30030, 2, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4835, 2148, 19, 1, 5.9);
+VALUES (40793, 20133, 30028, 1, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4836, 2148, 20, 1, 5.8);
+VALUES (40794, 20133, 30029, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4837, 2148, 34, 1, 5.8);
+VALUES (40795, 20133, 30030, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4838, 2148, 19, 2, 6.5);
+VALUES (40796, 20133, 30028, 2, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4839, 2148, 20, 2, 6.1);
+VALUES (40797, 20133, 30029, 2, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4840, 2148, 34, 2, 6.2);
+VALUES (40798, 20133, 30030, 2, 6.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4841, 2149, 19, 1, 4.7);
+VALUES (40799, 20134, 30028, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4842, 2149, 20, 1, 5.0);
+VALUES (40800, 20134, 30029, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4843, 2149, 34, 1, 4.3);
+VALUES (40801, 20134, 30030, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4844, 2149, 19, 2, 4.4);
+VALUES (40802, 20134, 30028, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4845, 2149, 20, 2, 5.0);
+VALUES (40803, 20134, 30029, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4846, 2149, 34, 2, 4.4);
+VALUES (40804, 20134, 30030, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4847, 2150, 19, 1, 4.3);
+VALUES (40805, 20135, 30028, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4848, 2150, 20, 1, 4.3);
+VALUES (40806, 20135, 30029, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4849, 2150, 34, 1, 4.0);
+VALUES (40807, 20135, 30030, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4850, 2150, 19, 2, 4.1);
+VALUES (40808, 20135, 30028, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4851, 2150, 20, 2, 4.1);
+VALUES (40809, 20135, 30029, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4852, 2150, 34, 2, 4.1);
+VALUES (40810, 20135, 30030, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4853, 2151, 19, 1, 3.4);
+VALUES (40811, 20136, 30028, 1, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4854, 2151, 20, 1, 3.6);
+VALUES (40812, 20136, 30029, 1, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4855, 2151, 34, 1, 3.8);
+VALUES (40813, 20136, 30030, 1, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4856, 2151, 19, 2, 3.3);
+VALUES (40814, 20136, 30028, 2, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4857, 2151, 20, 2, 3.2);
+VALUES (40815, 20136, 30029, 2, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4858, 2151, 34, 2, 3.5);
+VALUES (40816, 20136, 30030, 2, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4859, 2152, 19, 1, 3.5);
+VALUES (40817, 20137, 30028, 1, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4860, 2152, 20, 1, 2.8);
+VALUES (40818, 20137, 30029, 1, 2.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4861, 2152, 34, 1, 3.4);
+VALUES (40819, 20137, 30030, 1, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4862, 2152, 19, 2, 3.6);
+VALUES (40820, 20137, 30028, 2, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4863, 2152, 20, 2, 3.3);
+VALUES (40821, 20137, 30029, 2, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4864, 2152, 34, 2, 3.9);
+VALUES (40822, 20137, 30030, 2, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4865, 2153, 19, 1, 5.5);
+VALUES (40823, 20138, 30028, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4866, 2153, 20, 1, 5.2);
+VALUES (40824, 20138, 30029, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4867, 2153, 34, 1, 5.4);
+VALUES (40825, 20138, 30030, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4868, 2153, 19, 2, 5.2);
+VALUES (40826, 20138, 30028, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4869, 2153, 20, 2, 5.0);
+VALUES (40827, 20138, 30029, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4870, 2153, 34, 2, 5.4);
+VALUES (40828, 20138, 30030, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4871, 2154, 19, 1, 6.2);
+VALUES (40829, 20139, 30028, 1, 6.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4872, 2154, 20, 1, 5.5);
+VALUES (40830, 20139, 30029, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4873, 2154, 34, 1, 6.2);
+VALUES (40831, 20139, 30030, 1, 6.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4874, 2154, 19, 2, 6.4);
+VALUES (40832, 20139, 30028, 2, 6.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4875, 2154, 20, 2, 5.6);
+VALUES (40833, 20139, 30029, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4876, 2154, 34, 2, 6.3);
+VALUES (40834, 20139, 30030, 2, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4877, 2155, 19, 1, 5.8);
+VALUES (40835, 20140, 30028, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4878, 2155, 20, 1, 4.9);
+VALUES (40836, 20140, 30029, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4879, 2155, 34, 1, 5.0);
+VALUES (40837, 20140, 30030, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4880, 2155, 19, 2, 5.7);
+VALUES (40838, 20140, 30028, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4881, 2155, 20, 2, 4.7);
+VALUES (40839, 20140, 30029, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4882, 2155, 34, 2, 4.8);
+VALUES (40840, 20140, 30030, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4883, 2156, 19, 1, 6.1);
+VALUES (40841, 20141, 30028, 1, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4884, 2156, 20, 1, 6.4);
+VALUES (40842, 20141, 30029, 1, 6.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4885, 2156, 34, 1, 6.6);
+VALUES (40843, 20141, 30030, 1, 6.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4886, 2156, 19, 2, 6.0);
+VALUES (40844, 20141, 30028, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4887, 2156, 20, 2, 6.4);
+VALUES (40845, 20141, 30029, 2, 6.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4888, 2156, 34, 2, 6.5);
+VALUES (40846, 20141, 30030, 2, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4889, 2158, 19, 1, 4.0);
+VALUES (40847, 20142, 30028, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4890, 2158, 20, 1, 4.2);
+VALUES (40848, 20142, 30029, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4891, 2158, 34, 1, 3.5);
+VALUES (40849, 20142, 30030, 1, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4892, 2158, 19, 2, 3.9);
+VALUES (40850, 20142, 30028, 2, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4893, 2158, 20, 2, 4.0);
+VALUES (40851, 20142, 30029, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4894, 2158, 34, 2, 3.3);
+VALUES (40852, 20142, 30030, 2, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4895, 2159, 19, 1, 5.1);
+VALUES (40853, 20143, 30028, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4896, 2159, 20, 1, 4.6);
+VALUES (40854, 20143, 30029, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4897, 2159, 34, 1, 4.9);
+VALUES (40855, 20143, 30030, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4898, 2159, 19, 2, 5.1);
+VALUES (40856, 20143, 30028, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4899, 2159, 20, 2, 4.7);
+VALUES (40857, 20143, 30029, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4900, 2159, 34, 2, 4.8);
+VALUES (40858, 20143, 30030, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4901, 2160, 19, 1, 4.4);
+VALUES (40859, 20144, 30028, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4902, 2160, 20, 1, 4.8);
+VALUES (40860, 20144, 30029, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4903, 2160, 34, 1, 4.9);
+VALUES (40861, 20144, 30030, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4904, 2160, 19, 2, 4.2);
+VALUES (40862, 20144, 30028, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4905, 2160, 20, 2, 4.5);
+VALUES (40863, 20144, 30029, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4906, 2160, 34, 2, 4.8);
+VALUES (40864, 20144, 30030, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4907, 2161, 19, 1, 5.1);
+VALUES (40865, 20145, 30028, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4908, 2161, 20, 1, 5.6);
+VALUES (40866, 20145, 30029, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4909, 2161, 34, 1, 5.3);
+VALUES (40867, 20145, 30030, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4910, 2161, 19, 2, 5.0);
+VALUES (40868, 20145, 30028, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4911, 2161, 20, 2, 5.0);
+VALUES (40869, 20145, 30029, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4912, 2161, 34, 2, 5.2);
+VALUES (40870, 20145, 30030, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4913, 2162, 21, 1, 4.4);
+VALUES (40871, 20146, 30031, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4914, 2162, 22, 1, 4.1);
+VALUES (40872, 20146, 30032, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4915, 2162, 35, 1, 3.7);
+VALUES (40873, 20146, 30033, 1, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4916, 2162, 21, 2, 4.3);
+VALUES (40874, 20146, 30031, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4917, 2162, 22, 2, 4.0);
+VALUES (40875, 20146, 30032, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4918, 2162, 35, 2, 3.4);
+VALUES (40876, 20146, 30033, 2, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4919, 2163, 21, 1, 5.7);
+VALUES (40877, 20147, 30031, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4920, 2163, 22, 1, 5.1);
+VALUES (40878, 20147, 30032, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4921, 2163, 35, 1, 5.7);
+VALUES (40879, 20147, 30033, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4922, 2163, 21, 2, 5.5);
+VALUES (40880, 20147, 30031, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4923, 2163, 22, 2, 4.9);
+VALUES (40881, 20147, 30032, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4924, 2163, 35, 2, 5.4);
+VALUES (40882, 20147, 30033, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4925, 2164, 21, 1, 4.2);
+VALUES (40883, 20148, 30031, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4926, 2164, 22, 1, 4.4);
+VALUES (40884, 20148, 30032, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4927, 2164, 35, 1, 4.2);
+VALUES (40885, 20148, 30033, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4928, 2164, 21, 2, 4.2);
+VALUES (40886, 20148, 30031, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4929, 2164, 22, 2, 4.5);
+VALUES (40887, 20148, 30032, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4930, 2164, 35, 2, 4.4);
+VALUES (40888, 20148, 30033, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4931, 2165, 21, 1, 5.4);
+VALUES (40889, 20149, 30031, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4932, 2165, 22, 1, 5.2);
+VALUES (40890, 20149, 30032, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4933, 2165, 35, 1, 5.9);
+VALUES (40891, 20149, 30033, 1, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4934, 2165, 21, 2, 6.0);
+VALUES (40892, 20149, 30031, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4935, 2165, 22, 2, 5.6);
+VALUES (40893, 20149, 30032, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4936, 2165, 35, 2, 6.1);
+VALUES (40894, 20149, 30033, 2, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4937, 2166, 21, 1, 5.7);
+VALUES (40895, 20150, 30031, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4938, 2166, 22, 1, 5.4);
+VALUES (40896, 20150, 30032, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4939, 2166, 35, 1, 5.3);
+VALUES (40897, 20150, 30033, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4940, 2166, 21, 2, 5.8);
+VALUES (40898, 20150, 30031, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4941, 2166, 22, 2, 5.4);
+VALUES (40899, 20150, 30032, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4942, 2166, 35, 2, 5.4);
+VALUES (40900, 20150, 30033, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4943, 2167, 21, 1, 6.7);
+VALUES (40901, 20151, 30031, 1, 6.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4944, 2167, 22, 1, 6.4);
+VALUES (40902, 20151, 30032, 1, 6.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4945, 2167, 35, 1, 6.3);
+VALUES (40903, 20151, 30033, 1, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4946, 2167, 21, 2, 6.7);
+VALUES (40904, 20151, 30031, 2, 6.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4947, 2167, 22, 2, 6.5);
+VALUES (40905, 20151, 30032, 2, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4948, 2167, 35, 2, 6.3);
+VALUES (40906, 20151, 30033, 2, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4949, 2168, 21, 1, 3.4);
+VALUES (40907, 20152, 30031, 1, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4950, 2168, 22, 1, 3.2);
+VALUES (40908, 20152, 30032, 1, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4951, 2168, 35, 1, 2.9);
+VALUES (40909, 20152, 30033, 1, 2.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4952, 2168, 21, 2, 3.3);
+VALUES (40910, 20152, 30031, 2, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4953, 2168, 22, 2, 3.2);
+VALUES (40911, 20152, 30032, 2, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4954, 2168, 35, 2, 2.9);
+VALUES (40912, 20152, 30033, 2, 2.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4955, 2169, 21, 1, 3.5);
+VALUES (40913, 20153, 30031, 1, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4956, 2169, 22, 1, 3.4);
+VALUES (40914, 20153, 30032, 1, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4957, 2169, 35, 1, 3.7);
+VALUES (40915, 20153, 30033, 1, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4958, 2169, 21, 2, 3.5);
+VALUES (40916, 20153, 30031, 2, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4959, 2169, 22, 2, 3.4);
+VALUES (40917, 20153, 30032, 2, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4960, 2169, 35, 2, 3.9);
+VALUES (40918, 20153, 30033, 2, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4961, 2170, 21, 1, 4.4);
+VALUES (40919, 20154, 30031, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4962, 2170, 22, 1, 4.6);
+VALUES (40920, 20154, 30032, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4963, 2170, 35, 1, 4.1);
+VALUES (40921, 20154, 30033, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4964, 2170, 21, 2, 4.5);
+VALUES (40922, 20154, 30031, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4965, 2170, 22, 2, 4.7);
+VALUES (40923, 20154, 30032, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4966, 2170, 35, 2, 4.4);
+VALUES (40924, 20154, 30033, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4967, 2171, 21, 1, 4.9);
+VALUES (40925, 20155, 30031, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4968, 2171, 22, 1, 4.1);
+VALUES (40926, 20155, 30032, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4969, 2171, 35, 1, 4.2);
+VALUES (40927, 20155, 30033, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4970, 2171, 21, 2, 4.8);
+VALUES (40928, 20155, 30031, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4971, 2171, 22, 2, 3.7);
+VALUES (40929, 20155, 30032, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4972, 2171, 35, 2, 3.7);
+VALUES (40930, 20155, 30033, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4973, 2172, 21, 1, 4.0);
+VALUES (40931, 20156, 30031, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4974, 2172, 22, 1, 3.3);
+VALUES (40932, 20156, 30032, 1, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4975, 2172, 35, 1, 4.0);
+VALUES (40933, 20156, 30033, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4976, 2172, 21, 2, 4.2);
+VALUES (40934, 20156, 30031, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4977, 2172, 22, 2, 3.7);
+VALUES (40935, 20156, 30032, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4978, 2172, 35, 2, 4.4);
+VALUES (40936, 20156, 30033, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4979, 2173, 21, 1, 4.9);
+VALUES (40937, 20157, 30031, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4980, 2173, 22, 1, 4.4);
+VALUES (40938, 20157, 30032, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4981, 2173, 35, 1, 4.5);
+VALUES (40939, 20157, 30033, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4982, 2173, 21, 2, 4.9);
+VALUES (40940, 20157, 30031, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4983, 2173, 22, 2, 4.5);
+VALUES (40941, 20157, 30032, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4984, 2173, 35, 2, 4.4);
+VALUES (40942, 20157, 30033, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4985, 2174, 21, 1, 5.8);
+VALUES (40943, 20158, 30031, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4986, 2174, 22, 1, 5.7);
+VALUES (40944, 20158, 30032, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4987, 2174, 35, 1, 5.6);
+VALUES (40945, 20158, 30033, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4988, 2174, 21, 2, 6.1);
+VALUES (40946, 20158, 30031, 2, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4989, 2174, 22, 2, 6.0);
+VALUES (40947, 20158, 30032, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4990, 2174, 35, 2, 5.7);
+VALUES (40948, 20158, 30033, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4991, 2175, 21, 1, 5.6);
+VALUES (40949, 20159, 30031, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4992, 2175, 22, 1, 5.4);
+VALUES (40950, 20159, 30032, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4993, 2175, 35, 1, 5.1);
+VALUES (40951, 20159, 30033, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4994, 2175, 21, 2, 5.6);
+VALUES (40952, 20159, 30031, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4995, 2175, 22, 2, 5.5);
+VALUES (40953, 20159, 30032, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4996, 2175, 35, 2, 5.4);
+VALUES (40954, 20159, 30033, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4997, 2176, 21, 1, 4.7);
+VALUES (40955, 20160, 30031, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4998, 2176, 22, 1, 4.9);
+VALUES (40956, 20160, 30032, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4999, 2176, 35, 1, 5.0);
+VALUES (40957, 20160, 30033, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5000, 2176, 21, 2, 5.0);
+VALUES (40958, 20160, 30031, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5001, 2176, 22, 2, 5.2);
+VALUES (40959, 20160, 30032, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5002, 2176, 35, 2, 5.2);
+VALUES (40960, 20160, 30033, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5003, 2177, 23, 1, 3.8);
+VALUES (40961, 20161, 30034, 1, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5004, 2177, 24, 1, 3.8);
+VALUES (40962, 20161, 30035, 1, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5005, 2177, 36, 1, 3.2);
+VALUES (40963, 20161, 30036, 1, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5006, 2177, 23, 2, 3.7);
+VALUES (40964, 20161, 30034, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5007, 2177, 24, 2, 3.3);
+VALUES (40965, 20161, 30035, 2, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5008, 2177, 36, 2, 3.3);
+VALUES (40966, 20161, 30036, 2, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5009, 2178, 23, 1, 4.5);
+VALUES (40967, 20162, 30034, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5010, 2178, 24, 1, 5.0);
+VALUES (40968, 20162, 30035, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5011, 2178, 36, 1, 4.6);
+VALUES (40969, 20162, 30036, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5012, 2178, 23, 2, 4.9);
+VALUES (40970, 20162, 30034, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5013, 2178, 24, 2, 5.4);
+VALUES (40971, 20162, 30035, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5014, 2178, 36, 2, 5.0);
+VALUES (40972, 20162, 30036, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5015, 2179, 23, 1, 2.8);
+VALUES (40973, 20163, 30034, 1, 2.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5016, 2179, 24, 1, 3.2);
+VALUES (40974, 20163, 30035, 1, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5017, 2179, 36, 1, 3.1);
+VALUES (40975, 20163, 30036, 1, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5018, 2179, 23, 2, 2.4);
+VALUES (40976, 20163, 30034, 2, 2.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5019, 2179, 24, 2, 2.9);
+VALUES (40977, 20163, 30035, 2, 2.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5020, 2179, 36, 2, 3.1);
+VALUES (40978, 20163, 30036, 2, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5021, 2180, 23, 1, 5.3);
+VALUES (40979, 20164, 30034, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5022, 2180, 24, 1, 4.9);
+VALUES (40980, 20164, 30035, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5023, 2180, 36, 1, 4.6);
+VALUES (40981, 20164, 30036, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5024, 2180, 23, 2, 5.1);
+VALUES (40982, 20164, 30034, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5025, 2180, 24, 2, 5.0);
+VALUES (40983, 20164, 30035, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5026, 2180, 36, 2, 4.5);
+VALUES (40984, 20164, 30036, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5027, 2181, 23, 1, 5.7);
+VALUES (40985, 20165, 30034, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5028, 2181, 24, 1, 5.8);
+VALUES (40986, 20165, 30035, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5029, 2181, 36, 1, 6.2);
+VALUES (40987, 20165, 30036, 1, 6.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5030, 2181, 23, 2, 6.0);
+VALUES (40988, 20165, 30034, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5031, 2181, 24, 2, 5.9);
+VALUES (40989, 20165, 30035, 2, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5032, 2181, 36, 2, 6.4);
+VALUES (40990, 20165, 30036, 2, 6.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5033, 2182, 23, 1, 4.4);
+VALUES (40991, 20166, 30034, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5034, 2182, 24, 1, 3.6);
+VALUES (40992, 20166, 30035, 1, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5035, 2182, 36, 1, 3.9);
+VALUES (40993, 20166, 30036, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5036, 2182, 23, 2, 4.4);
+VALUES (40994, 20166, 30034, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5037, 2182, 24, 2, 3.7);
+VALUES (40995, 20166, 30035, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5038, 2182, 36, 2, 4.2);
+VALUES (40996, 20166, 30036, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5039, 2183, 23, 1, 4.1);
+VALUES (40997, 20167, 30034, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5040, 2183, 24, 1, 4.5);
+VALUES (40998, 20167, 30035, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5041, 2183, 36, 1, 4.6);
+VALUES (40999, 20167, 30036, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5042, 2183, 23, 2, 4.3);
+VALUES (41000, 20167, 30034, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5043, 2183, 24, 2, 4.7);
+VALUES (41001, 20167, 30035, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5044, 2183, 36, 2, 4.6);
+VALUES (41002, 20167, 30036, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5045, 2184, 23, 1, 4.4);
+VALUES (41003, 20168, 30034, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5046, 2184, 24, 1, 4.5);
+VALUES (41004, 20168, 30035, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5047, 2184, 36, 1, 4.7);
+VALUES (41005, 20168, 30036, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5048, 2184, 23, 2, 4.2);
+VALUES (41006, 20168, 30034, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5049, 2184, 24, 2, 4.5);
+VALUES (41007, 20168, 30035, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5050, 2184, 36, 2, 4.7);
+VALUES (41008, 20168, 30036, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5051, 2185, 23, 1, 5.2);
+VALUES (41009, 20169, 30034, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5052, 2185, 24, 1, 5.2);
+VALUES (41010, 20169, 30035, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5053, 2185, 36, 1, 5.2);
+VALUES (41011, 20169, 30036, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5054, 2185, 23, 2, 5.3);
+VALUES (41012, 20169, 30034, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5055, 2185, 24, 2, 5.1);
+VALUES (41013, 20169, 30035, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5056, 2185, 36, 2, 5.0);
+VALUES (41014, 20169, 30036, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5057, 2186, 23, 1, 5.2);
+VALUES (41015, 20170, 30034, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5058, 2186, 24, 1, 4.8);
+VALUES (41016, 20170, 30035, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5059, 2186, 36, 1, 4.8);
+VALUES (41017, 20170, 30036, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5060, 2186, 23, 2, 4.8);
+VALUES (41018, 20170, 30034, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5061, 2186, 24, 2, 4.5);
+VALUES (41019, 20170, 30035, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5062, 2186, 36, 2, 4.6);
+VALUES (41020, 20170, 30036, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4049, 2013, 23, 1, 6.1);
+VALUES (41021, 20171, 30034, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4050, 2013, 24, 1, 6.0);
+VALUES (41022, 20171, 30035, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5063, 2013, 36, 1, 6.0);
+VALUES (41023, 20171, 30036, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4051, 2013, 23, 2, 6.3);
+VALUES (41024, 20171, 30034, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4052, 2013, 24, 2, 6.2);
+VALUES (41025, 20171, 30035, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5064, 2013, 36, 2, 6.3);
+VALUES (41026, 20171, 30036, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5065, 2187, 23, 1, 4.8);
+VALUES (41027, 20172, 30034, 1, 6.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5066, 2187, 24, 1, 4.4);
+VALUES (41028, 20172, 30035, 1, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5067, 2187, 36, 1, 4.8);
+VALUES (41029, 20172, 30036, 1, 6.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5068, 2187, 23, 2, 5.1);
+VALUES (41030, 20172, 30034, 2, 6.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5069, 2187, 24, 2, 4.5);
+VALUES (41031, 20172, 30035, 2, 6.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5070, 2187, 36, 2, 4.8);
+VALUES (41032, 20172, 30036, 2, 6.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5071, 2188, 23, 1, 6.7);
+VALUES (41033, 20173, 30034, 1, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5072, 2188, 24, 1, 6.3);
+VALUES (41034, 20173, 30035, 1, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5073, 2188, 36, 1, 6.4);
+VALUES (41035, 20173, 30036, 1, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5074, 2188, 23, 2, 6.7);
+VALUES (41036, 20173, 30034, 2, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5075, 2188, 24, 2, 6.2);
+VALUES (41037, 20173, 30035, 2, 6.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5076, 2188, 36, 2, 6.4);
+VALUES (41038, 20173, 30036, 2, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5077, 2189, 23, 1, 5.7);
+VALUES (41039, 20174, 30034, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5078, 2189, 24, 1, 5.4);
+VALUES (41040, 20174, 30035, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5079, 2189, 36, 1, 5.2);
+VALUES (41041, 20174, 30036, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5080, 2189, 23, 2, 5.6);
+VALUES (41042, 20174, 30034, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5081, 2189, 24, 2, 5.1);
+VALUES (41043, 20174, 30035, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5082, 2189, 36, 2, 4.9);
+VALUES (41044, 20174, 30036, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5083, 2190, 23, 1, 6.5);
+VALUES (41045, 20175, 30034, 1, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5084, 2190, 24, 1, 6.6);
+VALUES (41046, 20175, 30035, 1, 6.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5085, 2190, 36, 1, 6.2);
+VALUES (41047, 20175, 30036, 1, 6.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5086, 2190, 23, 2, 6.8);
+VALUES (41048, 20175, 30034, 2, 6.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5087, 2190, 24, 2, 6.7);
+VALUES (41049, 20175, 30035, 2, 6.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5088, 2190, 36, 2, 6.4);
+VALUES (41050, 20175, 30036, 2, 6.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5089, 2191, 1, 1, 3.3);
+VALUES (41051, 20176, 30001, 1, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5090, 2191, 2, 1, 4.0);
+VALUES (41052, 20176, 30002, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5091, 2191, 25, 1, 3.8);
+VALUES (41053, 20176, 30003, 1, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5092, 2191, 1, 2, 2.8);
+VALUES (41054, 20176, 30001, 2, 2.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5093, 2191, 2, 2, 3.7);
+VALUES (41055, 20176, 30002, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5094, 2191, 25, 2, 3.6);
+VALUES (41056, 20176, 30003, 2, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5095, 2192, 1, 1, 4.5);
+VALUES (41057, 20177, 30001, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5096, 2192, 2, 1, 4.5);
+VALUES (41058, 20177, 30002, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5097, 2192, 25, 1, 4.3);
+VALUES (41059, 20177, 30003, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5098, 2192, 1, 2, 4.8);
+VALUES (41060, 20177, 30001, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5099, 2192, 2, 2, 4.8);
+VALUES (41061, 20177, 30002, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5100, 2192, 25, 2, 4.8);
+VALUES (41062, 20177, 30003, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5101, 2193, 1, 1, 3.6);
+VALUES (41063, 20178, 30001, 1, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5102, 2193, 2, 1, 3.1);
+VALUES (41064, 20178, 30002, 1, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5103, 2193, 25, 1, 3.4);
+VALUES (41065, 20178, 30003, 1, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5104, 2193, 1, 2, 3.8);
+VALUES (41066, 20178, 30001, 2, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5105, 2193, 2, 2, 3.2);
+VALUES (41067, 20178, 30002, 2, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5106, 2193, 25, 2, 3.4);
+VALUES (41068, 20178, 30003, 2, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5107, 2194, 1, 1, 5.3);
+VALUES (41069, 20179, 30001, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5108, 2194, 2, 1, 5.1);
+VALUES (41070, 20179, 30002, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5109, 2194, 25, 1, 5.5);
+VALUES (41071, 20179, 30003, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5110, 2194, 1, 2, 5.3);
+VALUES (41072, 20179, 30001, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5111, 2194, 2, 2, 5.3);
+VALUES (41073, 20179, 30002, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5112, 2194, 25, 2, 5.6);
+VALUES (41074, 20179, 30003, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5113, 2195, 1, 1, 5.2);
+VALUES (41075, 20180, 30001, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5114, 2195, 2, 1, 5.7);
+VALUES (41076, 20180, 30002, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5115, 2195, 25, 1, 5.7);
+VALUES (41077, 20180, 30003, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5116, 2195, 1, 2, 5.1);
+VALUES (41078, 20180, 30001, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5117, 2195, 2, 2, 5.9);
+VALUES (41079, 20180, 30002, 2, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5118, 2195, 25, 2, 5.8);
+VALUES (41080, 20180, 30003, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5119, 2196, 1, 1, 5.9);
+VALUES (41081, 20181, 30001, 1, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5120, 2196, 2, 1, 5.8);
+VALUES (41082, 20181, 30002, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5121, 2196, 25, 1, 6.0);
+VALUES (41083, 20181, 30003, 1, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5122, 2196, 1, 2, 5.7);
+VALUES (41084, 20181, 30001, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5123, 2196, 2, 2, 5.8);
+VALUES (41085, 20181, 30002, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5124, 2196, 25, 2, 5.7);
+VALUES (41086, 20181, 30003, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5125, 2197, 1, 1, 5.4);
+VALUES (41087, 20182, 30001, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5126, 2197, 2, 1, 5.0);
+VALUES (41088, 20182, 30002, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5127, 2197, 25, 1, 5.1);
+VALUES (41089, 20182, 30003, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5128, 2197, 1, 2, 5.1);
+VALUES (41090, 20182, 30001, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5129, 2197, 2, 2, 4.9);
+VALUES (41091, 20182, 30002, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5130, 2197, 25, 2, 4.8);
+VALUES (41092, 20182, 30003, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5131, 2198, 1, 1, 6.5);
+VALUES (41093, 20183, 30001, 1, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5132, 2198, 2, 1, 6.0);
+VALUES (41094, 20183, 30002, 1, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5133, 2198, 25, 1, 6.4);
+VALUES (41095, 20183, 30003, 1, 6.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5134, 2198, 1, 2, 6.5);
+VALUES (41096, 20183, 30001, 2, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5135, 2198, 2, 2, 6.0);
+VALUES (41097, 20183, 30002, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5136, 2198, 25, 2, 6.5);
+VALUES (41098, 20183, 30003, 2, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5137, 2199, 1, 1, 3.7);
+VALUES (41099, 20184, 30001, 1, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5138, 2199, 2, 1, 3.3);
+VALUES (41100, 20184, 30002, 1, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5139, 2199, 25, 1, 3.2);
+VALUES (41101, 20184, 30003, 1, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5140, 2199, 1, 2, 3.8);
+VALUES (41102, 20184, 30001, 2, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5141, 2199, 2, 2, 3.2);
+VALUES (41103, 20184, 30002, 2, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5142, 2199, 25, 2, 3.3);
+VALUES (41104, 20184, 30003, 2, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5143, 2200, 1, 1, 4.4);
+VALUES (41105, 20185, 30001, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5144, 2200, 2, 1, 3.6);
+VALUES (41106, 20185, 30002, 1, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5145, 2200, 25, 1, 4.1);
+VALUES (41107, 20185, 30003, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5146, 2200, 1, 2, 4.9);
+VALUES (41108, 20185, 30001, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5147, 2200, 2, 2, 4.0);
+VALUES (41109, 20185, 30002, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5148, 2200, 25, 2, 4.4);
+VALUES (41110, 20185, 30003, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5149, 2201, 1, 1, 3.1);
+VALUES (41111, 20186, 30001, 1, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5150, 2201, 2, 1, 3.3);
+VALUES (41112, 20186, 30002, 1, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5151, 2201, 25, 1, 3.2);
+VALUES (41113, 20186, 30003, 1, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5152, 2201, 1, 2, 3.6);
+VALUES (41114, 20186, 30001, 2, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5153, 2201, 2, 2, 3.6);
+VALUES (41115, 20186, 30002, 2, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5154, 2201, 25, 2, 3.6);
+VALUES (41116, 20186, 30003, 2, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5155, 2202, 1, 1, 2.7);
+VALUES (41117, 20187, 30001, 1, 2.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5156, 2202, 2, 1, 3.5);
+VALUES (41118, 20187, 30002, 1, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5157, 2202, 25, 1, 3.1);
+VALUES (41119, 20187, 30003, 1, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5158, 2202, 1, 2, 2.7);
+VALUES (41120, 20187, 30001, 2, 2.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5159, 2202, 2, 2, 3.1);
+VALUES (41121, 20187, 30002, 2, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5160, 2202, 25, 2, 3.2);
+VALUES (41122, 20187, 30003, 2, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5161, 2203, 1, 1, 3.6);
+VALUES (41123, 20188, 30001, 1, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5162, 2203, 2, 1, 3.6);
+VALUES (41124, 20188, 30002, 1, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5163, 2203, 25, 1, 3.5);
+VALUES (41125, 20188, 30003, 1, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5164, 2203, 1, 2, 3.6);
+VALUES (41126, 20188, 30001, 2, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5165, 2203, 2, 2, 3.7);
+VALUES (41127, 20188, 30002, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5166, 2203, 25, 2, 3.9);
+VALUES (41128, 20188, 30003, 2, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5167, 2204, 1, 1, 4.9);
+VALUES (41129, 20189, 30001, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5168, 2204, 2, 1, 5.7);
+VALUES (41130, 20189, 30002, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5169, 2204, 25, 1, 4.9);
+VALUES (41131, 20189, 30003, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5170, 2204, 1, 2, 4.6);
+VALUES (41132, 20189, 30001, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5171, 2204, 2, 2, 5.6);
+VALUES (41133, 20189, 30002, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5172, 2204, 25, 2, 4.5);
+VALUES (41134, 20189, 30003, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5173, 2205, 1, 1, 4.4);
+VALUES (41135, 20190, 30001, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5174, 2205, 2, 1, 4.1);
+VALUES (41136, 20190, 30002, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5175, 2205, 25, 1, 4.1);
+VALUES (41137, 20190, 30003, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5176, 2205, 1, 2, 4.3);
+VALUES (41138, 20190, 30001, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5177, 2205, 2, 2, 3.9);
+VALUES (41139, 20190, 30002, 2, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5178, 2205, 25, 2, 3.8);
+VALUES (41140, 20190, 30003, 2, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5179, 2207, 3, 1, 3.0);
+VALUES (41141, 20191, 30004, 1, 3.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5180, 2207, 4, 1, 3.8);
+VALUES (41142, 20191, 30005, 1, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5181, 2207, 26, 1, 2.9);
+VALUES (41143, 20191, 30006, 1, 2.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5182, 2207, 3, 2, 2.8);
+VALUES (41144, 20191, 30004, 2, 2.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5183, 2207, 4, 2, 3.7);
+VALUES (41145, 20191, 30005, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5184, 2207, 26, 2, 2.8);
+VALUES (41146, 20191, 30006, 2, 2.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5185, 2208, 3, 1, 4.4);
+VALUES (41147, 20192, 30004, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5186, 2208, 4, 1, 3.8);
+VALUES (41148, 20192, 30005, 1, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5187, 2208, 26, 1, 4.2);
+VALUES (41149, 20192, 30006, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5188, 2208, 3, 2, 4.0);
+VALUES (41150, 20192, 30004, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5189, 2208, 4, 2, 3.2);
+VALUES (41151, 20192, 30005, 2, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5190, 2208, 26, 2, 4.0);
+VALUES (41152, 20192, 30006, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5191, 2209, 3, 1, 4.6);
+VALUES (41153, 20193, 30004, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5192, 2209, 4, 1, 5.0);
+VALUES (41154, 20193, 30005, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5193, 2209, 26, 1, 5.0);
+VALUES (41155, 20193, 30006, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5194, 2209, 3, 2, 5.1);
+VALUES (41156, 20193, 30004, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5195, 2209, 4, 2, 5.3);
+VALUES (41157, 20193, 30005, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5196, 2209, 26, 2, 5.6);
+VALUES (41158, 20193, 30006, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5197, 2210, 3, 1, 3.8);
+VALUES (41159, 20194, 30004, 1, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5198, 2210, 4, 1, 3.2);
+VALUES (41160, 20194, 30005, 1, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5199, 2210, 26, 1, 3.6);
+VALUES (41161, 20194, 30006, 1, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5200, 2210, 3, 2, 3.8);
+VALUES (41162, 20194, 30004, 2, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5201, 2210, 4, 2, 3.0);
+VALUES (41163, 20194, 30005, 2, 3.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5202, 2210, 26, 2, 3.7);
+VALUES (41164, 20194, 30006, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5203, 2206, 3, 1, 5.3);
+VALUES (41165, 20195, 30004, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5204, 2206, 4, 1, 6.0);
+VALUES (41166, 20195, 30005, 1, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5205, 2206, 26, 1, 6.0);
+VALUES (41167, 20195, 30006, 1, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5206, 2206, 3, 2, 5.6);
+VALUES (41168, 20195, 30004, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5207, 2206, 4, 2, 6.4);
+VALUES (41169, 20195, 30005, 2, 6.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5208, 2206, 26, 2, 6.0);
+VALUES (41170, 20195, 30006, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5209, 2211, 3, 1, 4.8);
+VALUES (41171, 20196, 30004, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5210, 2211, 4, 1, 4.5);
+VALUES (41172, 20196, 30005, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5211, 2211, 26, 1, 5.1);
+VALUES (41173, 20196, 30006, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5212, 2211, 3, 2, 4.7);
+VALUES (41174, 20196, 30004, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5213, 2211, 4, 2, 4.7);
+VALUES (41175, 20196, 30005, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5214, 2211, 26, 2, 5.2);
+VALUES (41176, 20196, 30006, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5215, 2212, 3, 1, 4.7);
+VALUES (41177, 20197, 30004, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5216, 2212, 4, 1, 4.9);
+VALUES (41178, 20197, 30005, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5217, 2212, 26, 1, 5.7);
+VALUES (41179, 20197, 30006, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5218, 2212, 3, 2, 4.7);
+VALUES (41180, 20197, 30004, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5219, 2212, 4, 2, 5.0);
+VALUES (41181, 20197, 30005, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5220, 2212, 26, 2, 5.5);
+VALUES (41182, 20197, 30006, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5221, 2213, 3, 1, 4.9);
+VALUES (41183, 20198, 30004, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5222, 2213, 4, 1, 4.3);
+VALUES (41184, 20198, 30005, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5223, 2213, 26, 1, 5.1);
+VALUES (41185, 20198, 30006, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5224, 2213, 3, 2, 5.0);
+VALUES (41186, 20198, 30004, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5225, 2213, 4, 2, 4.4);
+VALUES (41187, 20198, 30005, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5226, 2213, 26, 2, 5.3);
+VALUES (41188, 20198, 30006, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5227, 2214, 3, 1, 5.6);
+VALUES (41189, 20199, 30004, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5228, 2214, 4, 1, 5.4);
+VALUES (41190, 20199, 30005, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5229, 2214, 26, 1, 6.1);
+VALUES (41191, 20199, 30006, 1, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5230, 2214, 3, 2, 5.3);
+VALUES (41192, 20199, 30004, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5231, 2214, 4, 2, 5.4);
+VALUES (41193, 20199, 30005, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5232, 2214, 26, 2, 5.9);
+VALUES (41194, 20199, 30006, 2, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5233, 2215, 3, 1, 5.1);
+VALUES (41195, 20200, 30004, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5234, 2215, 4, 1, 4.2);
+VALUES (41196, 20200, 30005, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5235, 2215, 26, 1, 4.5);
+VALUES (41197, 20200, 30006, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5236, 2215, 3, 2, 4.9);
+VALUES (41198, 20200, 30004, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5237, 2215, 4, 2, 3.8);
+VALUES (41199, 20200, 30005, 2, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5238, 2215, 26, 2, 4.5);
+VALUES (41200, 20200, 30006, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5239, 2217, 3, 1, 5.4);
+VALUES (41201, 20201, 30004, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5240, 2217, 4, 1, 5.5);
+VALUES (41202, 20201, 30005, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5241, 2217, 26, 1, 5.5);
+VALUES (41203, 20201, 30006, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5242, 2217, 3, 2, 5.1);
+VALUES (41204, 20201, 30004, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5243, 2217, 4, 2, 5.3);
+VALUES (41205, 20201, 30005, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5244, 2217, 26, 2, 5.5);
+VALUES (41206, 20201, 30006, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5245, 2218, 3, 1, 3.0);
+VALUES (41207, 20202, 30004, 1, 3.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5246, 2218, 4, 1, 3.0);
+VALUES (41208, 20202, 30005, 1, 3.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5247, 2218, 26, 1, 3.3);
+VALUES (41209, 20202, 30006, 1, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5248, 2218, 3, 2, 3.3);
+VALUES (41210, 20202, 30004, 2, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5249, 2218, 4, 2, 3.1);
+VALUES (41211, 20202, 30005, 2, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5250, 2218, 26, 2, 3.4);
+VALUES (41212, 20202, 30006, 2, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5251, 2219, 3, 1, 5.4);
+VALUES (41213, 20203, 30004, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5252, 2219, 4, 1, 5.3);
+VALUES (41214, 20203, 30005, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5253, 2219, 26, 1, 6.1);
+VALUES (41215, 20203, 30006, 1, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5254, 2219, 3, 2, 5.2);
+VALUES (41216, 20203, 30004, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5255, 2219, 4, 2, 5.2);
+VALUES (41217, 20203, 30005, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5256, 2219, 26, 2, 5.9);
+VALUES (41218, 20203, 30006, 2, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5257, 2220, 3, 1, 4.7);
+VALUES (41219, 20204, 30004, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5258, 2220, 4, 1, 4.1);
+VALUES (41220, 20204, 30005, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5259, 2220, 26, 1, 4.6);
+VALUES (41221, 20204, 30006, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5260, 2220, 3, 2, 4.9);
+VALUES (41222, 20204, 30004, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5261, 2220, 4, 2, 4.5);
+VALUES (41223, 20204, 30005, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5262, 2220, 26, 2, 4.8);
+VALUES (41224, 20204, 30006, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5263, 2221, 5, 1, 5.3);
+VALUES (41225, 20205, 30007, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5264, 2221, 6, 1, 5.2);
+VALUES (41226, 20205, 30008, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5265, 2221, 27, 1, 5.1);
+VALUES (41227, 20205, 30009, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5266, 2222, 5, 1, 4.7);
+VALUES (41228, 20206, 30007, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5267, 2222, 6, 1, 4.9);
+VALUES (41229, 20206, 30008, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5268, 2222, 27, 1, 4.6);
+VALUES (41230, 20206, 30009, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5269, 2222, 5, 2, 4.5);
+VALUES (41231, 20206, 30007, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5270, 2222, 6, 2, 5.1);
+VALUES (41232, 20206, 30008, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5271, 2222, 27, 2, 4.7);
+VALUES (41233, 20206, 30009, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5272, 2223, 5, 1, 4.2);
+VALUES (41234, 20207, 30007, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5273, 2223, 6, 1, 4.2);
+VALUES (41235, 20207, 30008, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5274, 2223, 27, 1, 4.5);
+VALUES (41236, 20207, 30009, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5275, 2223, 5, 2, 4.4);
+VALUES (41237, 20207, 30007, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5276, 2223, 6, 2, 4.5);
+VALUES (41238, 20207, 30008, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5277, 2223, 27, 2, 5.0);
+VALUES (41239, 20207, 30009, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5278, 2224, 5, 1, 4.3);
+VALUES (41240, 20208, 30007, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5279, 2224, 6, 1, 4.3);
+VALUES (41241, 20208, 30008, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5280, 2224, 27, 1, 4.3);
+VALUES (41242, 20208, 30009, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5281, 2224, 5, 2, 4.2);
+VALUES (41243, 20208, 30007, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5282, 2224, 6, 2, 4.7);
+VALUES (41244, 20208, 30008, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5283, 2224, 27, 2, 4.6);
+VALUES (41245, 20208, 30009, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5284, 2225, 5, 1, 5.4);
+VALUES (41246, 20209, 30007, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5285, 2225, 6, 1, 5.5);
+VALUES (41247, 20209, 30008, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5286, 2225, 27, 1, 5.6);
+VALUES (41248, 20209, 30009, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5287, 2225, 5, 2, 5.6);
+VALUES (41249, 20209, 30007, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5288, 2225, 6, 2, 5.7);
+VALUES (41250, 20209, 30008, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5289, 2225, 27, 2, 5.4);
+VALUES (41251, 20209, 30009, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4059, 2016, 5, 1, 5.6);
+VALUES (41252, 20210, 30007, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4060, 2016, 6, 1, 5.3);
+VALUES (41253, 20210, 30008, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5290, 2016, 27, 1, 5.3);
+VALUES (41254, 20210, 30009, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4061, 2016, 5, 2, 5.8);
+VALUES (41255, 20210, 30007, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4062, 2016, 6, 2, 5.5);
+VALUES (41256, 20210, 30008, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5291, 2016, 27, 2, 5.6);
+VALUES (41257, 20210, 30009, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5292, 2227, 5, 1, 5.1);
+VALUES (41258, 20211, 30007, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5293, 2227, 6, 1, 5.0);
+VALUES (41259, 20211, 30008, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5294, 2227, 27, 1, 4.6);
+VALUES (41260, 20211, 30009, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5295, 2227, 5, 2, 5.0);
+VALUES (41261, 20211, 30007, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5296, 2227, 6, 2, 5.3);
+VALUES (41262, 20211, 30008, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5297, 2227, 27, 2, 4.7);
+VALUES (41263, 20211, 30009, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5298, 2228, 5, 1, 4.6);
+VALUES (41264, 20212, 30007, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5299, 2228, 6, 1, 5.0);
+VALUES (41265, 20212, 30008, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5300, 2228, 27, 1, 4.9);
+VALUES (41266, 20212, 30009, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5301, 2228, 5, 2, 4.6);
+VALUES (41267, 20212, 30007, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5302, 2228, 6, 2, 4.9);
+VALUES (41268, 20212, 30008, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5303, 2228, 27, 2, 4.8);
+VALUES (41269, 20212, 30009, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5304, 2229, 5, 1, 6.0);
+VALUES (41270, 20213, 30007, 1, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5305, 2229, 6, 1, 6.5);
+VALUES (41271, 20213, 30008, 1, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5306, 2229, 27, 1, 5.9);
+VALUES (41272, 20213, 30009, 1, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5307, 2229, 5, 2, 6.2);
+VALUES (41273, 20213, 30007, 2, 6.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5308, 2229, 6, 2, 6.7);
+VALUES (41274, 20213, 30008, 2, 6.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5309, 2229, 27, 2, 6.1);
+VALUES (41275, 20213, 30009, 2, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5310, 2226, 5, 1, 5.2);
+VALUES (41276, 20214, 30007, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5311, 2226, 6, 1, 4.7);
+VALUES (41277, 20214, 30008, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5312, 2226, 27, 1, 5.2);
+VALUES (41278, 20214, 30009, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5313, 2226, 5, 2, 5.6);
+VALUES (41279, 20214, 30007, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5314, 2226, 6, 2, 5.0);
+VALUES (41280, 20214, 30008, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5315, 2226, 27, 2, 5.7);
+VALUES (41281, 20214, 30009, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5316, 2230, 5, 1, 5.7);
+VALUES (41282, 20215, 30007, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5317, 2230, 6, 1, 5.3);
+VALUES (41283, 20215, 30008, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5318, 2230, 27, 1, 4.8);
+VALUES (41284, 20215, 30009, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5319, 2230, 5, 2, 5.8);
+VALUES (41285, 20215, 30007, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5320, 2230, 6, 2, 5.5);
+VALUES (41286, 20215, 30008, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5321, 2230, 27, 2, 4.9);
+VALUES (41287, 20215, 30009, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5322, 2231, 5, 1, 1.9);
+VALUES (41288, 20216, 30007, 1, 1.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5323, 2231, 6, 1, 2.9);
+VALUES (41289, 20216, 30008, 1, 2.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5324, 2231, 27, 1, 2.0);
+VALUES (41290, 20216, 30009, 1, 2.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5325, 2231, 5, 2, 1.8);
+VALUES (41291, 20216, 30007, 2, 1.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5326, 2231, 6, 2, 2.5);
+VALUES (41292, 20216, 30008, 2, 2.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5327, 2231, 27, 2, 2.0);
+VALUES (41293, 20216, 30009, 2, 2.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5328, 2232, 5, 1, 5.9);
+VALUES (41294, 20217, 30007, 1, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5329, 2232, 6, 1, 5.8);
+VALUES (41295, 20217, 30008, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5330, 2232, 27, 1, 5.6);
+VALUES (41296, 20217, 30009, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5331, 2232, 5, 2, 5.9);
+VALUES (41297, 20217, 30007, 2, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5332, 2232, 6, 2, 5.8);
+VALUES (41298, 20217, 30008, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5333, 2232, 27, 2, 6.1);
+VALUES (41299, 20217, 30009, 2, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5334, 2233, 5, 1, 5.1);
+VALUES (41300, 20218, 30007, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5335, 2233, 6, 1, 4.8);
+VALUES (41301, 20218, 30008, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5336, 2233, 27, 1, 4.8);
+VALUES (41302, 20218, 30009, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5337, 2233, 5, 2, 5.2);
+VALUES (41303, 20218, 30007, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5338, 2233, 6, 2, 5.0);
+VALUES (41304, 20218, 30008, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5339, 2233, 27, 2, 4.9);
+VALUES (41305, 20218, 30009, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5340, 2234, 5, 1, 5.5);
+VALUES (41306, 20219, 30007, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5341, 2234, 6, 1, 5.8);
+VALUES (41307, 20219, 30008, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5342, 2234, 27, 1, 5.5);
+VALUES (41308, 20219, 30009, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5343, 2234, 5, 2, 5.8);
+VALUES (41309, 20219, 30007, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5344, 2234, 6, 2, 6.1);
+VALUES (41310, 20219, 30008, 2, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5345, 2234, 27, 2, 5.8);
+VALUES (41311, 20219, 30009, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5346, 2250, 7, 1, 5.0);
+VALUES (41312, 20220, 30010, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5347, 2250, 8, 1, 4.7);
+VALUES (41313, 20220, 30011, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5348, 2250, 28, 1, 4.7);
+VALUES (41314, 20220, 30012, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5349, 2250, 7, 2, 4.7);
+VALUES (41315, 20220, 30010, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5350, 2250, 8, 2, 4.5);
+VALUES (41316, 20220, 30011, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5351, 2250, 28, 2, 4.6);
+VALUES (41317, 20220, 30012, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5352, 2235, 7, 1, 4.0);
+VALUES (41318, 20221, 30010, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5353, 2235, 8, 1, 4.9);
+VALUES (41319, 20221, 30011, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5354, 2235, 28, 1, 4.8);
+VALUES (41320, 20221, 30012, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5355, 2235, 7, 2, 3.6);
+VALUES (41321, 20221, 30010, 2, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5356, 2235, 8, 2, 4.6);
+VALUES (41322, 20221, 30011, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5357, 2235, 28, 2, 4.3);
+VALUES (41323, 20221, 30012, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5358, 2236, 7, 1, 4.1);
+VALUES (41324, 20222, 30010, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5359, 2236, 8, 1, 4.2);
+VALUES (41325, 20222, 30011, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5360, 2236, 28, 1, 4.2);
+VALUES (41326, 20222, 30012, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5361, 2236, 7, 2, 3.8);
+VALUES (41327, 20222, 30010, 2, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5362, 2236, 8, 2, 3.8);
+VALUES (41328, 20222, 30011, 2, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5363, 2236, 28, 2, 3.9);
+VALUES (41329, 20222, 30012, 2, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5364, 2237, 7, 1, 4.1);
+VALUES (41330, 20223, 30010, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5365, 2237, 8, 1, 3.8);
+VALUES (41331, 20223, 30011, 1, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5366, 2237, 28, 1, 4.2);
+VALUES (41332, 20223, 30012, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5367, 2237, 7, 2, 4.2);
+VALUES (41333, 20223, 30010, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5368, 2237, 8, 2, 3.7);
+VALUES (41334, 20223, 30011, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5369, 2237, 28, 2, 4.3);
+VALUES (41335, 20223, 30012, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5370, 2238, 7, 1, 4.9);
+VALUES (41336, 20224, 30010, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5371, 2238, 8, 1, 5.4);
+VALUES (41337, 20224, 30011, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5372, 2238, 28, 1, 4.4);
+VALUES (41338, 20224, 30012, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5373, 2238, 7, 2, 5.2);
+VALUES (41339, 20224, 30010, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5374, 2238, 8, 2, 5.4);
+VALUES (41340, 20224, 30011, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5375, 2238, 28, 2, 4.7);
+VALUES (41341, 20224, 30012, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5376, 2239, 7, 1, 4.3);
+VALUES (41342, 20225, 30010, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5377, 2239, 8, 1, 4.6);
+VALUES (41343, 20225, 30011, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5378, 2239, 28, 1, 4.2);
+VALUES (41344, 20225, 30012, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5379, 2239, 7, 2, 4.6);
+VALUES (41345, 20225, 30010, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5380, 2239, 8, 2, 4.6);
+VALUES (41346, 20225, 30011, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5381, 2239, 28, 2, 4.5);
+VALUES (41347, 20225, 30012, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5382, 2240, 7, 1, 3.2);
+VALUES (41348, 20226, 30010, 1, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5383, 2240, 8, 1, 3.5);
+VALUES (41349, 20226, 30011, 1, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5384, 2240, 28, 1, 3.8);
+VALUES (41350, 20226, 30012, 1, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5385, 2240, 7, 2, 3.1);
+VALUES (41351, 20226, 30010, 2, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5386, 2240, 8, 2, 3.3);
+VALUES (41352, 20226, 30011, 2, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5387, 2240, 28, 2, 3.8);
+VALUES (41353, 20226, 30012, 2, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5388, 2241, 7, 1, 4.0);
+VALUES (41354, 20227, 30010, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5389, 2241, 8, 1, 4.0);
+VALUES (41355, 20227, 30011, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5390, 2241, 28, 1, 4.0);
+VALUES (41356, 20227, 30012, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5391, 2241, 7, 2, 4.1);
+VALUES (41357, 20227, 30010, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5392, 2241, 8, 2, 4.1);
+VALUES (41358, 20227, 30011, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5393, 2241, 28, 2, 4.4);
+VALUES (41359, 20227, 30012, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5394, 2242, 7, 1, 5.2);
+VALUES (41360, 20228, 30010, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5395, 2242, 8, 1, 5.4);
+VALUES (41361, 20228, 30011, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5396, 2242, 28, 1, 6.0);
+VALUES (41362, 20228, 30012, 1, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5397, 2242, 7, 2, 5.6);
+VALUES (41363, 20228, 30010, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5398, 2242, 8, 2, 5.8);
+VALUES (41364, 20228, 30011, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5399, 2242, 28, 2, 6.3);
+VALUES (41365, 20228, 30012, 2, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5400, 2243, 7, 1, 5.3);
+VALUES (41366, 20229, 30010, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5401, 2243, 8, 1, 6.2);
+VALUES (41367, 20229, 30011, 1, 6.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5402, 2243, 28, 1, 5.8);
+VALUES (41368, 20229, 30012, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5403, 2243, 7, 2, 5.6);
+VALUES (41369, 20229, 30010, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5404, 2243, 8, 2, 6.0);
+VALUES (41370, 20229, 30011, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5405, 2243, 28, 2, 5.7);
+VALUES (41371, 20229, 30012, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5406, 2244, 7, 1, 5.4);
+VALUES (41372, 20230, 30010, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5407, 2244, 8, 1, 5.6);
+VALUES (41373, 20230, 30011, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5408, 2244, 28, 1, 5.3);
+VALUES (41374, 20230, 30012, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5409, 2244, 7, 2, 5.2);
+VALUES (41375, 20230, 30010, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5410, 2244, 8, 2, 5.4);
+VALUES (41376, 20230, 30011, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5411, 2244, 28, 2, 4.9);
+VALUES (41377, 20230, 30012, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5412, 2245, 7, 1, 4.6);
+VALUES (41378, 20231, 30010, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5413, 2245, 8, 1, 4.3);
+VALUES (41379, 20231, 30011, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5414, 2245, 28, 1, 4.3);
+VALUES (41380, 20231, 30012, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5415, 2245, 7, 2, 4.5);
+VALUES (41381, 20231, 30010, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5416, 2245, 8, 2, 4.3);
+VALUES (41382, 20231, 30011, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5417, 2245, 28, 2, 4.3);
+VALUES (41383, 20231, 30012, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5418, 2246, 7, 1, 4.9);
+VALUES (41384, 20232, 30010, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5419, 2246, 8, 1, 5.0);
+VALUES (41385, 20232, 30011, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5420, 2246, 28, 1, 4.9);
+VALUES (41386, 20232, 30012, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5421, 2246, 7, 2, 5.3);
+VALUES (41387, 20232, 30010, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5422, 2246, 8, 2, 5.5);
+VALUES (41388, 20232, 30011, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5423, 2246, 28, 2, 5.3);
+VALUES (41389, 20232, 30012, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5424, 2247, 7, 1, 3.5);
+VALUES (41390, 20233, 30010, 1, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5425, 2247, 8, 1, 3.7);
+VALUES (41391, 20233, 30011, 1, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5426, 2247, 28, 1, 3.8);
+VALUES (41392, 20233, 30012, 1, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5427, 2247, 7, 2, 3.5);
+VALUES (41393, 20233, 30010, 2, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5428, 2247, 8, 2, 3.6);
+VALUES (41394, 20233, 30011, 2, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5429, 2247, 28, 2, 3.5);
+VALUES (41395, 20233, 30012, 2, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5430, 2248, 7, 1, 4.6);
+VALUES (41396, 20234, 30010, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5431, 2248, 8, 1, 5.1);
+VALUES (41397, 20234, 30011, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5432, 2248, 28, 1, 5.1);
+VALUES (41398, 20234, 30012, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5433, 2248, 7, 2, 4.7);
+VALUES (41399, 20234, 30010, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5434, 2248, 8, 2, 5.0);
+VALUES (41400, 20234, 30011, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5435, 2248, 28, 2, 5.0);
+VALUES (41401, 20234, 30012, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5436, 2249, 7, 1, 5.9);
+VALUES (41402, 20235, 30010, 1, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5437, 2249, 8, 1, 5.2);
+VALUES (41403, 20235, 30011, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5438, 2249, 28, 1, 5.4);
+VALUES (41404, 20235, 30012, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5439, 2249, 7, 2, 5.6);
+VALUES (41405, 20235, 30010, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5440, 2249, 8, 2, 5.0);
+VALUES (41406, 20235, 30011, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5441, 2249, 28, 2, 4.9);
+VALUES (41407, 20235, 30012, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5442, 2260, 9, 1, 4.2);
+VALUES (41408, 20236, 30013, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5443, 2260, 10, 1, 4.4);
+VALUES (41409, 20236, 30014, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5444, 2260, 29, 1, 4.9);
+VALUES (41410, 20236, 30015, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5445, 2260, 9, 2, 4.6);
+VALUES (41411, 20236, 30013, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5446, 2260, 10, 2, 4.9);
+VALUES (41412, 20236, 30014, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5447, 2260, 29, 2, 5.3);
+VALUES (41413, 20236, 30015, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5448, 2251, 9, 1, 6.0);
+VALUES (41414, 20237, 30013, 1, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5449, 2251, 10, 1, 6.8);
+VALUES (41415, 20237, 30014, 1, 6.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5450, 2251, 29, 1, 6.5);
+VALUES (41416, 20237, 30015, 1, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5451, 2251, 9, 2, 5.8);
+VALUES (41417, 20237, 30013, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5452, 2251, 10, 2, 6.3);
+VALUES (41418, 20237, 30014, 2, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5453, 2251, 29, 2, 6.3);
+VALUES (41419, 20237, 30015, 2, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5454, 2252, 9, 1, 4.3);
+VALUES (41420, 20238, 30013, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5455, 2252, 10, 1, 3.7);
+VALUES (41421, 20238, 30014, 1, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5456, 2252, 29, 1, 3.7);
+VALUES (41422, 20238, 30015, 1, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5457, 2252, 9, 2, 4.0);
+VALUES (41423, 20238, 30013, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5458, 2252, 10, 2, 3.4);
+VALUES (41424, 20238, 30014, 2, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5459, 2252, 29, 2, 3.7);
+VALUES (41425, 20238, 30015, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5460, 2253, 9, 1, 4.1);
+VALUES (41426, 20239, 30013, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5461, 2253, 10, 1, 3.5);
+VALUES (41427, 20239, 30014, 1, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5462, 2253, 29, 1, 3.8);
+VALUES (41428, 20239, 30015, 1, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5463, 2253, 9, 2, 4.4);
+VALUES (41429, 20239, 30013, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5464, 2253, 10, 2, 3.7);
+VALUES (41430, 20239, 30014, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5465, 2253, 29, 2, 4.1);
+VALUES (41431, 20239, 30015, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5466, 2254, 9, 1, 5.2);
+VALUES (41432, 20240, 30013, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5467, 2254, 10, 1, 5.4);
+VALUES (41433, 20240, 30014, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5468, 2254, 29, 1, 5.1);
+VALUES (41434, 20240, 30015, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5469, 2254, 9, 2, 5.3);
+VALUES (41435, 20240, 30013, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5470, 2254, 10, 2, 5.2);
+VALUES (41436, 20240, 30014, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5471, 2254, 29, 2, 5.1);
+VALUES (41437, 20240, 30015, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5472, 2256, 9, 1, 5.2);
+VALUES (41438, 20241, 30013, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5473, 2256, 10, 1, 5.0);
+VALUES (41439, 20241, 30014, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5474, 2256, 29, 1, 5.1);
+VALUES (41440, 20241, 30015, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5475, 2256, 9, 2, 5.8);
+VALUES (41441, 20241, 30013, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5476, 2256, 10, 2, 5.4);
+VALUES (41442, 20241, 30014, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5477, 2256, 29, 2, 5.4);
+VALUES (41443, 20241, 30015, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5478, 2257, 9, 1, 5.5);
+VALUES (41444, 20242, 30013, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5479, 2257, 10, 1, 5.9);
+VALUES (41445, 20242, 30014, 1, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5480, 2257, 29, 1, 5.3);
+VALUES (41446, 20242, 30015, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5481, 2257, 9, 2, 5.2);
+VALUES (41447, 20242, 30013, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5482, 2257, 10, 2, 5.6);
+VALUES (41448, 20242, 30014, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5483, 2257, 29, 2, 4.9);
+VALUES (41449, 20242, 30015, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5484, 2258, 9, 1, 3.1);
+VALUES (41450, 20243, 30013, 1, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5485, 2258, 10, 1, 3.3);
+VALUES (41451, 20243, 30014, 1, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5486, 2258, 29, 1, 3.5);
+VALUES (41452, 20243, 30015, 1, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5487, 2258, 9, 2, 2.8);
+VALUES (41453, 20243, 30013, 2, 2.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5488, 2258, 10, 2, 3.1);
+VALUES (41454, 20243, 30014, 2, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5489, 2258, 29, 2, 3.3);
+VALUES (41455, 20243, 30015, 2, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5490, 2259, 9, 1, 4.3);
+VALUES (41456, 20244, 30013, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5491, 2259, 10, 1, 4.4);
+VALUES (41457, 20244, 30014, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5492, 2259, 29, 1, 4.0);
+VALUES (41458, 20244, 30015, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5493, 2259, 9, 2, 4.3);
+VALUES (41459, 20244, 30013, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5494, 2259, 10, 2, 4.3);
+VALUES (41460, 20244, 30014, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5495, 2259, 29, 2, 3.8);
+VALUES (41461, 20244, 30015, 2, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5496, 2261, 9, 1, 5.1);
+VALUES (41462, 20245, 30013, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5497, 2261, 10, 1, 5.5);
+VALUES (41463, 20245, 30014, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5498, 2261, 29, 1, 5.5);
+VALUES (41464, 20245, 30015, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5499, 2261, 9, 2, 5.2);
+VALUES (41465, 20245, 30013, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5500, 2261, 10, 2, 5.7);
+VALUES (41466, 20245, 30014, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5501, 2261, 29, 2, 5.5);
+VALUES (41467, 20245, 30015, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5502, 2262, 9, 1, 4.6);
+VALUES (41468, 20246, 30013, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5503, 2262, 10, 1, 3.9);
+VALUES (41469, 20246, 30014, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5504, 2262, 29, 1, 3.8);
+VALUES (41470, 20246, 30015, 1, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5505, 2262, 9, 2, 4.6);
+VALUES (41471, 20246, 30013, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5506, 2262, 10, 2, 3.9);
+VALUES (41472, 20246, 30014, 2, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5507, 2262, 29, 2, 3.8);
+VALUES (41473, 20246, 30015, 2, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5508, 2263, 9, 1, 4.4);
+VALUES (41474, 20247, 30013, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5509, 2263, 10, 1, 4.5);
+VALUES (41475, 20247, 30014, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5510, 2263, 29, 1, 4.2);
+VALUES (41476, 20247, 30015, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5511, 2263, 9, 2, 4.3);
+VALUES (41477, 20247, 30013, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5512, 2263, 10, 2, 4.6);
+VALUES (41478, 20247, 30014, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5513, 2263, 29, 2, 4.3);
+VALUES (41479, 20247, 30015, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5514, 2264, 9, 1, 5.8);
+VALUES (41480, 20248, 30013, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5515, 2264, 10, 1, 6.1);
+VALUES (41481, 20248, 30014, 1, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5516, 2264, 29, 1, 5.9);
+VALUES (41482, 20248, 30015, 1, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5517, 2264, 9, 2, 6.1);
+VALUES (41483, 20248, 30013, 2, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5518, 2264, 10, 2, 6.2);
+VALUES (41484, 20248, 30014, 2, 6.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5519, 2264, 29, 2, 6.0);
+VALUES (41485, 20248, 30015, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5520, 2265, 11, 1, 5.0);
+VALUES (41486, 20249, 30016, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5521, 2265, 12, 1, 5.4);
+VALUES (41487, 20249, 30017, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5522, 2265, 30, 1, 5.0);
+VALUES (41488, 20249, 30018, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5523, 2265, 11, 2, 5.1);
+VALUES (41489, 20249, 30016, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5524, 2265, 12, 2, 5.4);
+VALUES (41490, 20249, 30017, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5525, 2265, 30, 2, 5.0);
+VALUES (41491, 20249, 30018, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5526, 2266, 11, 1, 5.7);
+VALUES (41492, 20250, 30016, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5527, 2266, 12, 1, 5.7);
+VALUES (41493, 20250, 30017, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5528, 2266, 30, 1, 5.5);
+VALUES (41494, 20250, 30018, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5529, 2266, 11, 2, 6.0);
+VALUES (41495, 20250, 30016, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5530, 2266, 12, 2, 6.0);
+VALUES (41496, 20250, 30017, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5531, 2266, 30, 2, 5.7);
+VALUES (41497, 20250, 30018, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5532, 2267, 11, 1, 5.7);
+VALUES (41498, 20251, 30016, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5533, 2267, 12, 1, 5.2);
+VALUES (41499, 20251, 30017, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5534, 2267, 30, 1, 5.8);
+VALUES (41500, 20251, 30018, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5535, 2267, 11, 2, 5.4);
+VALUES (41501, 20251, 30016, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5536, 2267, 12, 2, 5.0);
+VALUES (41502, 20251, 30017, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5537, 2267, 30, 2, 5.5);
+VALUES (41503, 20251, 30018, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5538, 2268, 11, 1, 3.7);
+VALUES (41504, 20252, 30016, 1, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5539, 2268, 12, 1, 3.1);
+VALUES (41505, 20252, 30017, 1, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5540, 2268, 30, 1, 3.4);
+VALUES (41506, 20252, 30018, 1, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5541, 2268, 11, 2, 3.8);
+VALUES (41507, 20252, 30016, 2, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5542, 2268, 12, 2, 3.1);
+VALUES (41508, 20252, 30017, 2, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5543, 2268, 30, 2, 3.7);
+VALUES (41509, 20252, 30018, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5544, 2269, 11, 1, 6.6);
+VALUES (41510, 20253, 30016, 1, 6.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5545, 2269, 12, 1, 6.8);
+VALUES (41511, 20253, 30017, 1, 6.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5546, 2269, 30, 1, 6.3);
+VALUES (41512, 20253, 30018, 1, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5547, 2269, 11, 2, 6.5);
+VALUES (41513, 20253, 30016, 2, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5548, 2269, 12, 2, 6.7);
+VALUES (41514, 20253, 30017, 2, 6.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5549, 2269, 30, 2, 5.9);
+VALUES (41515, 20253, 30018, 2, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5550, 2284, 11, 1, 4.4);
+VALUES (41516, 20254, 30016, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5551, 2284, 12, 1, 3.9);
+VALUES (41517, 20254, 30017, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5552, 2284, 30, 1, 3.3);
+VALUES (41518, 20254, 30018, 1, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5553, 2284, 11, 2, 4.0);
+VALUES (41519, 20254, 30016, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5554, 2284, 12, 2, 3.6);
+VALUES (41520, 20254, 30017, 2, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5555, 2284, 30, 2, 3.1);
+VALUES (41521, 20254, 30018, 2, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5556, 2270, 11, 1, 4.5);
+VALUES (41522, 20255, 30016, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5557, 2270, 12, 1, 4.5);
+VALUES (41523, 20255, 30017, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5558, 2270, 30, 1, 5.2);
+VALUES (41524, 20255, 30018, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5559, 2270, 11, 2, 3.9);
+VALUES (41525, 20255, 30016, 2, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5560, 2270, 12, 2, 4.1);
+VALUES (41526, 20255, 30017, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5561, 2270, 30, 2, 4.7);
+VALUES (41527, 20255, 30018, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5562, 2271, 11, 1, 4.0);
+VALUES (41528, 20256, 30016, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5563, 2271, 12, 1, 3.8);
+VALUES (41529, 20256, 30017, 1, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5564, 2271, 30, 1, 3.9);
+VALUES (41530, 20256, 30018, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5565, 2271, 11, 2, 3.6);
+VALUES (41531, 20256, 30016, 2, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5566, 2271, 12, 2, 3.3);
+VALUES (41532, 20256, 30017, 2, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5567, 2271, 30, 2, 3.7);
+VALUES (41533, 20256, 30018, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5568, 2272, 11, 1, 5.7);
+VALUES (41534, 20257, 30016, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5569, 2272, 12, 1, 5.9);
+VALUES (41535, 20257, 30017, 1, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5570, 2272, 30, 1, 5.8);
+VALUES (41536, 20257, 30018, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5571, 2272, 11, 2, 6.0);
+VALUES (41537, 20257, 30016, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5572, 2272, 12, 2, 6.1);
+VALUES (41538, 20257, 30017, 2, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5573, 2272, 30, 2, 6.0);
+VALUES (41539, 20257, 30018, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5574, 2273, 11, 1, 6.3);
+VALUES (41540, 20258, 30016, 1, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5575, 2273, 12, 1, 6.7);
+VALUES (41541, 20258, 30017, 1, 6.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5576, 2273, 30, 1, 6.1);
+VALUES (41542, 20258, 30018, 1, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5577, 2273, 11, 2, 6.1);
+VALUES (41543, 20258, 30016, 2, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5578, 2273, 12, 2, 6.7);
+VALUES (41544, 20258, 30017, 2, 6.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5579, 2273, 30, 2, 6.3);
+VALUES (41545, 20258, 30018, 2, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5580, 2274, 11, 1, 4.8);
+VALUES (41546, 20259, 30016, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5581, 2274, 12, 1, 4.9);
+VALUES (41547, 20259, 30017, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5582, 2274, 30, 1, 4.8);
+VALUES (41548, 20259, 30018, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5583, 2274, 11, 2, 4.3);
+VALUES (41549, 20259, 30016, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5584, 2274, 12, 2, 4.4);
+VALUES (41550, 20259, 30017, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5585, 2274, 30, 2, 4.4);
+VALUES (41551, 20259, 30018, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5586, 2275, 11, 1, 3.8);
+VALUES (41552, 20260, 30016, 1, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5587, 2275, 12, 1, 4.3);
+VALUES (41553, 20260, 30017, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5588, 2275, 30, 1, 4.1);
+VALUES (41554, 20260, 30018, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5589, 2275, 11, 2, 3.7);
+VALUES (41555, 20260, 30016, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5590, 2275, 12, 2, 4.3);
+VALUES (41556, 20260, 30017, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5591, 2275, 30, 2, 4.1);
+VALUES (41557, 20260, 30018, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5592, 2276, 11, 1, 5.9);
+VALUES (41558, 20261, 30016, 1, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5593, 2276, 12, 1, 5.8);
+VALUES (41559, 20261, 30017, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5594, 2276, 30, 1, 5.7);
+VALUES (41560, 20261, 30018, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5595, 2276, 11, 2, 5.7);
+VALUES (41561, 20261, 30016, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5596, 2276, 12, 2, 5.5);
+VALUES (41562, 20261, 30017, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5597, 2276, 30, 2, 5.7);
+VALUES (41563, 20261, 30018, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5598, 2277, 11, 1, 5.0);
+VALUES (41564, 20262, 30016, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5599, 2277, 12, 1, 5.3);
+VALUES (41565, 20262, 30017, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5600, 2277, 30, 1, 4.9);
+VALUES (41566, 20262, 30018, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5601, 2277, 11, 2, 5.4);
+VALUES (41567, 20262, 30016, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5602, 2277, 12, 2, 5.4);
+VALUES (41568, 20262, 30017, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5603, 2277, 30, 2, 5.0);
+VALUES (41569, 20262, 30018, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5604, 2278, 11, 1, 4.3);
+VALUES (41570, 20263, 30016, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5605, 2278, 12, 1, 5.0);
+VALUES (41571, 20263, 30017, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5606, 2278, 30, 1, 4.4);
+VALUES (41572, 20263, 30018, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5607, 2278, 11, 2, 4.7);
+VALUES (41573, 20263, 30016, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5608, 2278, 12, 2, 5.4);
+VALUES (41574, 20263, 30017, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5609, 2278, 30, 2, 4.8);
+VALUES (41575, 20263, 30018, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5610, 2279, 11, 1, 4.6);
+VALUES (41576, 20264, 30016, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5611, 2279, 12, 1, 4.8);
+VALUES (41577, 20264, 30017, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5612, 2279, 30, 1, 5.1);
+VALUES (41578, 20264, 30018, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5613, 2279, 11, 2, 4.3);
+VALUES (41579, 20264, 30016, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5614, 2279, 12, 2, 4.7);
+VALUES (41580, 20264, 30017, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5615, 2279, 30, 2, 4.7);
+VALUES (41581, 20264, 30018, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4005, 2002, 13, 1, 3.9);
+VALUES (41582, 20265, 30019, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4006, 2002, 14, 1, 5.0);
+VALUES (41583, 20265, 30020, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5616, 2002, 31, 1, 4.5);
+VALUES (41584, 20265, 30021, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4007, 2002, 13, 2, 4.8);
+VALUES (41585, 20265, 30019, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4008, 2002, 14, 2, 5.4);
+VALUES (41586, 20265, 30020, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5617, 2002, 31, 2, 4.9);
+VALUES (41587, 20265, 30021, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5618, 2281, 13, 1, 4.5);
+VALUES (41588, 20266, 30019, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5619, 2281, 14, 1, 5.2);
+VALUES (41589, 20266, 30020, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5620, 2281, 31, 1, 4.3);
+VALUES (41590, 20266, 30021, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5621, 2281, 13, 2, 4.7);
+VALUES (41591, 20266, 30019, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5622, 2281, 14, 2, 5.3);
+VALUES (41592, 20266, 30020, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5623, 2281, 31, 2, 4.7);
+VALUES (41593, 20266, 30021, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5624, 2282, 13, 1, 3.4);
+VALUES (41594, 20267, 30019, 1, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5625, 2282, 14, 1, 3.7);
+VALUES (41595, 20267, 30020, 1, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5626, 2282, 31, 1, 4.0);
+VALUES (41596, 20267, 30021, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5627, 2282, 13, 2, 3.3);
+VALUES (41597, 20267, 30019, 2, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5628, 2282, 14, 2, 3.6);
+VALUES (41598, 20267, 30020, 2, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5629, 2282, 31, 2, 4.2);
+VALUES (41599, 20267, 30021, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5630, 2283, 13, 1, 6.9);
+VALUES (41600, 20268, 30019, 1, 6.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5631, 2283, 14, 1, 6.3);
+VALUES (41601, 20268, 30020, 1, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5632, 2283, 31, 1, 6.3);
+VALUES (41602, 20268, 30021, 1, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5633, 2283, 13, 2, 6.7);
+VALUES (41603, 20268, 30019, 2, 6.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5634, 2283, 14, 2, 6.4);
+VALUES (41604, 20268, 30020, 2, 6.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5635, 2283, 31, 2, 5.9);
+VALUES (41605, 20268, 30021, 2, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4029, 2008, 13, 1, 4.0);
+VALUES (41606, 20269, 30019, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4030, 2008, 14, 1, 4.2);
+VALUES (41607, 20269, 30020, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5636, 2008, 31, 1, 4.3);
+VALUES (41608, 20269, 30021, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4031, 2008, 13, 2, 4.6);
+VALUES (41609, 20269, 30019, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4032, 2008, 14, 2, 4.7);
+VALUES (41610, 20269, 30020, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5637, 2008, 31, 2, 4.6);
+VALUES (41611, 20269, 30021, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5638, 2285, 13, 1, 4.5);
+VALUES (41612, 20270, 30019, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5639, 2285, 14, 1, 3.9);
+VALUES (41613, 20270, 30020, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5640, 2285, 31, 1, 3.9);
+VALUES (41614, 20270, 30021, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5641, 2285, 13, 2, 4.2);
+VALUES (41615, 20270, 30019, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5642, 2285, 14, 2, 3.5);
+VALUES (41616, 20270, 30020, 2, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5643, 2285, 31, 2, 3.7);
+VALUES (41617, 20270, 30021, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5644, 2286, 13, 1, 2.9);
+VALUES (41618, 20271, 30019, 1, 2.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5645, 2286, 14, 1, 3.6);
+VALUES (41619, 20271, 30020, 1, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5646, 2286, 31, 1, 3.3);
+VALUES (41620, 20271, 30021, 1, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5647, 2286, 13, 2, 3.2);
+VALUES (41621, 20271, 30019, 2, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5648, 2286, 14, 2, 3.6);
+VALUES (41622, 20271, 30020, 2, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5649, 2286, 31, 2, 3.3);
+VALUES (41623, 20271, 30021, 2, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5650, 2287, 13, 1, 3.9);
+VALUES (41624, 20272, 30019, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5651, 2287, 14, 1, 4.2);
+VALUES (41625, 20272, 30020, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5652, 2287, 31, 1, 3.7);
+VALUES (41626, 20272, 30021, 1, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5653, 2287, 13, 2, 3.8);
+VALUES (41627, 20272, 30019, 2, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5654, 2287, 14, 2, 4.0);
+VALUES (41628, 20272, 30020, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5655, 2287, 31, 2, 3.4);
+VALUES (41629, 20272, 30021, 2, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5656, 2288, 13, 1, 6.1);
+VALUES (41630, 20273, 30019, 1, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5657, 2288, 14, 1, 5.5);
+VALUES (41631, 20273, 30020, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5658, 2288, 31, 1, 6.0);
+VALUES (41632, 20273, 30021, 1, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5659, 2288, 13, 2, 6.1);
+VALUES (41633, 20273, 30019, 2, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5660, 2288, 14, 2, 5.7);
+VALUES (41634, 20273, 30020, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5661, 2288, 31, 2, 6.1);
+VALUES (41635, 20273, 30021, 2, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5662, 2289, 13, 1, 5.8);
+VALUES (41636, 20274, 30019, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5663, 2289, 14, 1, 5.7);
+VALUES (41637, 20274, 30020, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5664, 2289, 31, 1, 6.1);
+VALUES (41638, 20274, 30021, 1, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5665, 2289, 13, 2, 6.1);
+VALUES (41639, 20274, 30019, 2, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5666, 2289, 14, 2, 5.6);
+VALUES (41640, 20274, 30020, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5667, 2289, 31, 2, 6.3);
+VALUES (41641, 20274, 30021, 2, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5668, 2290, 13, 1, 6.9);
+VALUES (41642, 20275, 30019, 1, 6.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5669, 2290, 14, 1, 6.4);
+VALUES (41643, 20275, 30020, 1, 6.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5670, 2290, 31, 1, 6.6);
+VALUES (41644, 20275, 30021, 1, 6.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5671, 2290, 13, 2, 6.8);
+VALUES (41645, 20275, 30019, 2, 6.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5672, 2290, 14, 2, 6.4);
+VALUES (41646, 20275, 30020, 2, 6.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5673, 2290, 31, 2, 6.5);
+VALUES (41647, 20275, 30021, 2, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5674, 2291, 13, 1, 5.4);
+VALUES (41648, 20276, 30019, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5675, 2291, 14, 1, 5.1);
+VALUES (41649, 20276, 30020, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5676, 2291, 31, 1, 5.2);
+VALUES (41650, 20276, 30021, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5677, 2291, 13, 2, 5.1);
+VALUES (41651, 20276, 30019, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5678, 2291, 14, 2, 5.0);
+VALUES (41652, 20276, 30020, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5679, 2291, 31, 2, 5.2);
+VALUES (41653, 20276, 30021, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5680, 2292, 13, 1, 4.2);
+VALUES (41654, 20277, 30019, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5681, 2292, 14, 1, 4.8);
+VALUES (41655, 20277, 30020, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5682, 2292, 31, 1, 4.8);
+VALUES (41656, 20277, 30021, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5683, 2292, 13, 2, 4.5);
+VALUES (41657, 20277, 30019, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5684, 2292, 14, 2, 4.9);
+VALUES (41658, 20277, 30020, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5685, 2292, 31, 2, 5.0);
+VALUES (41659, 20277, 30021, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5686, 2293, 13, 1, 2.0);
+VALUES (41660, 20278, 30019, 1, 2.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5687, 2293, 14, 1, 2.3);
+VALUES (41661, 20278, 30020, 1, 2.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5688, 2293, 31, 1, 2.1);
+VALUES (41662, 20278, 30021, 1, 2.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5689, 2293, 13, 2, 2.0);
+VALUES (41663, 20278, 30019, 2, 2.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5690, 2293, 14, 2, 2.1);
+VALUES (41664, 20278, 30020, 2, 2.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5691, 2293, 31, 2, 2.3);
+VALUES (41665, 20278, 30021, 2, 2.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4013, 2004, 15, 1, 5.7);
+VALUES (41666, 20279, 30022, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4014, 2004, 16, 1, 5.4);
+VALUES (41667, 20279, 30023, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5692, 2004, 32, 1, 5.4);
+VALUES (41668, 20279, 30024, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4015, 2004, 15, 2, 5.9);
+VALUES (41669, 20279, 30022, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4016, 2004, 16, 2, 5.6);
+VALUES (41670, 20279, 30023, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5693, 2004, 32, 2, 5.5);
+VALUES (41671, 20279, 30024, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4055, 2015, 15, 1, 5.8);
+VALUES (41672, 20280, 30022, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4056, 2015, 16, 1, 4.0);
+VALUES (41673, 20280, 30023, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5694, 2015, 32, 1, 5.1);
+VALUES (41674, 20280, 30024, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4057, 2015, 15, 2, 6.0);
+VALUES (41675, 20280, 30022, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4058, 2015, 16, 2, 4.5);
+VALUES (41676, 20280, 30023, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5695, 2015, 32, 2, 5.4);
+VALUES (41677, 20280, 30024, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5696, 2295, 15, 1, 5.1);
+VALUES (41678, 20281, 30022, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5697, 2295, 16, 1, 4.3);
+VALUES (41679, 20281, 30023, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5698, 2295, 32, 1, 4.4);
+VALUES (41680, 20281, 30024, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5699, 2295, 15, 2, 4.9);
+VALUES (41681, 20281, 30022, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5700, 2295, 16, 2, 4.1);
+VALUES (41682, 20281, 30023, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5701, 2295, 32, 2, 4.3);
+VALUES (41683, 20281, 30024, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5702, 2296, 15, 1, 4.4);
+VALUES (41684, 20282, 30022, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5703, 2296, 16, 1, 5.2);
+VALUES (41685, 20282, 30023, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5704, 2296, 32, 1, 4.6);
+VALUES (41686, 20282, 30024, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5705, 2296, 15, 2, 4.5);
+VALUES (41687, 20282, 30022, 2, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5706, 2296, 16, 2, 4.9);
+VALUES (41688, 20282, 30023, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5707, 2296, 32, 2, 4.7);
+VALUES (41689, 20282, 30024, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5708, 2297, 15, 1, 4.5);
+VALUES (41690, 20283, 30022, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5709, 2297, 16, 1, 4.8);
+VALUES (41691, 20283, 30023, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5710, 2297, 32, 1, 4.9);
+VALUES (41692, 20283, 30024, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5711, 2297, 15, 2, 4.8);
+VALUES (41693, 20283, 30022, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5712, 2297, 16, 2, 5.1);
+VALUES (41694, 20283, 30023, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5713, 2297, 32, 2, 5.0);
+VALUES (41695, 20283, 30024, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5714, 2298, 15, 1, 4.6);
+VALUES (41696, 20284, 30022, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5715, 2298, 16, 1, 4.1);
+VALUES (41697, 20284, 30023, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5716, 2298, 32, 1, 3.9);
+VALUES (41698, 20284, 30024, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5717, 2298, 15, 2, 4.8);
+VALUES (41699, 20284, 30022, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5718, 2298, 16, 2, 4.3);
+VALUES (41700, 20284, 30023, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5719, 2298, 32, 2, 3.8);
+VALUES (41701, 20284, 30024, 2, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5720, 2299, 15, 1, 4.2);
+VALUES (41702, 20285, 30022, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5721, 2299, 16, 1, 4.3);
+VALUES (41703, 20285, 30023, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5722, 2299, 32, 1, 4.7);
+VALUES (41704, 20285, 30024, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5723, 2299, 15, 2, 4.7);
+VALUES (41705, 20285, 30022, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5724, 2299, 16, 2, 4.3);
+VALUES (41706, 20285, 30023, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5725, 2299, 32, 2, 5.3);
+VALUES (41707, 20285, 30024, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5726, 2300, 15, 1, 5.1);
+VALUES (41708, 20286, 30022, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5727, 2300, 16, 1, 5.5);
+VALUES (41709, 20286, 30023, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5728, 2300, 32, 1, 5.1);
+VALUES (41710, 20286, 30024, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5729, 2300, 15, 2, 5.3);
+VALUES (41711, 20286, 30022, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5730, 2300, 16, 2, 5.7);
+VALUES (41712, 20286, 30023, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5731, 2300, 32, 2, 5.4);
+VALUES (41713, 20286, 30024, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5732, 2301, 15, 1, 5.3);
+VALUES (41714, 20287, 30022, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5733, 2301, 16, 1, 5.6);
+VALUES (41715, 20287, 30023, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5734, 2301, 32, 1, 4.5);
+VALUES (41716, 20287, 30024, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5735, 2301, 15, 2, 5.7);
+VALUES (41717, 20287, 30022, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5736, 2301, 16, 2, 5.9);
+VALUES (41718, 20287, 30023, 2, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5737, 2301, 32, 2, 4.9);
+VALUES (41719, 20287, 30024, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5738, 2294, 15, 1, 5.2);
+VALUES (41720, 20288, 30022, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5739, 2294, 16, 1, 5.6);
+VALUES (41721, 20288, 30023, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5740, 2294, 32, 1, 5.6);
+VALUES (41722, 20288, 30024, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5741, 2294, 15, 2, 5.2);
+VALUES (41723, 20288, 30022, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5742, 2294, 16, 2, 5.3);
+VALUES (41724, 20288, 30023, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5743, 2294, 32, 2, 5.4);
+VALUES (41725, 20288, 30024, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5744, 2302, 15, 1, 5.3);
+VALUES (41726, 20289, 30022, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5745, 2302, 16, 1, 5.2);
+VALUES (41727, 20289, 30023, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5746, 2302, 32, 1, 4.8);
+VALUES (41728, 20289, 30024, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5747, 2302, 15, 2, 5.3);
+VALUES (41729, 20289, 30022, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5748, 2302, 16, 2, 5.0);
+VALUES (41730, 20289, 30023, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5749, 2302, 32, 2, 5.0);
+VALUES (41731, 20289, 30024, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5750, 2303, 15, 1, 4.9);
+VALUES (41732, 20290, 30022, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5751, 2303, 16, 1, 4.8);
+VALUES (41733, 20290, 30023, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5752, 2303, 32, 1, 4.7);
+VALUES (41734, 20290, 30024, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5753, 2303, 15, 2, 5.4);
+VALUES (41735, 20290, 30022, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5754, 2303, 16, 2, 4.9);
+VALUES (41736, 20290, 30023, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5755, 2303, 32, 2, 4.8);
+VALUES (41737, 20290, 30024, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5756, 2304, 15, 1, 6.2);
+VALUES (41738, 20291, 30022, 1, 6.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5757, 2304, 16, 1, 6.3);
+VALUES (41739, 20291, 30023, 1, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5758, 2304, 32, 1, 5.8);
+VALUES (41740, 20291, 30024, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5759, 2304, 15, 2, 6.0);
+VALUES (41741, 20291, 30022, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5760, 2304, 16, 2, 6.1);
+VALUES (41742, 20291, 30023, 2, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5761, 2304, 32, 2, 5.8);
+VALUES (41743, 20291, 30024, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5762, 2305, 15, 1, 4.4);
+VALUES (41744, 20292, 30022, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5763, 2305, 16, 1, 5.0);
+VALUES (41745, 20292, 30023, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5764, 2305, 32, 1, 5.2);
+VALUES (41746, 20292, 30024, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5765, 2305, 15, 2, 4.0);
+VALUES (41747, 20292, 30022, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5766, 2305, 16, 2, 4.6);
+VALUES (41748, 20292, 30023, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5767, 2305, 32, 2, 4.9);
+VALUES (41749, 20292, 30024, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5768, 2306, 17, 1, 4.3);
+VALUES (41750, 20293, 30025, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5769, 2306, 18, 1, 4.8);
+VALUES (41751, 20293, 30026, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5770, 2306, 33, 1, 4.8);
+VALUES (41752, 20293, 30027, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5771, 2306, 17, 2, 4.1);
+VALUES (41753, 20293, 30025, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5772, 2306, 18, 2, 4.7);
+VALUES (41754, 20293, 30026, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5773, 2306, 33, 2, 4.2);
+VALUES (41755, 20293, 30027, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5774, 2307, 17, 1, 5.6);
+VALUES (41756, 20294, 30025, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5775, 2307, 18, 1, 5.6);
+VALUES (41757, 20294, 30026, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5776, 2307, 33, 1, 5.5);
+VALUES (41758, 20294, 30027, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5777, 2307, 17, 2, 5.5);
+VALUES (41759, 20294, 30025, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5778, 2307, 18, 2, 5.5);
+VALUES (41760, 20294, 30026, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5779, 2307, 33, 2, 5.6);
+VALUES (41761, 20294, 30027, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5780, 2308, 17, 1, 5.8);
+VALUES (41762, 20295, 30025, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5781, 2308, 18, 1, 6.4);
+VALUES (41763, 20295, 30026, 1, 6.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5782, 2308, 33, 1, 6.5);
+VALUES (41764, 20295, 30027, 1, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5783, 2308, 17, 2, 5.8);
+VALUES (41765, 20295, 30025, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5784, 2308, 18, 2, 6.1);
+VALUES (41766, 20295, 30026, 2, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5785, 2308, 33, 2, 6.4);
+VALUES (41767, 20295, 30027, 2, 6.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5786, 2309, 17, 1, 4.3);
+VALUES (41768, 20296, 30025, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5787, 2309, 18, 1, 4.6);
+VALUES (41769, 20296, 30026, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5788, 2309, 33, 1, 4.1);
+VALUES (41770, 20296, 30027, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5789, 2309, 17, 2, 4.0);
+VALUES (41771, 20296, 30025, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5790, 2309, 18, 2, 4.3);
+VALUES (41772, 20296, 30026, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5791, 2309, 33, 2, 3.9);
+VALUES (41773, 20296, 30027, 2, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5792, 2310, 17, 1, 5.7);
+VALUES (41774, 20297, 30025, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5793, 2310, 18, 1, 5.5);
+VALUES (41775, 20297, 30026, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5794, 2310, 33, 1, 5.2);
+VALUES (41776, 20297, 30027, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5795, 2310, 17, 2, 5.7);
+VALUES (41777, 20297, 30025, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5796, 2310, 18, 2, 5.3);
+VALUES (41778, 20297, 30026, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5797, 2310, 33, 2, 5.2);
+VALUES (41779, 20297, 30027, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4021, 2006, 17, 1, 3.6);
+VALUES (41780, 20298, 30025, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4022, 2006, 18, 1, 4.0);
+VALUES (41781, 20298, 30026, 1, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5798, 2006, 33, 1, 3.6);
+VALUES (41782, 20298, 30027, 1, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4023, 2006, 17, 2, 4.3);
+VALUES (41783, 20298, 30025, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4024, 2006, 18, 2, 4.6);
+VALUES (41784, 20298, 30026, 2, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5799, 2006, 33, 2, 4.5);
+VALUES (41785, 20298, 30027, 2, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4053, 2014, 17, 1, 3.2);
+VALUES (41786, 20299, 30025, 1, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4054, 2014, 18, 1, 3.5);
+VALUES (41787, 20299, 30026, 1, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5800, 2014, 33, 1, 3.1);
+VALUES (41788, 20299, 30027, 1, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5801, 2311, 17, 1, 4.0);
+VALUES (41789, 20300, 30025, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5802, 2311, 18, 1, 3.6);
+VALUES (41790, 20300, 30026, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5803, 2311, 33, 1, 3.3);
+VALUES (41791, 20300, 30027, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5804, 2311, 17, 2, 4.1);
+VALUES (41792, 20300, 30025, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5805, 2311, 18, 2, 3.9);
+VALUES (41793, 20300, 30026, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5806, 2311, 33, 2, 3.6);
+VALUES (41794, 20300, 30027, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5807, 2312, 17, 1, 5.3);
+VALUES (41795, 20301, 30025, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5808, 2312, 18, 1, 4.0);
+VALUES (41796, 20301, 30026, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5809, 2312, 33, 1, 4.4);
+VALUES (41797, 20301, 30027, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5810, 2312, 17, 2, 5.0);
+VALUES (41798, 20301, 30025, 2, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5811, 2312, 18, 2, 4.0);
+VALUES (41799, 20301, 30026, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5812, 2312, 33, 2, 4.2);
+VALUES (41800, 20301, 30027, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5813, 2313, 17, 1, 4.1);
+VALUES (41801, 20302, 30025, 1, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5814, 2313, 18, 1, 4.6);
+VALUES (41802, 20302, 30026, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5815, 2313, 33, 1, 4.8);
+VALUES (41803, 20302, 30027, 1, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5816, 2313, 17, 2, 3.8);
+VALUES (41804, 20302, 30025, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5817, 2313, 18, 2, 4.1);
+VALUES (41805, 20302, 30026, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5818, 2313, 33, 2, 4.3);
+VALUES (41806, 20302, 30027, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4037, 2010, 17, 1, 5.0);
+VALUES (41807, 20303, 30025, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4038, 2010, 18, 1, 5.6);
+VALUES (41808, 20303, 30026, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5819, 2010, 33, 1, 5.2);
+VALUES (41809, 20303, 30027, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4039, 2010, 17, 2, 5.3);
+VALUES (41810, 20304, 30025, 1, 2.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4040, 2010, 18, 2, 5.8);
+VALUES (41811, 20304, 30026, 1, 2.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5820, 2010, 33, 2, 5.6);
+VALUES (41812, 20304, 30027, 1, 2.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5821, 2314, 17, 1, 5.5);
+VALUES (41813, 20304, 30025, 2, 2.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5822, 2314, 18, 1, 4.7);
+VALUES (41814, 20304, 30026, 2, 2.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5823, 2314, 33, 1, 4.6);
+VALUES (41815, 20304, 30027, 2, 2.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5824, 2315, 17, 1, 2.9);
+VALUES (41816, 20305, 30025, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5825, 2315, 18, 1, 2.6);
+VALUES (41817, 20305, 30026, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5826, 2315, 33, 1, 2.5);
+VALUES (41818, 20305, 30027, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5827, 2315, 17, 2, 2.7);
+VALUES (41819, 20305, 30025, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5828, 2315, 18, 2, 2.3);
+VALUES (41820, 20305, 30026, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5829, 2315, 33, 2, 2.2);
+VALUES (41821, 20305, 30027, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5830, 2316, 17, 1, 5.4);
+VALUES (41822, 20306, 30025, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5831, 2316, 18, 1, 6.0);
+VALUES (41823, 20306, 30026, 1, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5832, 2316, 33, 1, 6.1);
+VALUES (41824, 20306, 30027, 1, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5833, 2316, 17, 2, 5.4);
+VALUES (41825, 20306, 30025, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5834, 2316, 18, 2, 5.7);
+VALUES (41826, 20306, 30026, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5835, 2316, 33, 2, 6.3);
+VALUES (41827, 20306, 30027, 2, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5836, 2317, 17, 1, 3.3);
+VALUES (41828, 20307, 30025, 1, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5837, 2317, 18, 1, 3.6);
+VALUES (41829, 20307, 30026, 1, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5838, 2317, 33, 1, 4.4);
+VALUES (41830, 20307, 30027, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5839, 2317, 17, 2, 3.4);
+VALUES (41831, 20307, 30025, 2, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5840, 2317, 18, 2, 3.6);
+VALUES (41832, 20307, 30026, 2, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5841, 2317, 33, 2, 4.0);
+VALUES (41833, 20307, 30027, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5842, 2318, 19, 1, 4.0);
+VALUES (41834, 20308, 30028, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5843, 2318, 20, 1, 3.2);
+VALUES (41835, 20308, 30029, 1, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5844, 2318, 34, 1, 3.4);
+VALUES (41836, 20308, 30030, 1, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5845, 2318, 19, 2, 4.0);
+VALUES (41837, 20308, 30028, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5846, 2318, 20, 2, 2.9);
+VALUES (41838, 20308, 30029, 2, 2.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5847, 2318, 34, 2, 3.1);
+VALUES (41839, 20308, 30030, 2, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5848, 2319, 19, 1, 6.5);
+VALUES (41840, 20309, 30028, 1, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5849, 2319, 20, 1, 6.7);
+VALUES (41841, 20309, 30029, 1, 6.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5850, 2319, 34, 1, 6.3);
+VALUES (41842, 20309, 30030, 1, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5851, 2319, 19, 2, 6.4);
+VALUES (41843, 20309, 30028, 2, 6.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5852, 2319, 20, 2, 6.9);
+VALUES (41844, 20309, 30029, 2, 6.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5853, 2319, 34, 2, 6.5);
+VALUES (41845, 20309, 30030, 2, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5854, 2320, 19, 1, 4.2);
+VALUES (41846, 20310, 30028, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5855, 2320, 20, 1, 4.3);
+VALUES (41847, 20310, 30029, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5856, 2320, 34, 1, 4.8);
+VALUES (41848, 20310, 30030, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5857, 2320, 19, 2, 4.5);
+VALUES (41849, 20310, 30028, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5858, 2320, 20, 2, 4.6);
+VALUES (41850, 20310, 30029, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5859, 2320, 34, 2, 5.0);
+VALUES (41851, 20310, 30030, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5860, 2321, 19, 1, 4.4);
+VALUES (41852, 20311, 30028, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5861, 2321, 20, 1, 3.9);
+VALUES (41853, 20311, 30029, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5862, 2321, 34, 1, 4.5);
+VALUES (41854, 20311, 30030, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5863, 2321, 19, 2, 4.6);
+VALUES (41855, 20311, 30028, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5864, 2321, 20, 2, 4.2);
+VALUES (41856, 20311, 30029, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5865, 2321, 34, 2, 4.5);
+VALUES (41857, 20311, 30030, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5866, 2322, 19, 1, 3.4);
+VALUES (41858, 20312, 30028, 1, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5867, 2322, 20, 1, 3.3);
+VALUES (41859, 20312, 30029, 1, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5868, 2322, 34, 1, 3.3);
+VALUES (41860, 20312, 30030, 1, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5869, 2322, 19, 2, 3.5);
+VALUES (41861, 20312, 30028, 2, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5870, 2322, 20, 2, 3.3);
+VALUES (41862, 20312, 30029, 2, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5871, 2322, 34, 2, 3.6);
+VALUES (41863, 20312, 30030, 2, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5872, 2323, 19, 1, 5.5);
+VALUES (41864, 20313, 30028, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5873, 2323, 20, 1, 5.0);
+VALUES (41865, 20313, 30029, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5874, 2323, 34, 1, 5.3);
+VALUES (41866, 20313, 30030, 1, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5875, 2323, 19, 2, 5.1);
+VALUES (41867, 20313, 30028, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5876, 2323, 20, 2, 4.7);
+VALUES (41868, 20313, 30029, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5877, 2323, 34, 2, 5.1);
+VALUES (41869, 20313, 30030, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5878, 2324, 19, 1, 5.0);
+VALUES (41870, 20314, 30028, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5879, 2324, 20, 1, 4.7);
+VALUES (41871, 20314, 30029, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5880, 2324, 34, 1, 4.7);
+VALUES (41872, 20314, 30030, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5881, 2324, 19, 2, 5.0);
+VALUES (41873, 20314, 30028, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5882, 2324, 20, 2, 4.6);
+VALUES (41874, 20314, 30029, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5883, 2324, 34, 2, 4.8);
+VALUES (41875, 20314, 30030, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5884, 2325, 19, 1, 4.3);
+VALUES (41876, 20315, 30028, 1, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5885, 2325, 20, 1, 4.4);
+VALUES (41877, 20315, 30029, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5886, 2325, 34, 1, 5.3);
+VALUES (41878, 20315, 30030, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5887, 2325, 19, 2, 4.4);
+VALUES (41879, 20315, 30028, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5888, 2325, 20, 2, 4.3);
+VALUES (41880, 20315, 30029, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5889, 2325, 34, 2, 5.1);
+VALUES (41881, 20315, 30030, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5890, 2326, 19, 1, 4.9);
+VALUES (41882, 20316, 30028, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5891, 2326, 20, 1, 4.6);
+VALUES (41883, 20316, 30029, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5892, 2326, 34, 1, 4.3);
+VALUES (41884, 20316, 30030, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5893, 2326, 19, 2, 4.6);
+VALUES (41885, 20316, 30028, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5894, 2326, 20, 2, 4.7);
+VALUES (41886, 20316, 30029, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5895, 2326, 34, 2, 4.3);
+VALUES (41887, 20316, 30030, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5896, 2327, 19, 1, 5.3);
+VALUES (41888, 20317, 30028, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5897, 2327, 20, 1, 5.5);
+VALUES (41889, 20317, 30029, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5898, 2327, 34, 1, 5.9);
+VALUES (41890, 20317, 30030, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5899, 2327, 19, 2, 5.5);
+VALUES (41891, 20317, 30028, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5900, 2327, 20, 2, 5.2);
+VALUES (41892, 20317, 30029, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5901, 2327, 34, 2, 6.0);
+VALUES (41893, 20317, 30030, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4045, 2012, 19, 1, 3.9);
+VALUES (41894, 20318, 30028, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4046, 2012, 20, 1, 4.6);
+VALUES (41895, 20318, 30029, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5902, 2012, 34, 1, 4.4);
+VALUES (41896, 20318, 30030, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4047, 2012, 19, 2, 4.4);
+VALUES (41897, 20318, 30028, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4048, 2012, 20, 2, 4.8);
+VALUES (41898, 20318, 30029, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5903, 2012, 34, 2, 4.7);
+VALUES (41899, 20318, 30030, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5904, 2343, 19, 1, 5.2);
+VALUES (41900, 20319, 30028, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5905, 2343, 20, 1, 4.7);
+VALUES (41901, 20319, 30029, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5906, 2343, 34, 1, 4.9);
+VALUES (41902, 20319, 30030, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5907, 2343, 19, 2, 5.1);
+VALUES (41903, 20319, 30028, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5908, 2343, 20, 2, 4.5);
+VALUES (41904, 20319, 30029, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5909, 2343, 34, 2, 4.8);
+VALUES (41905, 20319, 30030, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5910, 2328, 19, 1, 5.4);
+VALUES (41906, 20320, 30028, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5911, 2328, 20, 1, 5.3);
+VALUES (41907, 20320, 30029, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5912, 2328, 34, 1, 5.5);
+VALUES (41908, 20320, 30030, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5913, 2328, 19, 2, 5.5);
+VALUES (41909, 20320, 30028, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5914, 2328, 20, 2, 5.4);
+VALUES (41910, 20320, 30029, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5915, 2328, 34, 2, 5.5);
+VALUES (41911, 20320, 30030, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5916, 2329, 19, 1, 4.4);
+VALUES (41912, 20321, 30028, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5917, 2329, 20, 1, 4.4);
+VALUES (41913, 20321, 30029, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5918, 2329, 34, 1, 4.5);
+VALUES (41914, 20321, 30030, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5919, 2329, 19, 2, 4.5);
+VALUES (41915, 20321, 30028, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5920, 2329, 20, 2, 4.4);
+VALUES (41916, 20321, 30029, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5921, 2329, 34, 2, 4.7);
+VALUES (41917, 20321, 30030, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5922, 2330, 19, 1, 4.3);
+VALUES (41918, 20322, 30028, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5923, 2330, 20, 1, 4.9);
+VALUES (41919, 20322, 30029, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5924, 2330, 34, 1, 4.1);
+VALUES (41920, 20322, 30030, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5925, 2330, 19, 2, 4.4);
+VALUES (41921, 20322, 30028, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5926, 2330, 20, 2, 4.8);
+VALUES (41922, 20322, 30029, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5927, 2330, 34, 2, 4.1);
+VALUES (41923, 20322, 30030, 2, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5928, 2331, 19, 1, 4.0);
+VALUES (41924, 20323, 30028, 1, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5929, 2331, 20, 1, 4.5);
+VALUES (41925, 20323, 30029, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5930, 2331, 34, 1, 3.9);
+VALUES (41926, 20323, 30030, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5931, 2331, 19, 2, 4.0);
+VALUES (41927, 20323, 30028, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5932, 2331, 20, 2, 4.6);
+VALUES (41928, 20323, 30029, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5933, 2331, 34, 2, 3.8);
+VALUES (41929, 20323, 30030, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5934, 2332, 21, 1, 4.6);
+VALUES (41930, 20324, 30031, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5935, 2332, 22, 1, 4.8);
+VALUES (41931, 20324, 30032, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5936, 2332, 35, 1, 4.2);
+VALUES (41932, 20324, 30033, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5937, 2332, 21, 2, 4.3);
+VALUES (41933, 20324, 30031, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5938, 2332, 22, 2, 4.7);
+VALUES (41934, 20324, 30032, 2, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5939, 2332, 35, 2, 3.9);
+VALUES (41935, 20324, 30033, 2, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5940, 2333, 21, 1, 5.9);
+VALUES (41936, 20325, 30031, 1, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5941, 2333, 22, 1, 5.8);
+VALUES (41937, 20325, 30032, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5942, 2333, 35, 1, 5.9);
+VALUES (41938, 20325, 30033, 1, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5943, 2333, 21, 2, 5.8);
+VALUES (41939, 20325, 30031, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5944, 2333, 22, 2, 5.8);
+VALUES (41940, 20325, 30032, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5945, 2333, 35, 2, 5.6);
+VALUES (41941, 20325, 30033, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5946, 2334, 21, 1, 4.6);
+VALUES (41942, 20326, 30031, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5947, 2334, 22, 1, 5.3);
+VALUES (41943, 20326, 30032, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5948, 2334, 35, 1, 4.7);
+VALUES (41944, 20326, 30033, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5949, 2334, 21, 2, 5.0);
+VALUES (41945, 20326, 30031, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5950, 2334, 22, 2, 5.4);
+VALUES (41946, 20326, 30032, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5951, 2334, 35, 2, 4.8);
+VALUES (41947, 20326, 30033, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5952, 2335, 21, 1, 4.5);
+VALUES (41948, 20327, 30031, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5953, 2335, 22, 1, 4.3);
+VALUES (41949, 20327, 30032, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5954, 2335, 35, 1, 4.3);
+VALUES (41950, 20327, 30033, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5955, 2335, 21, 2, 4.8);
+VALUES (41951, 20327, 30031, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5956, 2335, 22, 2, 4.9);
+VALUES (41952, 20327, 30032, 2, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5957, 2335, 35, 2, 4.5);
+VALUES (41953, 20327, 30033, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5958, 2336, 21, 1, 3.2);
+VALUES (41954, 20328, 30031, 1, 3.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5959, 2336, 22, 1, 3.4);
+VALUES (41955, 20328, 30032, 1, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5960, 2336, 35, 1, 3.6);
+VALUES (41956, 20328, 30033, 1, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5961, 2336, 21, 2, 3.5);
+VALUES (41957, 20328, 30031, 2, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5962, 2336, 22, 2, 3.5);
+VALUES (41958, 20328, 30032, 2, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5963, 2336, 35, 2, 3.8);
+VALUES (41959, 20328, 30033, 2, 3.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5964, 2337, 21, 1, 3.4);
+VALUES (41960, 20329, 30031, 1, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5965, 2337, 22, 1, 2.8);
+VALUES (41961, 20329, 30032, 1, 2.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5966, 2337, 35, 1, 3.4);
+VALUES (41962, 20329, 30033, 1, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5967, 2337, 21, 2, 3.7);
+VALUES (41963, 20329, 30031, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5968, 2337, 22, 2, 3.3);
+VALUES (41964, 20329, 30032, 2, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5969, 2337, 35, 2, 3.9);
+VALUES (41965, 20329, 30033, 2, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5970, 2338, 21, 1, 5.2);
+VALUES (41966, 20330, 30031, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5971, 2338, 22, 1, 4.9);
+VALUES (41967, 20330, 30032, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5972, 2338, 35, 1, 5.4);
+VALUES (41968, 20330, 30033, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5973, 2338, 21, 2, 5.3);
+VALUES (41969, 20330, 30031, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5974, 2338, 22, 2, 4.8);
+VALUES (41970, 20330, 30032, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5975, 2338, 35, 2, 5.4);
+VALUES (41971, 20330, 30033, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5976, 2339, 21, 1, 5.8);
+VALUES (41972, 20331, 30031, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5977, 2339, 22, 1, 5.1);
+VALUES (41973, 20331, 30032, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5978, 2339, 35, 1, 5.7);
+VALUES (41974, 20331, 30033, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5979, 2339, 21, 2, 6.2);
+VALUES (41975, 20331, 30031, 2, 6.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5980, 2339, 22, 2, 5.6);
+VALUES (41976, 20331, 30032, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5981, 2339, 35, 2, 6.3);
+VALUES (41977, 20331, 30033, 2, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5982, 2340, 21, 1, 5.5);
+VALUES (41978, 20332, 30031, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5983, 2340, 22, 1, 4.7);
+VALUES (41979, 20332, 30032, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5984, 2340, 35, 1, 4.9);
+VALUES (41980, 20332, 30033, 1, 4.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5985, 2340, 21, 2, 5.2);
+VALUES (41981, 20332, 30031, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5986, 2340, 22, 2, 4.2);
+VALUES (41982, 20332, 30032, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5987, 2340, 35, 2, 4.4);
+VALUES (41983, 20332, 30033, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5988, 2341, 21, 1, 6.3);
+VALUES (41984, 20333, 30031, 1, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5989, 2341, 22, 1, 6.5);
+VALUES (41985, 20333, 30032, 1, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5990, 2341, 35, 1, 6.6);
+VALUES (41986, 20333, 30033, 1, 6.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5991, 2341, 21, 2, 6.1);
+VALUES (41987, 20333, 30031, 2, 6.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5992, 2341, 22, 2, 6.6);
+VALUES (41988, 20333, 30032, 2, 6.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5993, 2341, 35, 2, 6.5);
+VALUES (41989, 20333, 30033, 2, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4063, 2017, 21, 1, 5.2);
+VALUES (41990, 20334, 30031, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4064, 2017, 22, 1, 5.7);
+VALUES (41991, 20334, 30032, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5994, 2017, 35, 1, 5.2);
+VALUES (41992, 20334, 30033, 1, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4065, 2017, 21, 2, 5.4);
+VALUES (41993, 20334, 30031, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (4066, 2017, 22, 2, 5.8);
+VALUES (41994, 20334, 30032, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5995, 2017, 35, 2, 5.5);
+VALUES (41995, 20334, 30033, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5996, 2342, 21, 1, 4.3);
+VALUES (41996, 20335, 30031, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5997, 2342, 22, 1, 4.4);
+VALUES (41997, 20335, 30032, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5998, 2342, 35, 1, 3.7);
+VALUES (41998, 20335, 30033, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (5999, 2342, 21, 2, 4.4);
+VALUES (41999, 20335, 30031, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6000, 2342, 22, 2, 4.5);
+VALUES (42000, 20335, 30032, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6001, 2342, 35, 2, 3.7);
+VALUES (42001, 20335, 30033, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6002, 2344, 21, 1, 4.4);
+VALUES (42002, 20336, 30031, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6003, 2344, 22, 1, 4.5);
+VALUES (42003, 20336, 30032, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6004, 2344, 35, 1, 4.7);
+VALUES (42004, 20336, 30033, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6005, 2344, 21, 2, 4.1);
+VALUES (42005, 20336, 30031, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6006, 2344, 22, 2, 4.5);
+VALUES (42006, 20336, 30032, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6007, 2344, 35, 2, 4.5);
+VALUES (42007, 20336, 30033, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6008, 2345, 21, 1, 5.5);
+VALUES (42008, 20337, 30031, 1, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6009, 2345, 22, 1, 5.8);
+VALUES (42009, 20337, 30032, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6010, 2345, 35, 1, 5.6);
+VALUES (42010, 20337, 30033, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6011, 2345, 21, 2, 5.9);
+VALUES (42011, 20337, 30031, 2, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6012, 2345, 22, 2, 5.9);
+VALUES (42012, 20337, 30032, 2, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6013, 2345, 35, 2, 5.7);
+VALUES (42013, 20337, 30033, 2, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6014, 2351, 23, 1, 7.0);
+VALUES (42014, 20338, 30034, 1, 7.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6015, 2351, 24, 1, 6.5);
+VALUES (42015, 20338, 30035, 1, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6016, 2351, 36, 1, 6.5);
+VALUES (42016, 20338, 30036, 1, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6017, 2351, 23, 2, 7.0);
+VALUES (42017, 20338, 30034, 2, 7.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6018, 2351, 24, 2, 6.7);
+VALUES (42018, 20338, 30035, 2, 6.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6019, 2351, 36, 2, 6.5);
+VALUES (42019, 20338, 30036, 2, 6.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6020, 2346, 23, 1, 4.6);
+VALUES (42020, 20339, 30034, 1, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6021, 2346, 24, 1, 4.4);
+VALUES (42021, 20339, 30035, 1, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6022, 2346, 36, 1, 3.7);
+VALUES (42022, 20339, 30036, 1, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6023, 2346, 23, 2, 4.4);
+VALUES (42023, 20339, 30034, 2, 4.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6024, 2346, 24, 2, 4.2);
+VALUES (42024, 20339, 30035, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6025, 2346, 36, 2, 3.5);
+VALUES (42025, 20339, 30036, 2, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6026, 2347, 23, 1, 5.4);
+VALUES (42026, 20340, 30034, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6027, 2347, 24, 1, 4.8);
+VALUES (42027, 20340, 30035, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6028, 2347, 36, 1, 5.7);
+VALUES (42028, 20340, 30036, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6029, 2347, 23, 2, 5.4);
+VALUES (42029, 20340, 30034, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6030, 2347, 24, 2, 4.8);
+VALUES (42030, 20340, 30035, 2, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6031, 2347, 36, 2, 5.3);
+VALUES (42031, 20340, 30036, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6032, 2348, 23, 1, 4.1);
+VALUES (42032, 20341, 30034, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6033, 2348, 24, 1, 4.3);
+VALUES (42033, 20341, 30035, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6034, 2348, 36, 1, 4.1);
+VALUES (42034, 20341, 30036, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6035, 2348, 23, 2, 4.0);
+VALUES (42035, 20341, 30034, 2, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6036, 2348, 24, 2, 4.1);
+VALUES (42036, 20341, 30035, 2, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6037, 2348, 36, 2, 4.2);
+VALUES (42037, 20341, 30036, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6038, 2349, 23, 1, 5.4);
+VALUES (42038, 20342, 30034, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6039, 2349, 24, 1, 5.1);
+VALUES (42039, 20342, 30035, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6040, 2349, 36, 1, 5.9);
+VALUES (42040, 20342, 30036, 1, 5.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6041, 2349, 23, 2, 5.6);
+VALUES (42041, 20342, 30034, 2, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6042, 2349, 24, 2, 5.3);
+VALUES (42042, 20342, 30035, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6043, 2349, 36, 2, 5.8);
+VALUES (42043, 20342, 30036, 2, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6044, 2350, 23, 1, 5.2);
+VALUES (42044, 20343, 30034, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6045, 2350, 24, 1, 5.2);
+VALUES (42045, 20343, 30035, 1, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6046, 2350, 36, 1, 5.1);
+VALUES (42046, 20343, 30036, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6047, 2350, 23, 2, 5.4);
+VALUES (42047, 20343, 30034, 2, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6048, 2350, 24, 2, 5.3);
+VALUES (42048, 20343, 30035, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6049, 2350, 36, 2, 5.3);
+VALUES (42049, 20343, 30036, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6050, 2352, 23, 1, 3.4);
+VALUES (42050, 20344, 30034, 1, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6051, 2352, 24, 1, 3.4);
+VALUES (42051, 20344, 30035, 1, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6052, 2352, 36, 1, 3.3);
+VALUES (42052, 20344, 30036, 1, 3.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6053, 2352, 23, 2, 3.4);
+VALUES (42053, 20344, 30034, 2, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6054, 2352, 24, 2, 3.4);
+VALUES (42054, 20344, 30035, 2, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6055, 2352, 36, 2, 3.1);
+VALUES (42055, 20344, 30036, 2, 3.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6056, 2353, 23, 1, 3.4);
+VALUES (42056, 20345, 30034, 1, 3.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6057, 2353, 24, 1, 3.5);
+VALUES (42057, 20345, 30035, 1, 3.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6058, 2353, 36, 1, 3.7);
+VALUES (42058, 20345, 30036, 1, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6059, 2353, 23, 2, 3.6);
+VALUES (42059, 20345, 30034, 2, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6060, 2353, 24, 2, 3.6);
+VALUES (42060, 20345, 30035, 2, 3.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6061, 2353, 36, 2, 3.9);
+VALUES (42061, 20345, 30036, 2, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6062, 2354, 23, 1, 4.2);
+VALUES (42062, 20346, 30034, 1, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6063, 2354, 24, 1, 4.7);
+VALUES (42063, 20346, 30035, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6064, 2354, 36, 1, 4.1);
+VALUES (42064, 20346, 30036, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6065, 2354, 23, 2, 3.9);
+VALUES (42065, 20346, 30034, 2, 3.9);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6066, 2354, 24, 2, 4.3);
+VALUES (42066, 20346, 30035, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6067, 2354, 36, 2, 3.7);
+VALUES (42067, 20346, 30036, 2, 3.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6068, 2355, 23, 1, 5.1);
+VALUES (42068, 20347, 30034, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6069, 2355, 24, 1, 4.0);
+VALUES (42069, 20347, 30035, 1, 4.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6070, 2355, 36, 1, 4.1);
+VALUES (42070, 20347, 30036, 1, 4.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6071, 2355, 23, 2, 5.1);
+VALUES (42071, 20347, 30034, 2, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6072, 2355, 24, 2, 4.2);
+VALUES (42072, 20347, 30035, 2, 4.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6073, 2355, 36, 2, 4.3);
+VALUES (42073, 20347, 30036, 2, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6074, 2357, 23, 1, 4.7);
+VALUES (42074, 20348, 30034, 1, 4.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6075, 2357, 24, 1, 4.3);
+VALUES (42075, 20348, 30035, 1, 4.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6076, 2357, 36, 1, 4.5);
+VALUES (42076, 20348, 30036, 1, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6077, 2357, 23, 2, 5.0);
+VALUES (42077, 20348, 30034, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6078, 2357, 24, 2, 4.5);
+VALUES (42078, 20348, 30035, 2, 4.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6079, 2357, 36, 2, 4.6);
+VALUES (42079, 20348, 30036, 2, 4.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6080, 2358, 23, 1, 6.0);
+VALUES (42080, 20349, 30034, 1, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6081, 2358, 24, 1, 5.8);
+VALUES (42081, 20349, 30035, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6082, 2358, 36, 1, 5.8);
+VALUES (42082, 20349, 30036, 1, 5.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6083, 2358, 23, 2, 6.3);
+VALUES (42083, 20349, 30034, 2, 6.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6084, 2358, 24, 2, 6.0);
+VALUES (42084, 20349, 30035, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6085, 2358, 36, 2, 6.0);
+VALUES (42085, 20349, 30036, 2, 6.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6086, 2359, 23, 1, 5.7);
+VALUES (42086, 20350, 30034, 1, 5.7);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6087, 2359, 24, 1, 5.6);
+VALUES (42087, 20350, 30035, 1, 5.6);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6088, 2359, 36, 1, 5.4);
+VALUES (42088, 20350, 30036, 1, 5.4);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6089, 2359, 23, 2, 5.2);
+VALUES (42089, 20350, 30034, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6090, 2359, 24, 2, 5.3);
+VALUES (42090, 20350, 30035, 2, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6091, 2359, 36, 2, 5.2);
+VALUES (42091, 20350, 30036, 2, 5.2);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6092, 2360, 23, 1, 4.8);
+VALUES (42092, 20351, 30034, 1, 4.8);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6093, 2360, 24, 1, 5.3);
+VALUES (42093, 20351, 30035, 1, 5.3);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6094, 2360, 36, 1, 5.1);
+VALUES (42094, 20351, 30036, 1, 5.1);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6095, 2360, 23, 2, 5.0);
+VALUES (42095, 20351, 30034, 2, 5.0);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6096, 2360, 24, 2, 5.5);
+VALUES (42096, 20351, 30035, 2, 5.5);
 
 INSERT INTO RENDIMIENTO_ACADEMICO (id_rendimiento, id_matricula, id_asignatura, semestre, promedio)
-VALUES (6097, 2360, 36, 2, 5.5);
+VALUES (42097, 20351, 30036, 2, 5.5);
 
 /* ============================================================
    INSERTS - DIAGNOSTICO_ESTUDIANTE
    ============================================================ */
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5034, 2018, 1, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50001, 20001, 1, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5035, 2018, 2, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50002, 20001, 2, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5036, 2019, 1, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50003, 20002, 1, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5037, 2019, 2, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50004, 20002, 2, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5038, 2020, 1, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50005, 20003, 1, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5039, 2020, 2, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50006, 20003, 2, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5040, 2021, 1, 'MEDIO', 'ALTO', 'BAJO');
+VALUES (50007, 20004, 1, 'MEDIO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5041, 2021, 2, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50008, 20004, 2, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5042, 2022, 1, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50009, 20005, 1, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5043, 2022, 2, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50010, 20005, 2, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5044, 2023, 1, 'BAJO', 'MEDIO', 'BAJO');
+VALUES (50011, 20006, 1, 'BAJO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5045, 2023, 2, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50012, 20006, 2, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5046, 2024, 1, 'BAJO', 'ALTO', 'MEDIO');
+VALUES (50013, 20007, 1, 'BAJO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5047, 2024, 2, 'BAJO', 'ALTO', 'MEDIO');
+VALUES (50014, 20007, 2, 'BAJO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5048, 2025, 1, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50015, 20008, 1, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5049, 2025, 2, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50016, 20008, 2, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5050, 2026, 1, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50017, 20009, 1, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5051, 2026, 2, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50018, 20009, 2, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5052, 2027, 1, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50019, 20010, 1, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5053, 2027, 2, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50020, 20010, 2, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5054, 2028, 1, 'ALTO', 'ALTO', 'MEDIO');
+VALUES (50021, 20011, 1, 'ALTO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5055, 2028, 2, 'ALTO', 'ALTO', 'MEDIO');
+VALUES (50022, 20011, 2, 'ALTO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5056, 2029, 1, 'ALTO', 'ALTO', 'BAJO');
+VALUES (50023, 20012, 1, 'ALTO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5057, 2029, 2, 'ALTO', 'ALTO', 'BAJO');
+VALUES (50024, 20012, 2, 'ALTO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5058, 2030, 1, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50025, 20013, 1, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5059, 2030, 2, 'BAJO', 'ALTO', 'MEDIO');
+VALUES (50026, 20013, 2, 'BAJO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5060, 2031, 1, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50027, 20014, 1, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5061, 2031, 2, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50028, 20014, 2, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5062, 2032, 1, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50029, 20015, 1, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5063, 2032, 2, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50030, 20015, 2, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5064, 2033, 1, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50031, 20016, 1, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5065, 2033, 2, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50032, 20016, 2, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5066, 2034, 1, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50033, 20017, 1, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5067, 2034, 2, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50034, 20017, 2, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5068, 2035, 1, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50035, 20018, 1, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5069, 2035, 2, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50036, 20018, 2, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5070, 2036, 1, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50037, 20019, 1, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5071, 2036, 2, 'MEDIO', 'ALTO', 'BAJO');
+VALUES (50038, 20019, 2, 'MEDIO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5072, 2037, 1, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50039, 20020, 1, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5073, 2037, 2, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50040, 20020, 2, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5074, 2039, 1, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50041, 20021, 1, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5075, 2039, 2, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50042, 20021, 2, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5076, 2040, 1, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50043, 20022, 1, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5077, 2040, 2, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50044, 20022, 2, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5078, 2041, 1, 'BAJO', 'MEDIO', 'ALTO');
+VALUES (50045, 20023, 1, 'BAJO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5079, 2041, 2, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50046, 20023, 2, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5080, 2042, 1, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50047, 20024, 1, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5081, 2042, 2, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50048, 20024, 2, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5082, 2043, 1, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50049, 20025, 1, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5083, 2043, 2, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50050, 20025, 2, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5084, 2044, 1, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50051, 20026, 1, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5085, 2044, 2, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50052, 20026, 2, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5086, 2045, 1, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50053, 20027, 1, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5087, 2045, 2, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50054, 20027, 2, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5088, 2046, 1, 'BAJO', 'MEDIO', 'ALTO');
+VALUES (50055, 20028, 1, 'BAJO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5089, 2046, 2, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50056, 20028, 2, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5090, 2047, 1, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50057, 20029, 1, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5091, 2047, 2, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50058, 20029, 2, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5092, 2048, 1, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50059, 20030, 1, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5093, 2048, 2, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50060, 20030, 2, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5094, 2049, 1, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50061, 20031, 1, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5095, 2049, 2, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50062, 20031, 2, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5096, 2050, 1, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50063, 20032, 1, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5097, 2050, 2, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50064, 20032, 2, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5098, 2051, 1, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50065, 20033, 1, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5099, 2051, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50066, 20033, 2, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5100, 2052, 1, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50067, 20034, 1, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5101, 2052, 2, 'BAJO', 'ALTO', 'MEDIO');
+VALUES (50068, 20034, 2, 'BAJO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5102, 2053, 1, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50069, 20035, 1, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5103, 2053, 2, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50070, 20035, 2, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5104, 2054, 1, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50071, 20036, 1, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5105, 2054, 2, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50072, 20036, 2, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5106, 2055, 1, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50073, 20037, 1, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5107, 2055, 2, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50074, 20037, 2, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5108, 2056, 1, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50075, 20038, 1, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5109, 2056, 2, 'BAJO', 'ALTO', 'MEDIO');
+VALUES (50076, 20038, 2, 'BAJO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5110, 2057, 1, 'ALTO', 'ALTO', 'BAJO');
+VALUES (50077, 20039, 1, 'ALTO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5111, 2057, 2, 'ALTO', 'ALTO', 'BAJO');
+VALUES (50078, 20039, 2, 'ALTO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5112, 2058, 1, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50079, 20040, 1, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5113, 2058, 2, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50080, 20040, 2, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5114, 2059, 1, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50081, 20041, 1, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5115, 2059, 2, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50082, 20041, 2, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5116, 2060, 1, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50083, 20042, 1, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5117, 2060, 2, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50084, 20042, 2, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5118, 2061, 1, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50085, 20043, 1, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5119, 2061, 2, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50086, 20043, 2, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5120, 2062, 1, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50087, 20044, 1, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5121, 2062, 2, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50088, 20044, 2, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5122, 2063, 1, 'MEDIO', 'BAJO', 'BAJO');
+VALUES (50089, 20045, 1, 'MEDIO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5123, 2063, 2, 'MEDIO', 'BAJO', 'BAJO');
+VALUES (50090, 20045, 2, 'MEDIO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5124, 2064, 1, 'BAJO', 'MEDIO', 'BAJO');
+VALUES (50091, 20046, 1, 'BAJO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5125, 2064, 2, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50092, 20046, 2, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5126, 2065, 1, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50093, 20047, 1, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5127, 2065, 2, 'ALTO', 'ALTO', 'MEDIO');
+VALUES (50094, 20047, 2, 'ALTO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5128, 2066, 1, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50095, 20048, 1, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5129, 2066, 2, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50096, 20048, 2, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5130, 2067, 1, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50097, 20049, 1, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5131, 2067, 2, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50098, 20049, 2, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5132, 2068, 1, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50099, 20050, 1, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5133, 2068, 2, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50100, 20050, 2, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5134, 2069, 1, 'MEDIO', 'ALTO', 'BAJO');
+VALUES (50101, 20051, 1, 'MEDIO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5135, 2069, 2, 'MEDIO', 'ALTO', 'BAJO');
+VALUES (50102, 20051, 2, 'MEDIO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5136, 2070, 1, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50103, 20052, 1, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5137, 2070, 2, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50104, 20052, 2, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5138, 2071, 1, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50105, 20053, 1, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5139, 2071, 2, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50106, 20053, 2, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5140, 2072, 1, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50107, 20054, 1, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5141, 2072, 2, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50108, 20054, 2, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5142, 2073, 1, 'MEDIO', 'ALTO', 'BAJO');
+VALUES (50109, 20055, 1, 'MEDIO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5143, 2073, 2, 'MEDIO', 'ALTO', 'BAJO');
+VALUES (50110, 20055, 2, 'MEDIO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5144, 2074, 1, 'MEDIO', 'BAJO', 'BAJO');
+VALUES (50111, 20056, 1, 'MEDIO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5145, 2074, 2, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50112, 20056, 2, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5146, 2075, 1, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50113, 20057, 1, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5147, 2075, 2, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50114, 20057, 2, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5148, 2076, 1, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50115, 20058, 1, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5149, 2076, 2, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50116, 20058, 2, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5150, 2077, 1, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50117, 20059, 1, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5151, 2077, 2, 'MEDIO', 'ALTO', 'BAJO');
+VALUES (50118, 20059, 2, 'MEDIO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5152, 2079, 1, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50119, 20060, 1, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5153, 2079, 2, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50120, 20060, 2, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5154, 2080, 1, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50121, 20061, 1, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5155, 2080, 2, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50122, 20061, 2, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5156, 2081, 1, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50123, 20062, 1, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5157, 2081, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50124, 20062, 2, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5158, 2082, 1, 'MEDIO', 'BAJO', 'BAJO');
+VALUES (50125, 20063, 1, 'MEDIO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5159, 2082, 2, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50126, 20063, 2, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5160, 2083, 1, 'BAJO', 'MEDIO', 'BAJO');
+VALUES (50127, 20064, 1, 'BAJO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5161, 2083, 2, 'BAJO', 'MEDIO', 'BAJO');
+VALUES (50128, 20064, 2, 'BAJO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5162, 2084, 1, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50129, 20065, 1, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5163, 2084, 2, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50130, 20065, 2, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5164, 2085, 1, 'BAJO', 'BAJO', 'ALTO');
+VALUES (50131, 20066, 1, 'BAJO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5165, 2085, 2, 'BAJO', 'MEDIO', 'ALTO');
+VALUES (50132, 20066, 2, 'BAJO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5166, 2086, 1, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50133, 20067, 1, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5167, 2086, 2, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50134, 20067, 2, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5168, 2087, 1, 'ALTO', 'ALTO', 'MEDIO');
+VALUES (50135, 20068, 1, 'ALTO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5169, 2087, 2, 'ALTO', 'ALTO', 'MEDIO');
+VALUES (50136, 20068, 2, 'ALTO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5170, 2088, 1, 'ALTO', 'ALTO', 'BAJO');
+VALUES (50137, 20069, 1, 'ALTO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5171, 2088, 2, 'ALTO', 'ALTO', 'BAJO');
+VALUES (50138, 20069, 2, 'ALTO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5172, 2089, 1, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50139, 20070, 1, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5173, 2089, 2, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50140, 20070, 2, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5174, 2090, 1, 'BAJO', 'MEDIO', 'BAJO');
+VALUES (50141, 20071, 1, 'BAJO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5175, 2090, 2, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50142, 20071, 2, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5176, 2091, 1, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50143, 20072, 1, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5177, 2091, 2, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50144, 20072, 2, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5178, 2092, 1, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50145, 20073, 1, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5179, 2092, 2, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50146, 20073, 2, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5001, 2001, 1, 'BAJO', 'BAJO', 'BAJO');
+VALUES (50147, 20074, 1, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5002, 2001, 2, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50148, 20074, 2, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5180, 2093, 1, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50149, 20075, 1, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5181, 2093, 2, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50150, 20075, 2, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5182, 2094, 1, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50151, 20076, 1, 'BAJO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5183, 2094, 2, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50152, 20076, 2, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5184, 2095, 1, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50153, 20077, 1, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5185, 2095, 2, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50154, 20077, 2, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5186, 2096, 1, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50155, 20078, 1, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5187, 2096, 2, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50156, 20078, 2, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5188, 2097, 1, 'BAJO', 'MEDIO', 'BAJO');
+VALUES (50157, 20079, 1, 'BAJO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5189, 2097, 2, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50158, 20079, 2, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5190, 2098, 1, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50159, 20080, 1, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5191, 2098, 2, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50160, 20080, 2, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5192, 2099, 1, 'BAJO', 'BAJO', 'ALTO');
+VALUES (50161, 20081, 1, 'BAJO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5193, 2099, 2, 'BAJO', 'BAJO', 'ALTO');
+VALUES (50162, 20081, 2, 'BAJO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5194, 2100, 1, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50163, 20082, 1, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5195, 2100, 2, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50164, 20082, 2, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5196, 2101, 1, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50165, 20083, 1, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5197, 2101, 2, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50166, 20083, 2, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5198, 2102, 1, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50167, 20084, 1, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5199, 2102, 2, 'BAJO', 'ALTO', 'MEDIO');
+VALUES (50168, 20084, 2, 'BAJO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5200, 2103, 1, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50169, 20085, 1, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5201, 2103, 2, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50170, 20085, 2, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5202, 2104, 1, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50171, 20086, 1, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5203, 2104, 2, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50172, 20086, 2, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5204, 2105, 1, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50173, 20087, 1, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5205, 2105, 2, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50174, 20087, 2, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5206, 2106, 1, 'BAJO', 'ALTO', 'MEDIO');
+VALUES (50175, 20088, 1, 'BAJO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5207, 2106, 2, 'BAJO', 'ALTO', 'MEDIO');
+VALUES (50176, 20088, 2, 'BAJO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5005, 2003, 1, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50177, 20089, 1, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5006, 2003, 2, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50178, 20089, 2, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5208, 2108, 1, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50179, 20090, 1, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5209, 2108, 2, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50180, 20090, 2, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5210, 2109, 1, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50181, 20091, 1, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5211, 2109, 2, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50182, 20091, 2, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5212, 2110, 1, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50183, 20092, 1, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5213, 2110, 2, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50184, 20092, 2, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5013, 2007, 1, 'BAJO', 'BAJO', 'BAJO');
+VALUES (50185, 20093, 1, 'BAJO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5014, 2007, 2, 'BAJO', 'BAJO', 'BAJO');
+VALUES (50186, 20093, 2, 'BAJO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5214, 2111, 1, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50187, 20094, 1, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5215, 2111, 2, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50188, 20094, 2, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5216, 2112, 1, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50189, 20095, 1, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5217, 2112, 2, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50190, 20095, 2, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5218, 2113, 1, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50191, 20096, 1, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5219, 2113, 2, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50192, 20096, 2, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5220, 2114, 1, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50193, 20097, 1, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5221, 2114, 2, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50194, 20097, 2, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5222, 2115, 1, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50195, 20098, 1, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5223, 2115, 2, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50196, 20098, 2, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5224, 2116, 1, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50197, 20099, 1, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5225, 2116, 2, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50198, 20099, 2, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5226, 2117, 1, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50199, 20100, 1, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5227, 2117, 2, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50200, 20100, 2, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5228, 2118, 1, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50201, 20101, 1, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5229, 2118, 2, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50202, 20101, 2, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5230, 2119, 1, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50203, 20102, 1, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5231, 2119, 2, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50204, 20102, 2, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5017, 2009, 1, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50205, 20103, 1, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5018, 2009, 2, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50206, 20103, 2, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5232, 2120, 1, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50207, 20104, 1, 'MEDIO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5233, 2120, 2, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50208, 20104, 2, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5234, 2121, 1, 'MEDIO', 'BAJO', 'BAJO');
+VALUES (50209, 20105, 1, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5235, 2121, 2, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50210, 20105, 2, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5236, 2122, 1, 'BAJO', 'BAJO', 'BAJO');
+VALUES (50211, 20106, 1, 'BAJO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5237, 2122, 2, 'BAJO', 'BAJO', 'BAJO');
+VALUES (50212, 20106, 2, 'BAJO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5238, 2123, 1, 'BAJO', 'MEDIO', 'BAJO');
+VALUES (50213, 20107, 1, 'BAJO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5239, 2123, 2, 'BAJO', 'MEDIO', 'BAJO');
+VALUES (50214, 20107, 2, 'BAJO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5240, 2124, 1, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50215, 20108, 1, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5241, 2124, 2, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50216, 20108, 2, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5009, 2005, 1, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50217, 20109, 1, 'MEDIO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5010, 2005, 2, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50218, 20109, 2, 'BAJO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5242, 2125, 1, 'BAJO', 'BAJO', 'BAJO');
+VALUES (50219, 20110, 1, 'BAJO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5243, 2125, 2, 'BAJO', 'BAJO', 'BAJO');
+VALUES (50220, 20110, 2, 'BAJO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5244, 2126, 1, 'MEDIO', 'ALTO', 'BAJO');
+VALUES (50221, 20111, 1, 'ALTO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5245, 2126, 2, 'BAJO', 'MEDIO', 'BAJO');
+VALUES (50222, 20111, 2, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5246, 2127, 1, 'ALTO', 'ALTO', 'MEDIO');
+VALUES (50223, 20112, 1, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5247, 2127, 2, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50224, 20112, 2, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5248, 2128, 1, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50225, 20113, 1, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5249, 2128, 2, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50226, 20113, 2, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5250, 2129, 1, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50227, 20114, 1, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5251, 2129, 2, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50228, 20114, 2, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5252, 2130, 1, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50229, 20115, 1, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5253, 2130, 2, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50230, 20115, 2, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5254, 2131, 1, 'BAJO', 'ALTO', 'MEDIO');
+VALUES (50231, 20116, 1, 'BAJO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5255, 2131, 2, 'BAJO', 'ALTO', 'MEDIO');
+VALUES (50232, 20116, 2, 'BAJO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5256, 2132, 1, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50233, 20117, 1, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5257, 2132, 2, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50234, 20117, 2, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5258, 2133, 1, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50235, 20118, 1, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5259, 2133, 2, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50236, 20118, 2, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5260, 2134, 1, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50237, 20119, 1, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5261, 2134, 2, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50238, 20119, 2, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5262, 2135, 1, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50239, 20120, 1, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5263, 2135, 2, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50240, 20120, 2, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5264, 2136, 1, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50241, 20121, 1, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5265, 2136, 2, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50242, 20121, 2, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5266, 2137, 1, 'ALTO', 'ALTO', 'MEDIO');
+VALUES (50243, 20122, 1, 'ALTO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5267, 2137, 2, 'ALTO', 'ALTO', 'MEDIO');
+VALUES (50244, 20122, 2, 'ALTO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5268, 2139, 1, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50245, 20123, 1, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5269, 2139, 2, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50246, 20123, 2, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5270, 2140, 1, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50247, 20124, 1, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5271, 2140, 2, 'BAJO', 'BAJO', 'ALTO');
+VALUES (50248, 20124, 2, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5272, 2141, 1, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50249, 20125, 1, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5273, 2141, 2, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50250, 20125, 2, 'BAJO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5274, 2142, 1, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50251, 20126, 1, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5275, 2142, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50252, 20126, 2, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5021, 2011, 1, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50253, 20127, 1, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5022, 2011, 2, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50254, 20127, 2, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5276, 2143, 1, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50255, 20128, 1, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5277, 2143, 2, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50256, 20128, 2, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5278, 2144, 1, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50257, 20129, 1, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5279, 2144, 2, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50258, 20129, 2, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5280, 2145, 1, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50259, 20130, 1, 'BAJO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5281, 2145, 2, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50260, 20130, 2, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5282, 2146, 1, 'BAJO', 'BAJO', 'ALTO');
+VALUES (50261, 20131, 1, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5283, 2146, 2, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50262, 20131, 2, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5284, 2147, 1, 'BAJO', 'BAJO', 'ALTO');
+VALUES (50263, 20132, 1, 'BAJO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5285, 2147, 2, 'BAJO', 'BAJO', 'ALTO');
+VALUES (50264, 20132, 2, 'BAJO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5286, 2148, 1, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50265, 20133, 1, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5287, 2148, 2, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50266, 20133, 2, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5288, 2149, 1, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50267, 20134, 1, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5289, 2149, 2, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50268, 20134, 2, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5290, 2150, 1, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50269, 20135, 1, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5291, 2150, 2, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50270, 20135, 2, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5292, 2151, 1, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50271, 20136, 1, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5293, 2151, 2, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50272, 20136, 2, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5294, 2152, 1, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50273, 20137, 1, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5295, 2152, 2, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50274, 20137, 2, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5296, 2153, 1, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50275, 20138, 1, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5297, 2153, 2, 'BAJO', 'MEDIO', 'ALTO');
+VALUES (50276, 20138, 2, 'BAJO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5298, 2154, 1, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50277, 20139, 1, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5299, 2154, 2, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50278, 20139, 2, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5300, 2155, 1, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50279, 20140, 1, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5301, 2155, 2, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50280, 20140, 2, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5302, 2156, 1, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50281, 20141, 1, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5303, 2156, 2, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50282, 20141, 2, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5304, 2158, 1, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50283, 20142, 1, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5305, 2158, 2, 'MEDIO', 'BAJO', 'BAJO');
+VALUES (50284, 20142, 2, 'MEDIO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5306, 2159, 1, 'MEDIO', 'ALTO', 'BAJO');
+VALUES (50285, 20143, 1, 'MEDIO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5307, 2159, 2, 'MEDIO', 'ALTO', 'BAJO');
+VALUES (50286, 20143, 2, 'MEDIO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5308, 2160, 1, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50287, 20144, 1, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5309, 2160, 2, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50288, 20144, 2, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5310, 2161, 1, 'MEDIO', 'BAJO', 'BAJO');
+VALUES (50289, 20145, 1, 'MEDIO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5311, 2161, 2, 'BAJO', 'BAJO', 'BAJO');
+VALUES (50290, 20145, 2, 'BAJO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5312, 2162, 1, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50291, 20146, 1, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5313, 2162, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50292, 20146, 2, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5314, 2163, 1, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50293, 20147, 1, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5315, 2163, 2, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50294, 20147, 2, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5316, 2164, 1, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50295, 20148, 1, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5317, 2164, 2, 'ALTO', 'ALTO', 'MEDIO');
+VALUES (50296, 20148, 2, 'ALTO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5318, 2165, 1, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50297, 20149, 1, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5319, 2165, 2, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50298, 20149, 2, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5320, 2166, 1, 'ALTO', 'ALTO', 'MEDIO');
+VALUES (50299, 20150, 1, 'ALTO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5321, 2166, 2, 'ALTO', 'ALTO', 'MEDIO');
+VALUES (50300, 20150, 2, 'ALTO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5322, 2167, 1, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50301, 20151, 1, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5323, 2167, 2, 'BAJO', 'ALTO', 'MEDIO');
+VALUES (50302, 20151, 2, 'BAJO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5324, 2168, 1, 'BAJO', 'MEDIO', 'ALTO');
+VALUES (50303, 20152, 1, 'BAJO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5325, 2168, 2, 'BAJO', 'MEDIO', 'ALTO');
+VALUES (50304, 20152, 2, 'BAJO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5326, 2169, 1, 'MEDIO', 'BAJO', 'BAJO');
+VALUES (50305, 20153, 1, 'MEDIO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5327, 2169, 2, 'MEDIO', 'BAJO', 'BAJO');
+VALUES (50306, 20153, 2, 'MEDIO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5328, 2170, 1, 'BAJO', 'MEDIO', 'BAJO');
+VALUES (50307, 20154, 1, 'BAJO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5329, 2170, 2, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50308, 20154, 2, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5330, 2171, 1, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50309, 20155, 1, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5331, 2171, 2, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50310, 20155, 2, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5332, 2172, 1, 'ALTO', 'ALTO', 'BAJO');
+VALUES (50311, 20156, 1, 'ALTO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5333, 2172, 2, 'ALTO', 'ALTO', 'BAJO');
+VALUES (50312, 20156, 2, 'ALTO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5334, 2173, 1, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50313, 20157, 1, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5335, 2173, 2, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50314, 20157, 2, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5336, 2174, 1, 'BAJO', 'BAJO', 'ALTO');
+VALUES (50315, 20158, 1, 'BAJO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5337, 2174, 2, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50316, 20158, 2, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5338, 2175, 1, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50317, 20159, 1, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5339, 2175, 2, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50318, 20159, 2, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5340, 2176, 1, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50319, 20160, 1, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5341, 2176, 2, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50320, 20160, 2, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5342, 2177, 1, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50321, 20161, 1, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5343, 2177, 2, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50322, 20161, 2, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5344, 2178, 1, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50323, 20162, 1, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5345, 2178, 2, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50324, 20162, 2, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5346, 2179, 1, 'BAJO', 'MEDIO', 'ALTO');
+VALUES (50325, 20163, 1, 'BAJO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5347, 2179, 2, 'BAJO', 'MEDIO', 'ALTO');
+VALUES (50326, 20163, 2, 'BAJO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5348, 2180, 1, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50327, 20164, 1, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5349, 2180, 2, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50328, 20164, 2, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5350, 2181, 1, 'MEDIO', 'BAJO', 'BAJO');
+VALUES (50329, 20165, 1, 'MEDIO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5351, 2181, 2, 'MEDIO', 'BAJO', 'BAJO');
+VALUES (50330, 20165, 2, 'MEDIO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5352, 2182, 1, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50331, 20166, 1, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5353, 2182, 2, 'BAJO', 'ALTO', 'MEDIO');
+VALUES (50332, 20166, 2, 'BAJO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5354, 2183, 1, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50333, 20167, 1, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5355, 2183, 2, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50334, 20167, 2, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5356, 2184, 1, 'BAJO', 'ALTO', 'MEDIO');
+VALUES (50335, 20168, 1, 'BAJO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5357, 2184, 2, 'BAJO', 'ALTO', 'MEDIO');
+VALUES (50336, 20168, 2, 'BAJO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5358, 2185, 1, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50337, 20169, 1, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5359, 2185, 2, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50338, 20169, 2, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5360, 2186, 1, 'ALTO', 'ALTO', 'MEDIO');
+VALUES (50339, 20170, 1, 'ALTO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5361, 2186, 2, 'ALTO', 'ALTO', 'MEDIO');
+VALUES (50340, 20170, 2, 'ALTO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5025, 2013, 1, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50341, 20171, 1, 'ALTO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5026, 2013, 2, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50342, 20171, 2, 'ALTO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5362, 2187, 1, 'ALTO', 'ALTO', 'BAJO');
+VALUES (50343, 20172, 1, 'ALTO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5363, 2187, 2, 'ALTO', 'ALTO', 'BAJO');
+VALUES (50344, 20172, 2, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5364, 2188, 1, 'ALTO', 'ALTO', 'MEDIO');
+VALUES (50345, 20173, 1, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5365, 2188, 2, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50346, 20173, 2, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5366, 2189, 1, 'BAJO', 'MEDIO', 'BAJO');
+VALUES (50347, 20174, 1, 'BAJO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5367, 2189, 2, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50348, 20174, 2, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5368, 2190, 1, 'BAJO', 'MEDIO', 'BAJO');
+VALUES (50349, 20175, 1, 'BAJO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5369, 2190, 2, 'BAJO', 'MEDIO', 'BAJO');
+VALUES (50350, 20175, 2, 'BAJO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5370, 2191, 1, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50351, 20176, 1, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5371, 2191, 2, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50352, 20176, 2, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5372, 2192, 1, 'MEDIO', 'ALTO', 'BAJO');
+VALUES (50353, 20177, 1, 'MEDIO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5373, 2192, 2, 'MEDIO', 'ALTO', 'BAJO');
+VALUES (50354, 20177, 2, 'MEDIO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5374, 2193, 1, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50355, 20178, 1, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5375, 2193, 2, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50356, 20178, 2, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5376, 2194, 1, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50357, 20179, 1, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5377, 2194, 2, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50358, 20179, 2, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5378, 2195, 1, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50359, 20180, 1, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5379, 2195, 2, 'BAJO', 'MEDIO', 'BAJO');
+VALUES (50360, 20180, 2, 'BAJO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5380, 2196, 1, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50361, 20181, 1, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5381, 2196, 2, 'MEDIO', 'ALTO', 'BAJO');
+VALUES (50362, 20181, 2, 'MEDIO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5382, 2197, 1, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50363, 20182, 1, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5383, 2197, 2, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50364, 20182, 2, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5384, 2198, 1, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50365, 20183, 1, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5385, 2198, 2, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50366, 20183, 2, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5386, 2199, 1, 'BAJO', 'BAJO', 'ALTO');
+VALUES (50367, 20184, 1, 'BAJO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5387, 2199, 2, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50368, 20184, 2, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5388, 2200, 1, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50369, 20185, 1, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5389, 2200, 2, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50370, 20185, 2, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5390, 2201, 1, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50371, 20186, 1, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5391, 2201, 2, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50372, 20186, 2, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5392, 2202, 1, 'BAJO', 'BAJO', 'ALTO');
+VALUES (50373, 20187, 1, 'BAJO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5393, 2202, 2, 'BAJO', 'BAJO', 'ALTO');
+VALUES (50374, 20187, 2, 'BAJO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5394, 2203, 1, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50375, 20188, 1, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5395, 2203, 2, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50376, 20188, 2, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5396, 2204, 1, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50377, 20189, 1, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5397, 2204, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50378, 20189, 2, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5398, 2205, 1, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50379, 20190, 1, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5399, 2205, 2, 'MEDIO', 'ALTO', 'BAJO');
+VALUES (50380, 20190, 2, 'MEDIO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5400, 2207, 1, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50381, 20191, 1, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5401, 2207, 2, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50382, 20191, 2, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5402, 2208, 1, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50383, 20192, 1, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5403, 2208, 2, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50384, 20192, 2, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5404, 2209, 1, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50385, 20193, 1, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5405, 2209, 2, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50386, 20193, 2, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5406, 2210, 1, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50387, 20194, 1, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5407, 2210, 2, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50388, 20194, 2, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5408, 2206, 1, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50389, 20195, 1, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5409, 2206, 2, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50390, 20195, 2, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5410, 2211, 1, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50391, 20196, 1, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5411, 2211, 2, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50392, 20196, 2, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5412, 2212, 1, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50393, 20197, 1, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5413, 2212, 2, 'BAJO', 'ALTO', 'MEDIO');
+VALUES (50394, 20197, 2, 'BAJO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5414, 2213, 1, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50395, 20198, 1, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5415, 2213, 2, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50396, 20198, 2, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5416, 2214, 1, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50397, 20199, 1, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5417, 2214, 2, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50398, 20199, 2, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5418, 2215, 1, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50399, 20200, 1, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5419, 2215, 2, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50400, 20200, 2, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5420, 2217, 1, 'MEDIO', 'ALTO', 'BAJO');
+VALUES (50401, 20201, 1, 'MEDIO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5421, 2217, 2, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50402, 20201, 2, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5422, 2218, 1, 'BAJO', 'ALTO', 'MEDIO');
+VALUES (50403, 20202, 1, 'BAJO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5423, 2218, 2, 'BAJO', 'ALTO', 'MEDIO');
+VALUES (50404, 20202, 2, 'BAJO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5424, 2219, 1, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50405, 20203, 1, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5425, 2219, 2, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50406, 20203, 2, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5426, 2220, 1, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50407, 20204, 1, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5427, 2220, 2, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50408, 20204, 2, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5428, 2221, 1, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50409, 20205, 1, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5429, 2222, 1, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50410, 20206, 1, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5430, 2222, 2, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50411, 20206, 2, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5431, 2223, 1, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50412, 20207, 1, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5432, 2223, 2, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50413, 20207, 2, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5433, 2224, 1, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50414, 20208, 1, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5434, 2224, 2, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50415, 20208, 2, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5435, 2225, 1, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50416, 20209, 1, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5436, 2225, 2, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50417, 20209, 2, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5030, 2016, 1, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50418, 20210, 1, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5031, 2016, 2, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50419, 20210, 2, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5437, 2227, 1, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50420, 20211, 1, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5438, 2227, 2, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50421, 20211, 2, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5439, 2228, 1, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50422, 20212, 1, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5440, 2228, 2, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50423, 20212, 2, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5441, 2229, 1, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50424, 20213, 1, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5442, 2229, 2, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50425, 20213, 2, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5443, 2226, 1, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50426, 20214, 1, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5444, 2226, 2, 'ALTO', 'ALTO', 'MEDIO');
+VALUES (50427, 20214, 2, 'ALTO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5445, 2230, 1, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50428, 20215, 1, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5446, 2230, 2, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50429, 20215, 2, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5447, 2231, 1, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50430, 20216, 1, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5448, 2231, 2, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50431, 20216, 2, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5449, 2232, 1, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50432, 20217, 1, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5450, 2232, 2, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50433, 20217, 2, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5451, 2233, 1, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50434, 20218, 1, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5452, 2233, 2, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50435, 20218, 2, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5453, 2234, 1, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50436, 20219, 1, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5454, 2234, 2, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50437, 20219, 2, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5455, 2250, 1, 'MEDIO', 'BAJO', 'BAJO');
+VALUES (50438, 20220, 1, 'MEDIO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5456, 2250, 2, 'BAJO', 'BAJO', 'BAJO');
+VALUES (50439, 20220, 2, 'BAJO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5457, 2235, 1, 'MEDIO', 'BAJO', 'BAJO');
+VALUES (50440, 20221, 1, 'MEDIO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5458, 2235, 2, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50441, 20221, 2, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5459, 2236, 1, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50442, 20222, 1, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5460, 2236, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50443, 20222, 2, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5461, 2237, 1, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50444, 20223, 1, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5462, 2237, 2, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50445, 20223, 2, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5463, 2238, 1, 'BAJO', 'MEDIO', 'BAJO');
+VALUES (50446, 20224, 1, 'BAJO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5464, 2238, 2, 'BAJO', 'MEDIO', 'BAJO');
+VALUES (50447, 20224, 2, 'BAJO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5465, 2239, 1, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50448, 20225, 1, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5466, 2239, 2, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50449, 20225, 2, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5467, 2240, 1, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50450, 20226, 1, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5468, 2240, 2, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50451, 20226, 2, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5469, 2241, 1, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50452, 20227, 1, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5470, 2241, 2, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50453, 20227, 2, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5471, 2242, 1, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50454, 20228, 1, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5472, 2242, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50455, 20228, 2, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5473, 2243, 1, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50456, 20229, 1, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5474, 2243, 2, 'BAJO', 'ALTO', 'MEDIO');
+VALUES (50457, 20229, 2, 'BAJO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5475, 2244, 1, 'ALTO', 'ALTO', 'BAJO');
+VALUES (50458, 20230, 1, 'ALTO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5476, 2244, 2, 'ALTO', 'ALTO', 'BAJO');
+VALUES (50459, 20230, 2, 'ALTO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5477, 2245, 1, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50460, 20231, 1, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5478, 2245, 2, 'MEDIO', 'ALTO', 'BAJO');
+VALUES (50461, 20231, 2, 'MEDIO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5479, 2246, 1, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50462, 20232, 1, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5480, 2246, 2, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50463, 20232, 2, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5481, 2247, 1, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50464, 20233, 1, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5482, 2247, 2, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50465, 20233, 2, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5483, 2248, 1, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50466, 20234, 1, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5484, 2248, 2, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50467, 20234, 2, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5485, 2249, 1, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50468, 20235, 1, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5486, 2249, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50469, 20235, 2, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5487, 2260, 1, 'ALTO', 'ALTO', 'BAJO');
+VALUES (50470, 20236, 1, 'ALTO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5488, 2260, 2, 'ALTO', 'ALTO', 'BAJO');
+VALUES (50471, 20236, 2, 'ALTO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5489, 2251, 1, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50472, 20237, 1, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5490, 2251, 2, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50473, 20237, 2, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5491, 2252, 1, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50474, 20238, 1, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5492, 2252, 2, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50475, 20238, 2, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5493, 2253, 1, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50476, 20239, 1, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5494, 2253, 2, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50477, 20239, 2, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5495, 2254, 1, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50478, 20240, 1, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5496, 2254, 2, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50479, 20240, 2, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5497, 2256, 1, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50480, 20241, 1, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5498, 2256, 2, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50481, 20241, 2, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5499, 2257, 1, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50482, 20242, 1, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5500, 2257, 2, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50483, 20242, 2, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5501, 2258, 1, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50484, 20243, 1, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5502, 2258, 2, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50485, 20243, 2, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5503, 2259, 1, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50486, 20244, 1, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5504, 2259, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50487, 20244, 2, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5505, 2261, 1, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50488, 20245, 1, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5506, 2261, 2, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50489, 20245, 2, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5507, 2262, 1, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50490, 20246, 1, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5508, 2262, 2, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50491, 20246, 2, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5509, 2263, 1, 'BAJO', 'BAJO', 'ALTO');
+VALUES (50492, 20247, 1, 'BAJO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5510, 2263, 2, 'BAJO', 'BAJO', 'ALTO');
+VALUES (50493, 20247, 2, 'BAJO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5511, 2264, 1, 'ALTO', 'ALTO', 'BAJO');
+VALUES (50494, 20248, 1, 'ALTO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5512, 2264, 2, 'ALTO', 'ALTO', 'BAJO');
+VALUES (50495, 20248, 2, 'ALTO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5513, 2265, 1, 'MEDIO', 'ALTO', 'BAJO');
+VALUES (50496, 20249, 1, 'MEDIO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5514, 2265, 2, 'ALTO', 'ALTO', 'BAJO');
+VALUES (50497, 20249, 2, 'ALTO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5515, 2266, 1, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50498, 20250, 1, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5516, 2266, 2, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50499, 20250, 2, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5517, 2267, 1, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50500, 20251, 1, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5518, 2267, 2, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50501, 20251, 2, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5519, 2268, 1, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50502, 20252, 1, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5520, 2268, 2, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50503, 20252, 2, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5521, 2269, 1, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50504, 20253, 1, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5522, 2269, 2, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50505, 20253, 2, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5523, 2284, 1, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50506, 20254, 1, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5524, 2284, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50507, 20254, 2, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5525, 2270, 1, 'BAJO', 'MEDIO', 'BAJO');
+VALUES (50508, 20255, 1, 'BAJO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5526, 2270, 2, 'BAJO', 'MEDIO', 'BAJO');
+VALUES (50509, 20255, 2, 'BAJO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5527, 2271, 1, 'BAJO', 'MEDIO', 'ALTO');
+VALUES (50510, 20256, 1, 'BAJO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5528, 2271, 2, 'BAJO', 'MEDIO', 'ALTO');
+VALUES (50511, 20256, 2, 'BAJO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5529, 2272, 1, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50512, 20257, 1, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5530, 2272, 2, 'BAJO', 'ALTO', 'MEDIO');
+VALUES (50513, 20257, 2, 'BAJO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5531, 2273, 1, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50514, 20258, 1, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5532, 2273, 2, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50515, 20258, 2, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5533, 2274, 1, 'ALTO', 'ALTO', 'MEDIO');
+VALUES (50516, 20259, 1, 'ALTO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5534, 2274, 2, 'ALTO', 'ALTO', 'MEDIO');
+VALUES (50517, 20259, 2, 'ALTO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5535, 2275, 1, 'ALTO', 'ALTO', 'MEDIO');
+VALUES (50518, 20260, 1, 'ALTO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5536, 2275, 2, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50519, 20260, 2, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5537, 2276, 1, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50520, 20261, 1, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5538, 2276, 2, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50521, 20261, 2, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5539, 2277, 1, 'BAJO', 'MEDIO', 'BAJO');
+VALUES (50522, 20262, 1, 'BAJO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5540, 2277, 2, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50523, 20262, 2, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5541, 2278, 1, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50524, 20263, 1, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5542, 2278, 2, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50525, 20263, 2, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5543, 2279, 1, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50526, 20264, 1, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5544, 2279, 2, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50527, 20264, 2, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5003, 2002, 1, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50528, 20265, 1, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5004, 2002, 2, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50529, 20265, 2, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5545, 2281, 1, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50530, 20266, 1, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5546, 2281, 2, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50531, 20266, 2, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5547, 2282, 1, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50532, 20267, 1, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5548, 2282, 2, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50533, 20267, 2, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5549, 2283, 1, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50534, 20268, 1, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5550, 2283, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50535, 20268, 2, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5015, 2008, 1, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50536, 20269, 1, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5016, 2008, 2, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50537, 20269, 2, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5551, 2285, 1, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50538, 20270, 1, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5552, 2285, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50539, 20270, 2, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5553, 2286, 1, 'BAJO', 'BAJO', 'ALTO');
+VALUES (50540, 20271, 1, 'BAJO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5554, 2286, 2, 'BAJO', 'BAJO', 'ALTO');
+VALUES (50541, 20271, 2, 'BAJO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5555, 2287, 1, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50542, 20272, 1, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5556, 2287, 2, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50543, 20272, 2, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5557, 2288, 1, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50544, 20273, 1, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5558, 2288, 2, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50545, 20273, 2, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5559, 2289, 1, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50546, 20274, 1, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5560, 2289, 2, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50547, 20274, 2, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5561, 2290, 1, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50548, 20275, 1, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5562, 2290, 2, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50549, 20275, 2, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5563, 2291, 1, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50550, 20276, 1, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5564, 2291, 2, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50551, 20276, 2, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5565, 2292, 1, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50552, 20277, 1, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5566, 2292, 2, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50553, 20277, 2, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5567, 2293, 1, 'BAJO', 'ALTO', 'MEDIO');
+VALUES (50554, 20278, 1, 'BAJO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5568, 2293, 2, 'BAJO', 'ALTO', 'MEDIO');
+VALUES (50555, 20278, 2, 'BAJO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5007, 2004, 1, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50556, 20279, 1, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5008, 2004, 2, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50557, 20279, 2, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5028, 2015, 1, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50558, 20280, 1, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5029, 2015, 2, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50559, 20280, 2, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5569, 2295, 1, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50560, 20281, 1, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5570, 2295, 2, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50561, 20281, 2, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5571, 2296, 1, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50562, 20282, 1, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5572, 2296, 2, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50563, 20282, 2, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5573, 2297, 1, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50564, 20283, 1, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5574, 2297, 2, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50565, 20283, 2, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5575, 2298, 1, 'BAJO', 'MEDIO', 'ALTO');
+VALUES (50566, 20284, 1, 'BAJO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5576, 2298, 2, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50567, 20284, 2, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5577, 2299, 1, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50568, 20285, 1, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5578, 2299, 2, 'ALTO', 'BAJO', 'ALTO');
+VALUES (50569, 20285, 2, 'ALTO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5579, 2300, 1, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50570, 20286, 1, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5580, 2300, 2, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50571, 20286, 2, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5581, 2301, 1, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50572, 20287, 1, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5582, 2301, 2, 'BAJO', 'MEDIO', 'ALTO');
+VALUES (50573, 20287, 2, 'BAJO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5583, 2294, 1, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50574, 20288, 1, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5584, 2294, 2, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50575, 20288, 2, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5585, 2302, 1, 'MEDIO', 'BAJO', 'BAJO');
+VALUES (50576, 20289, 1, 'MEDIO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5586, 2302, 2, 'MEDIO', 'BAJO', 'BAJO');
+VALUES (50577, 20289, 2, 'MEDIO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5587, 2303, 1, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50578, 20290, 1, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5588, 2303, 2, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50579, 20290, 2, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5589, 2304, 1, 'MEDIO', 'BAJO', 'BAJO');
+VALUES (50580, 20291, 1, 'MEDIO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5590, 2304, 2, 'MEDIO', 'BAJO', 'BAJO');
+VALUES (50581, 20291, 2, 'MEDIO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5591, 2305, 1, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50582, 20292, 1, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5592, 2305, 2, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50583, 20292, 2, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5593, 2306, 1, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50584, 20293, 1, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5594, 2306, 2, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50585, 20293, 2, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5595, 2307, 1, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50586, 20294, 1, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5596, 2307, 2, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50587, 20294, 2, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5597, 2308, 1, 'BAJO', 'BAJO', 'BAJO');
+VALUES (50588, 20295, 1, 'BAJO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5598, 2308, 2, 'BAJO', 'BAJO', 'BAJO');
+VALUES (50589, 20295, 2, 'BAJO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5599, 2309, 1, 'BAJO', 'MEDIO', 'BAJO');
+VALUES (50590, 20296, 1, 'BAJO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5600, 2309, 2, 'BAJO', 'MEDIO', 'BAJO');
+VALUES (50591, 20296, 2, 'BAJO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5601, 2310, 1, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50592, 20297, 1, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5602, 2310, 2, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50593, 20297, 2, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5011, 2006, 1, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50594, 20298, 1, 'BAJO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5012, 2006, 2, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50595, 20298, 2, 'BAJO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5027, 2014, 1, 'BAJO', 'BAJO', 'BAJO');
+VALUES (50596, 20299, 1, 'BAJO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5603, 2311, 1, 'BAJO', 'MEDIO', 'BAJO');
+VALUES (50597, 20300, 1, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5604, 2311, 2, 'BAJO', 'MEDIO', 'BAJO');
+VALUES (50598, 20300, 2, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5605, 2312, 1, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50599, 20301, 1, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5606, 2312, 2, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50600, 20301, 2, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5607, 2313, 1, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50601, 20302, 1, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5608, 2313, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50602, 20302, 2, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5019, 2010, 1, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50603, 20303, 1, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5020, 2010, 2, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50604, 20304, 1, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5609, 2314, 1, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50605, 20304, 2, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5610, 2315, 1, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50606, 20305, 1, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5611, 2315, 2, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50607, 20305, 2, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5612, 2316, 1, 'BAJO', 'ALTO', 'MEDIO');
+VALUES (50608, 20306, 1, 'BAJO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5613, 2316, 2, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50609, 20306, 2, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5614, 2317, 1, 'MEDIO', 'ALTO', 'BAJO');
+VALUES (50610, 20307, 1, 'MEDIO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5615, 2317, 2, 'MEDIO', 'ALTO', 'BAJO');
+VALUES (50611, 20307, 2, 'MEDIO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5616, 2318, 1, 'MEDIO', 'BAJO', 'ALTO');
+VALUES (50612, 20308, 1, 'MEDIO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5617, 2318, 2, 'BAJO', 'BAJO', 'ALTO');
+VALUES (50613, 20308, 2, 'BAJO', 'BAJO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5618, 2319, 1, 'BAJO', 'MEDIO', 'ALTO');
+VALUES (50614, 20309, 1, 'BAJO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5619, 2319, 2, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50615, 20309, 2, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5620, 2320, 1, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50616, 20310, 1, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5621, 2320, 2, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50617, 20310, 2, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5622, 2321, 1, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50618, 20311, 1, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5623, 2321, 2, 'ALTO', 'MEDIO', 'BAJO');
+VALUES (50619, 20311, 2, 'ALTO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5624, 2322, 1, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50620, 20312, 1, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5625, 2322, 2, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50621, 20312, 2, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5626, 2323, 1, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50622, 20313, 1, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5627, 2323, 2, 'BAJO', 'ALTO', 'MEDIO');
+VALUES (50623, 20313, 2, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5628, 2324, 1, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50624, 20314, 1, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5629, 2324, 2, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50625, 20314, 2, 'BAJO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5630, 2325, 1, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50626, 20315, 1, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5631, 2325, 2, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50627, 20315, 2, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5632, 2326, 1, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50628, 20316, 1, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5633, 2326, 2, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50629, 20316, 2, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5634, 2327, 1, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50630, 20317, 1, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5635, 2327, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50631, 20317, 2, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5023, 2012, 1, 'MEDIO', 'BAJO', 'BAJO');
+VALUES (50632, 20318, 1, 'MEDIO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5024, 2012, 2, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50633, 20318, 2, 'MEDIO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5636, 2343, 1, 'MEDIO', 'ALTO', 'BAJO');
+VALUES (50634, 20319, 1, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5637, 2343, 2, 'MEDIO', 'ALTO', 'BAJO');
+VALUES (50635, 20319, 2, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5638, 2328, 1, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50636, 20320, 1, 'ALTO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5639, 2328, 2, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50637, 20320, 2, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5640, 2329, 1, 'ALTO', 'MEDIO', 'ALTO');
+VALUES (50638, 20321, 1, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5641, 2329, 2, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50639, 20321, 2, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5642, 2330, 1, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50640, 20322, 1, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5643, 2330, 2, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50641, 20322, 2, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5644, 2331, 1, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50642, 20323, 1, 'MEDIO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5645, 2331, 2, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50643, 20323, 2, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5646, 2332, 1, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50644, 20324, 1, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5647, 2332, 2, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50645, 20324, 2, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5648, 2333, 1, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50646, 20325, 1, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5649, 2333, 2, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50647, 20325, 2, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5650, 2334, 1, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50648, 20326, 1, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5651, 2334, 2, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50649, 20326, 2, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5652, 2335, 1, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50650, 20327, 1, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5653, 2335, 2, 'BAJO', 'ALTO', 'BAJO');
+VALUES (50651, 20327, 2, 'BAJO', 'ALTO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5654, 2336, 1, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50652, 20328, 1, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5655, 2336, 2, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50653, 20328, 2, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5656, 2337, 1, 'MEDIO', 'MEDIO', 'MEDIO');
+VALUES (50654, 20329, 1, 'MEDIO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5657, 2337, 2, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50655, 20329, 2, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5658, 2338, 1, 'BAJO', 'MEDIO', 'ALTO');
+VALUES (50656, 20330, 1, 'BAJO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5659, 2338, 2, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50657, 20330, 2, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5660, 2339, 1, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50658, 20331, 1, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5661, 2339, 2, 'BAJO', 'BAJO', 'MEDIO');
+VALUES (50659, 20331, 2, 'BAJO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5662, 2340, 1, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50660, 20332, 1, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5663, 2340, 2, 'ALTO', 'MEDIO', 'MEDIO');
+VALUES (50661, 20332, 2, 'ALTO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5664, 2341, 1, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50662, 20333, 1, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5665, 2341, 2, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50663, 20333, 2, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5032, 2017, 1, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50664, 20334, 1, 'MEDIO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5033, 2017, 2, 'MEDIO', 'MEDIO', 'ALTO');
+VALUES (50665, 20334, 2, 'MEDIO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5666, 2342, 1, 'MEDIO', 'BAJO', 'BAJO');
+VALUES (50666, 20335, 1, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5667, 2342, 2, 'MEDIO', 'BAJO', 'BAJO');
+VALUES (50667, 20335, 2, 'MEDIO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5668, 2344, 1, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50668, 20336, 1, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5669, 2344, 2, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50669, 20336, 2, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5670, 2345, 1, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50670, 20337, 1, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5671, 2345, 2, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50671, 20337, 2, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5672, 2351, 1, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50672, 20338, 1, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5673, 2351, 2, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50673, 20338, 2, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5674, 2346, 1, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50674, 20339, 1, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5675, 2346, 2, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50675, 20339, 2, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5676, 2347, 1, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50676, 20340, 1, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5677, 2347, 2, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50677, 20340, 2, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5678, 2348, 1, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50678, 20341, 1, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5679, 2348, 2, 'ALTO', 'ALTO', 'ALTO');
+VALUES (50679, 20341, 2, 'ALTO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5680, 2349, 1, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50680, 20342, 1, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5681, 2349, 2, 'MEDIO', 'MEDIO', 'BAJO');
+VALUES (50681, 20342, 2, 'MEDIO', 'MEDIO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5682, 2350, 1, 'MEDIO', 'ALTO', 'MEDIO');
+VALUES (50682, 20343, 1, 'MEDIO', 'ALTO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5683, 2350, 2, 'BAJO', 'ALTO', 'ALTO');
+VALUES (50683, 20343, 2, 'BAJO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5684, 2352, 1, 'BAJO', 'MEDIO', 'ALTO');
+VALUES (50684, 20344, 1, 'BAJO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5685, 2352, 2, 'BAJO', 'MEDIO', 'ALTO');
+VALUES (50685, 20344, 2, 'BAJO', 'MEDIO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5686, 2353, 1, 'MEDIO', 'BAJO', 'BAJO');
+VALUES (50686, 20345, 1, 'MEDIO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5687, 2353, 2, 'MEDIO', 'BAJO', 'BAJO');
+VALUES (50687, 20345, 2, 'MEDIO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5688, 2354, 1, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50688, 20346, 1, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5689, 2354, 2, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50689, 20346, 2, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5690, 2355, 1, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50690, 20347, 1, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5691, 2355, 2, 'ALTO', 'BAJO', 'BAJO');
+VALUES (50691, 20347, 2, 'ALTO', 'BAJO', 'BAJO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5692, 2357, 1, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50692, 20348, 1, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5693, 2357, 2, 'ALTO', 'BAJO', 'MEDIO');
+VALUES (50693, 20348, 2, 'ALTO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5694, 2358, 1, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50694, 20349, 1, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5695, 2358, 2, 'MEDIO', 'BAJO', 'MEDIO');
+VALUES (50695, 20349, 2, 'MEDIO', 'BAJO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5696, 2359, 1, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50696, 20350, 1, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5697, 2359, 2, 'BAJO', 'MEDIO', 'MEDIO');
+VALUES (50697, 20350, 2, 'BAJO', 'MEDIO', 'MEDIO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5698, 2360, 1, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50698, 20351, 1, 'MEDIO', 'ALTO', 'ALTO');
 
 INSERT INTO DIAGNOSTICO_ESTUDIANTE (id_diagnostico, id_matricula, semestre, nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos)
-VALUES (5699, 2360, 2, 'MEDIO', 'ALTO', 'ALTO');
+VALUES (50699, 20351, 2, 'MEDIO', 'ALTO', 'ALTO');
 
 
 /* ============================================================
@@ -10484,476 +10532,229 @@ VALUES (5699, 2360, 2, 'MEDIO', 'ALTO', 'ALTO');
    ============================================================ */
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6001, 11, 'TUTORIA', 'Tutoria Matematica 6 Basico', 'Tutoria academica para Matematica de 6 Basico');
+VALUES (60001, 30001, 'TUTORIA', 'Tutoria Matematica 1 Basico', 'Tutoria academica para Matematica de 1 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6002, 11, 'MATERIAL_EDUCATIVO', 'Material Matematica 6 Basico', 'Material complementario para Matematica de 6 Basico');
+VALUES (60002, 30001, 'MATERIAL_EDUCATIVO', 'Material Matematica 1 Basico', 'Material complementario para Matematica de 1 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6003, 12, 'TUTORIA', 'Tutoria Lenguaje 6 Basico', 'Tutoria academica para Lenguaje de 6 Basico');
+VALUES (60003, 30002, 'TUTORIA', 'Tutoria Lenguaje 1 Basico', 'Tutoria academica para Lenguaje de 1 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6004, 12, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 6 Basico', 'Material complementario para Lenguaje de 6 Basico');
+VALUES (60004, 30002, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 1 Basico', 'Material complementario para Lenguaje de 1 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6005, 13, 'TUTORIA', 'Tutoria Matematica 7 Basico', 'Tutoria academica para Matematica de 7 Basico');
+VALUES (60005, 30003, 'TUTORIA', 'Tutoria Historia 1 Basico', 'Tutoria academica para Historia de 1 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6006, 13, 'MATERIAL_EDUCATIVO', 'Material Matematica 7 Basico', 'Material complementario para Matematica de 7 Basico');
+VALUES (60006, 30003, 'MATERIAL_EDUCATIVO', 'Material Historia 1 Basico', 'Material complementario para Historia de 1 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6007, 14, 'TUTORIA', 'Tutoria Lenguaje 7 Basico', 'Tutoria academica para Lenguaje de 7 Basico');
+VALUES (60007, 30004, 'TUTORIA', 'Tutoria Matematica 2 Basico', 'Tutoria academica para Matematica de 2 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6008, 14, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 7 Basico', 'Material complementario para Lenguaje de 7 Basico');
+VALUES (60008, 30004, 'MATERIAL_EDUCATIVO', 'Material Matematica 2 Basico', 'Material complementario para Matematica de 2 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6009, 15, 'TUTORIA', 'Tutoria Matematica 8 Basico', 'Tutoria academica para Matematica de 8 Basico');
+VALUES (60009, 30005, 'TUTORIA', 'Tutoria Lenguaje 2 Basico', 'Tutoria academica para Lenguaje de 2 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6010, 15, 'MATERIAL_EDUCATIVO', 'Material Matematica 8 Basico', 'Material complementario para Matematica de 8 Basico');
+VALUES (60010, 30005, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 2 Basico', 'Material complementario para Lenguaje de 2 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6011, 16, 'TUTORIA', 'Tutoria Lenguaje 8 Basico', 'Tutoria academica para Lenguaje de 8 Basico');
+VALUES (60011, 30006, 'TUTORIA', 'Tutoria Historia 2 Basico', 'Tutoria academica para Historia de 2 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6012, 16, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 8 Basico', 'Material complementario para Lenguaje de 8 Basico');
+VALUES (60012, 30006, 'MATERIAL_EDUCATIVO', 'Material Historia 2 Basico', 'Material complementario para Historia de 2 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6013, 17, 'TUTORIA', 'Tutoria Matematica 1 Medio', 'Tutoria academica para Matematica de 1 Medio');
+VALUES (60013, 30007, 'TUTORIA', 'Tutoria Matematica 3 Basico', 'Tutoria academica para Matematica de 3 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6014, 17, 'MATERIAL_EDUCATIVO', 'Material Matematica 1 Medio', 'Material complementario para Matematica de 1 Medio');
+VALUES (60014, 30007, 'MATERIAL_EDUCATIVO', 'Material Matematica 3 Basico', 'Material complementario para Matematica de 3 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6015, 18, 'TUTORIA', 'Tutoria Lenguaje 1 Medio', 'Tutoria academica para Lenguaje de 1 Medio');
+VALUES (60015, 30008, 'TUTORIA', 'Tutoria Lenguaje 3 Basico', 'Tutoria academica para Lenguaje de 3 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6016, 18, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 1 Medio', 'Material complementario para Lenguaje de 1 Medio');
+VALUES (60016, 30008, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 3 Basico', 'Material complementario para Lenguaje de 3 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6017, 19, 'TUTORIA', 'Tutoria Matematica 2 Medio', 'Tutoria academica para Matematica de 2 Medio');
+VALUES (60017, 30009, 'TUTORIA', 'Tutoria Historia 3 Basico', 'Tutoria academica para Historia de 3 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6018, 19, 'MATERIAL_EDUCATIVO', 'Material Matematica 2 Medio', 'Material complementario para Matematica de 2 Medio');
+VALUES (60018, 30009, 'MATERIAL_EDUCATIVO', 'Material Historia 3 Basico', 'Material complementario para Historia de 3 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6019, 20, 'TUTORIA', 'Tutoria Lenguaje 2 Medio', 'Tutoria academica para Lenguaje de 2 Medio');
+VALUES (60019, 30010, 'TUTORIA', 'Tutoria Matematica 4 Basico', 'Tutoria academica para Matematica de 4 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6020, 20, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 2 Medio', 'Material complementario para Lenguaje de 2 Medio');
+VALUES (60020, 30010, 'MATERIAL_EDUCATIVO', 'Material Matematica 4 Basico', 'Material complementario para Matematica de 4 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6021, NULL, 'MENTORIA', 'Programa de Mentoria', 'Acompanamiento y orientacion para estudiantes con bajo apoyo en el hogar');
+VALUES (60021, 30011, 'TUTORIA', 'Tutoria Lenguaje 4 Basico', 'Tutoria academica para Lenguaje de 4 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6022, NULL, 'APOYO_TECNOLOGICO', 'Apoyo Tecnologico Temporal', 'Prestamo temporal de dispositivo y/o acceso a conectividad segun la necesidad del estudiante');
+VALUES (60022, 30011, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 4 Basico', 'Material complementario para Lenguaje de 4 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6023, 1, 'TUTORIA', 'Tutoria Matematica 1 Basico', 'Tutoria academica para Matematica de 1 Basico');
+VALUES (60023, 30012, 'TUTORIA', 'Tutoria Historia 4 Basico', 'Tutoria academica para Historia de 4 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6024, 1, 'MATERIAL_EDUCATIVO', 'Material Matematica 1 Basico', 'Material complementario para Matematica de 1 Basico');
+VALUES (60024, 30012, 'MATERIAL_EDUCATIVO', 'Material Historia 4 Basico', 'Material complementario para Historia de 4 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6025, 2, 'TUTORIA', 'Tutoria Lenguaje 1 Basico', 'Tutoria academica para Lenguaje de 1 Basico');
+VALUES (60025, 30013, 'TUTORIA', 'Tutoria Matematica 5 Basico', 'Tutoria academica para Matematica de 5 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6026, 2, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 1 Basico', 'Material complementario para Lenguaje de 1 Basico');
+VALUES (60026, 30013, 'MATERIAL_EDUCATIVO', 'Material Matematica 5 Basico', 'Material complementario para Matematica de 5 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6027, 3, 'TUTORIA', 'Tutoria Matematica 2 Basico', 'Tutoria academica para Matematica de 2 Basico');
+VALUES (60027, 30014, 'TUTORIA', 'Tutoria Lenguaje 5 Basico', 'Tutoria academica para Lenguaje de 5 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6028, 3, 'MATERIAL_EDUCATIVO', 'Material Matematica 2 Basico', 'Material complementario para Matematica de 2 Basico');
+VALUES (60028, 30014, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 5 Basico', 'Material complementario para Lenguaje de 5 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6029, 4, 'TUTORIA', 'Tutoria Lenguaje 2 Basico', 'Tutoria academica para Lenguaje de 2 Basico');
+VALUES (60029, 30015, 'TUTORIA', 'Tutoria Historia 5 Basico', 'Tutoria academica para Historia de 5 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6030, 4, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 2 Basico', 'Material complementario para Lenguaje de 2 Basico');
+VALUES (60030, 30015, 'MATERIAL_EDUCATIVO', 'Material Historia 5 Basico', 'Material complementario para Historia de 5 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6031, 5, 'TUTORIA', 'Tutoria Matematica 3 Basico', 'Tutoria academica para Matematica de 3 Basico');
+VALUES (60031, 30016, 'TUTORIA', 'Tutoria Matematica 6 Basico', 'Tutoria academica para Matematica de 6 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6032, 5, 'MATERIAL_EDUCATIVO', 'Material Matematica 3 Basico', 'Material complementario para Matematica de 3 Basico');
+VALUES (60032, 30016, 'MATERIAL_EDUCATIVO', 'Material Matematica 6 Basico', 'Material complementario para Matematica de 6 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6033, 6, 'TUTORIA', 'Tutoria Lenguaje 3 Basico', 'Tutoria academica para Lenguaje de 3 Basico');
+VALUES (60033, 30017, 'TUTORIA', 'Tutoria Lenguaje 6 Basico', 'Tutoria academica para Lenguaje de 6 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6034, 6, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 3 Basico', 'Material complementario para Lenguaje de 3 Basico');
+VALUES (60034, 30017, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 6 Basico', 'Material complementario para Lenguaje de 6 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6035, 7, 'TUTORIA', 'Tutoria Matematica 4 Basico', 'Tutoria academica para Matematica de 4 Basico');
+VALUES (60035, 30018, 'TUTORIA', 'Tutoria Historia 6 Basico', 'Tutoria academica para Historia de 6 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6036, 7, 'MATERIAL_EDUCATIVO', 'Material Matematica 4 Basico', 'Material complementario para Matematica de 4 Basico');
+VALUES (60036, 30018, 'MATERIAL_EDUCATIVO', 'Material Historia 6 Basico', 'Material complementario para Historia de 6 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6037, 8, 'TUTORIA', 'Tutoria Lenguaje 4 Basico', 'Tutoria academica para Lenguaje de 4 Basico');
+VALUES (60037, 30019, 'TUTORIA', 'Tutoria Matematica 7 Basico', 'Tutoria academica para Matematica de 7 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6038, 8, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 4 Basico', 'Material complementario para Lenguaje de 4 Basico');
+VALUES (60038, 30019, 'MATERIAL_EDUCATIVO', 'Material Matematica 7 Basico', 'Material complementario para Matematica de 7 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6039, 9, 'TUTORIA', 'Tutoria Matematica 5 Basico', 'Tutoria academica para Matematica de 5 Basico');
+VALUES (60039, 30020, 'TUTORIA', 'Tutoria Lenguaje 7 Basico', 'Tutoria academica para Lenguaje de 7 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6040, 9, 'MATERIAL_EDUCATIVO', 'Material Matematica 5 Basico', 'Material complementario para Matematica de 5 Basico');
+VALUES (60040, 30020, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 7 Basico', 'Material complementario para Lenguaje de 7 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6041, 10, 'TUTORIA', 'Tutoria Lenguaje 5 Basico', 'Tutoria academica para Lenguaje de 5 Basico');
+VALUES (60041, 30021, 'TUTORIA', 'Tutoria Historia 7 Basico', 'Tutoria academica para Historia de 7 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6042, 10, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 5 Basico', 'Material complementario para Lenguaje de 5 Basico');
+VALUES (60042, 30021, 'MATERIAL_EDUCATIVO', 'Material Historia 7 Basico', 'Material complementario para Historia de 7 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6043, 21, 'TUTORIA', 'Tutoria Matematica 3 Medio', 'Tutoria academica para Matematica de 3 Medio');
+VALUES (60043, 30022, 'TUTORIA', 'Tutoria Matematica 8 Basico', 'Tutoria academica para Matematica de 8 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6044, 21, 'MATERIAL_EDUCATIVO', 'Material Matematica 3 Medio', 'Material complementario para Matematica de 3 Medio');
+VALUES (60044, 30022, 'MATERIAL_EDUCATIVO', 'Material Matematica 8 Basico', 'Material complementario para Matematica de 8 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6045, 22, 'TUTORIA', 'Tutoria Lenguaje 3 Medio', 'Tutoria academica para Lenguaje de 3 Medio');
+VALUES (60045, 30023, 'TUTORIA', 'Tutoria Lenguaje 8 Basico', 'Tutoria academica para Lenguaje de 8 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6046, 22, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 3 Medio', 'Material complementario para Lenguaje de 3 Medio');
+VALUES (60046, 30023, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 8 Basico', 'Material complementario para Lenguaje de 8 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6047, 23, 'TUTORIA', 'Tutoria Matematica 4 Medio', 'Tutoria academica para Matematica de 4 Medio');
+VALUES (60047, 30024, 'TUTORIA', 'Tutoria Historia 8 Basico', 'Tutoria academica para Historia de 8 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6048, 23, 'MATERIAL_EDUCATIVO', 'Material Matematica 4 Medio', 'Material complementario para Matematica de 4 Medio');
+VALUES (60048, 30024, 'MATERIAL_EDUCATIVO', 'Material Historia 8 Basico', 'Material complementario para Historia de 8 Basico');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6049, 24, 'TUTORIA', 'Tutoria Lenguaje 4 Medio', 'Tutoria academica para Lenguaje de 4 Medio');
+VALUES (60049, 30025, 'TUTORIA', 'Tutoria Matematica 1 Medio', 'Tutoria academica para Matematica de 1 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6050, 24, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 4 Medio', 'Material complementario para Lenguaje de 4 Medio');
+VALUES (60050, 30025, 'MATERIAL_EDUCATIVO', 'Material Matematica 1 Medio', 'Material complementario para Matematica de 1 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6051, 25, 'TUTORIA', 'Tutoria Historia 1 Basico', 'Tutoria academica para Historia de 1 Basico');
+VALUES (60051, 30026, 'TUTORIA', 'Tutoria Lenguaje 1 Medio', 'Tutoria academica para Lenguaje de 1 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6052, 25, 'MATERIAL_EDUCATIVO', 'Material Historia 1 Basico', 'Material complementario para Historia de 1 Basico');
+VALUES (60052, 30026, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 1 Medio', 'Material complementario para Lenguaje de 1 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6053, 26, 'TUTORIA', 'Tutoria Historia 2 Basico', 'Tutoria academica para Historia de 2 Basico');
+VALUES (60053, 30027, 'TUTORIA', 'Tutoria Historia 1 Medio', 'Tutoria academica para Historia de 1 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6054, 26, 'MATERIAL_EDUCATIVO', 'Material Historia 2 Basico', 'Material complementario para Historia de 2 Basico');
+VALUES (60054, 30027, 'MATERIAL_EDUCATIVO', 'Material Historia 1 Medio', 'Material complementario para Historia de 1 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6055, 27, 'TUTORIA', 'Tutoria Historia 3 Basico', 'Tutoria academica para Historia de 3 Basico');
+VALUES (60055, 30028, 'TUTORIA', 'Tutoria Matematica 2 Medio', 'Tutoria academica para Matematica de 2 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6056, 27, 'MATERIAL_EDUCATIVO', 'Material Historia 3 Basico', 'Material complementario para Historia de 3 Basico');
+VALUES (60056, 30028, 'MATERIAL_EDUCATIVO', 'Material Matematica 2 Medio', 'Material complementario para Matematica de 2 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6057, 28, 'TUTORIA', 'Tutoria Historia 4 Basico', 'Tutoria academica para Historia de 4 Basico');
+VALUES (60057, 30029, 'TUTORIA', 'Tutoria Lenguaje 2 Medio', 'Tutoria academica para Lenguaje de 2 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6058, 28, 'MATERIAL_EDUCATIVO', 'Material Historia 4 Basico', 'Material complementario para Historia de 4 Basico');
+VALUES (60058, 30029, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 2 Medio', 'Material complementario para Lenguaje de 2 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6059, 29, 'TUTORIA', 'Tutoria Historia 5 Basico', 'Tutoria academica para Historia de 5 Basico');
+VALUES (60059, 30030, 'TUTORIA', 'Tutoria Historia 2 Medio', 'Tutoria academica para Historia de 2 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6060, 29, 'MATERIAL_EDUCATIVO', 'Material Historia 5 Basico', 'Material complementario para Historia de 5 Basico');
+VALUES (60060, 30030, 'MATERIAL_EDUCATIVO', 'Material Historia 2 Medio', 'Material complementario para Historia de 2 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6061, 30, 'TUTORIA', 'Tutoria Historia 6 Basico', 'Tutoria academica para Historia de 6 Basico');
+VALUES (60061, 30031, 'TUTORIA', 'Tutoria Matematica 3 Medio', 'Tutoria academica para Matematica de 3 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6062, 30, 'MATERIAL_EDUCATIVO', 'Material Historia 6 Basico', 'Material complementario para Historia de 6 Basico');
+VALUES (60062, 30031, 'MATERIAL_EDUCATIVO', 'Material Matematica 3 Medio', 'Material complementario para Matematica de 3 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6063, 31, 'TUTORIA', 'Tutoria Historia 7 Basico', 'Tutoria academica para Historia de 7 Basico');
+VALUES (60063, 30032, 'TUTORIA', 'Tutoria Lenguaje 3 Medio', 'Tutoria academica para Lenguaje de 3 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6064, 31, 'MATERIAL_EDUCATIVO', 'Material Historia 7 Basico', 'Material complementario para Historia de 7 Basico');
+VALUES (60064, 30032, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 3 Medio', 'Material complementario para Lenguaje de 3 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6065, 32, 'TUTORIA', 'Tutoria Historia 8 Basico', 'Tutoria academica para Historia de 8 Basico');
+VALUES (60065, 30033, 'TUTORIA', 'Tutoria Historia 3 Medio', 'Tutoria academica para Historia de 3 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6066, 32, 'MATERIAL_EDUCATIVO', 'Material Historia 8 Basico', 'Material complementario para Historia de 8 Basico');
+VALUES (60066, 30033, 'MATERIAL_EDUCATIVO', 'Material Historia 3 Medio', 'Material complementario para Historia de 3 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6067, 33, 'TUTORIA', 'Tutoria Historia 1 Medio', 'Tutoria academica para Historia de 1 Medio');
+VALUES (60067, 30034, 'TUTORIA', 'Tutoria Matematica 4 Medio', 'Tutoria academica para Matematica de 4 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6068, 33, 'MATERIAL_EDUCATIVO', 'Material Historia 1 Medio', 'Material complementario para Historia de 1 Medio');
+VALUES (60068, 30034, 'MATERIAL_EDUCATIVO', 'Material Matematica 4 Medio', 'Material complementario para Matematica de 4 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6069, 34, 'TUTORIA', 'Tutoria Historia 2 Medio', 'Tutoria academica para Historia de 2 Medio');
+VALUES (60069, 30035, 'TUTORIA', 'Tutoria Lenguaje 4 Medio', 'Tutoria academica para Lenguaje de 4 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6070, 34, 'MATERIAL_EDUCATIVO', 'Material Historia 2 Medio', 'Material complementario para Historia de 2 Medio');
+VALUES (60070, 30035, 'MATERIAL_EDUCATIVO', 'Material Lenguaje 4 Medio', 'Material complementario para Lenguaje de 4 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6071, 35, 'TUTORIA', 'Tutoria Historia 3 Medio', 'Tutoria academica para Historia de 3 Medio');
+VALUES (60071, 30036, 'TUTORIA', 'Tutoria Historia 4 Medio', 'Tutoria academica para Historia de 4 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6072, 35, 'MATERIAL_EDUCATIVO', 'Material Historia 3 Medio', 'Material complementario para Historia de 3 Medio');
+VALUES (60072, 30036, 'MATERIAL_EDUCATIVO', 'Material Historia 4 Medio', 'Material complementario para Historia de 4 Medio');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6073, 36, 'TUTORIA', 'Tutoria Historia 4 Medio', 'Tutoria academica para Historia de 4 Medio');
+VALUES (60073, NULL, 'MENTORIA', 'Programa de Mentoria', 'Acompanamiento y orientacion para estudiantes con bajo apoyo en el hogar');
 
 INSERT INTO APOYO_EDUCATIVO (id_apoyo, id_asignatura, tipo_apoyo, nombre, descripcion)
-VALUES (6074, 36, 'MATERIAL_EDUCATIVO', 'Material Historia 4 Medio', 'Material complementario para Historia de 4 Medio');
+VALUES (60074, NULL, 'APOYO_TECNOLOGICO', 'Apoyo Tecnologico Temporal', 'Prestamo temporal de dispositivo y/o acceso a conectividad segun la necesidad del estudiante');
 
 /* ============================================================
    INSERTS - ASIGNACION_APOYO
    ============================================================ */
-
-
-/* ============================================================
-   AMINA - 6 BASICO - 2025 - SEMESTRE 1
-
-   Matematica: 3.8
-       -> material + tutoria
-
-   Lenguaje: 4.9
-       -> material
-
-   Apoyo hogar: BAJO
-       -> mentoria
-
-   Socioeconomico BAJO + acceso BAJO
-       -> apoyo tecnologico
-   ============================================================ */
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7001, 2001, 6002, 1, 'MEDIA', 'FINALIZADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7002, 2001, 6001, 1, 'ALTA', 'FINALIZADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7003, 2001, 6004, 1, 'MEDIA', 'FINALIZADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7004, 2001, 6021, 1, 'ALTA', 'FINALIZADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7005, 2001, 6022, 1, 'ALTA', 'FINALIZADO');
-
-
-/* Amina - semestre 2
-   Matematica: 4.4 -> material */
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7006, 2001, 6002, 2, 'MEDIA', 'FINALIZADO');
-
-
-/* ============================================================
-   MARIAM - 8 BASICO - 2025 - SEMESTRE 1
-
-   Matematica: 4.1 -> material
-   Lenguaje:   3.7 -> material + tutoria
-   Apoyo hogar: BAJO -> mentoria
-   ============================================================ */
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7007, 2005, 6010, 1, 'MEDIA', 'FINALIZADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7008, 2005, 6012, 1, 'MEDIA', 'FINALIZADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7009, 2005, 6011, 1, 'ALTA', 'FINALIZADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7010, 2005, 6021, 1, 'ALTA', 'FINALIZADO');
-
-
-/* Mariam - semestre 2
-   Matematica: 4.5 -> material
-   Lenguaje:   4.2 -> material
-   Apoyo hogar: BAJO -> mentoria */
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7011, 2005, 6010, 2, 'MEDIA', 'FINALIZADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7012, 2005, 6012, 2, 'MEDIA', 'FINALIZADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7013, 2005, 6021, 2, 'ALTA', 'FINALIZADO');
-
-
-/* ============================================================
-   SAMUEL - 7 BASICO - 2025 - SEMESTRE 2
-
-   Matematica: 3.5 -> material + tutoria
-   Lenguaje:   3.9 -> material + tutoria
-   Apoyo hogar: BAJO -> mentoria
-   Socioeconomico BAJO + acceso BAJO -> tecnologico
-   ============================================================ */
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7014, 2007, 6006, 2, 'MEDIA', 'FINALIZADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7015, 2007, 6005, 2, 'ALTA', 'FINALIZADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7016, 2007, 6008, 2, 'MEDIA', 'FINALIZADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7017, 2007, 6007, 2, 'ALTA', 'FINALIZADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7018, 2007, 6021, 2, 'ALTA', 'FINALIZADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7019, 2007, 6022, 2, 'ALTA', 'FINALIZADO');
-
-
-/* ============================================================
-   AMINA - 7 BASICO - 2026 - SEMESTRE 2
-
-   Matematica: 4.8 -> solo material
-   ============================================================ */
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7020, 2002, 6006, 2, 'MEDIA', 'ASIGNADO');
-
-
-/* ============================================================
-   MARIAM - 1 MEDIO - 2026 - SEMESTRE 1
-
-   Matematica: 3.6 -> material + tutoria
-   Lenguaje:   4.0 -> material
-   Apoyo hogar: BAJO -> mentoria
-   ============================================================ */
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7021, 2006, 6014, 1, 'MEDIA', 'ASIGNADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7022, 2006, 6013, 1, 'ALTA', 'ASIGNADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7023, 2006, 6016, 1, 'MEDIA', 'ASIGNADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7024, 2006, 6021, 1, 'ALTA', 'ASIGNADO');
-
-
-/* Mariam - semestre 2
-   Matematica: 4.3 -> material
-   Lenguaje:   4.6 -> material */
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7025, 2006, 6014, 2, 'MEDIA', 'RECOMENDADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7026, 2006, 6016, 2, 'MEDIA', 'RECOMENDADO');
-
-
-/* ============================================================
-   SAMUEL - REPITE 7 BASICO - 2026 - SEMESTRE 2
-
-   Matematica: 4.6 -> material
-   Lenguaje:   4.7 -> material
-   ============================================================ */
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7027, 2008, 6006, 2, 'MEDIA', 'FINALIZADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7028, 2008, 6008, 2, 'MEDIA', 'FINALIZADO');
-
-
-/* ============================================================
-   KWAME - 2 MEDIO - 2026 - SEMESTRE 1
-
-   Matematica: 3.9 -> material + tutoria
-   Lenguaje:   4.6 -> material
-   Socioeconomico BAJO + acceso BAJO -> tecnologico
-   ============================================================ */
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7029, 2012, 6018, 1, 'MEDIA', 'ASIGNADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7030, 2012, 6017, 1, 'ALTA', 'ASIGNADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7031, 2012, 6020, 1, 'MEDIA', 'ASIGNADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7032, 2012, 6022, 1, 'ALTA', 'ASIGNADO');
-
-
-/* Kwame - semestre 2
-   Matematica: 4.4 -> material
-   Lenguaje:   4.8 -> material */
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7033, 2012, 6018, 2, 'MEDIA', 'RECOMENDADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7034, 2012, 6020, 2, 'MEDIA', 'RECOMENDADO');
-
-
-/* ============================================================
-   JOSEPH - 1 MEDIO - 2026 - SEMESTRE 1
-
-   Matematica: 3.2 -> material + tutoria
-   Lenguaje:   3.5 -> material + tutoria
-   Apoyo hogar: BAJO -> mentoria
-   Socioeconomico BAJO + acceso BAJO -> tecnologico
-
-   Como el estudiante se retira, los apoyos quedan CANCELADOS.
-   ============================================================ */
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7035, 2014, 6014, 1, 'MEDIA', 'CANCELADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7036, 2014, 6013, 1, 'ALTA', 'CANCELADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7037, 2014, 6016, 1, 'MEDIA', 'CANCELADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7038, 2014, 6015, 1, 'ALTA', 'CANCELADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7039, 2014, 6021, 1, 'ALTA', 'CANCELADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7040, 2014, 6022, 1, 'ALTA', 'CANCELADO');
-
-
-/* ============================================================
-   ESTHER - 8 BASICO - 2026
-
-   Semestre 1:
-   Lenguaje: 4.0 -> material
-   Apoyo hogar: BAJO -> mentoria
-
-   Nivel socioeconomico ALTO + acceso BAJO:
-   no se prioriza apoyo tecnologico.
-   ============================================================ */
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7041, 2015, 6012, 1, 'MEDIA', 'ASIGNADO');
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7042, 2015, 6021, 1, 'ALTA', 'ASIGNADO');
-
-
-/* Esther - semestre 2
-   Lenguaje: 4.5 -> material */
-
-INSERT INTO ASIGNACION_APOYO
-VALUES (7043, 2015, 6012, 2, 'MEDIA', 'RECOMENDADO');
-
 
 COMMIT;
