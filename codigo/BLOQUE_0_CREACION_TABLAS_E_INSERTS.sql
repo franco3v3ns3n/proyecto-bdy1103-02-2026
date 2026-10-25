@@ -261,8 +261,6 @@ CREATE TABLE ASIGNACION_APOYO (
     id_matricula     NUMBER(10)     NOT NULL,
     id_apoyo         NUMBER(8)      NOT NULL,
     semestre         NUMBER(1)      NOT NULL,
-    prioridad        VARCHAR2(10)   NOT NULL,
-    estado           VARCHAR2(15)   DEFAULT 'RECOMENDADO' NOT NULL,
 
     CONSTRAINT fk_asignacion_matricula
         FOREIGN KEY (id_matricula)
@@ -275,25 +273,6 @@ CREATE TABLE ASIGNACION_APOYO (
     CONSTRAINT ck_asignacion_semestre
         CHECK (
             semestre IN (1, 2)
-        ),
-
-    CONSTRAINT ck_asignacion_prioridad
-        CHECK (
-            prioridad IN (
-                'BAJA',
-                'MEDIA',
-                'ALTA'
-            )
-        ),
-
-    CONSTRAINT ck_asignacion_estado
-        CHECK (
-            estado IN (
-                'RECOMENDADO',
-                'ASIGNADO',
-                'FINALIZADO',
-                'CANCELADO'
-            )
         ),
 
     CONSTRAINT uq_asignacion_apoyo
