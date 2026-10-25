@@ -1,0 +1,28 @@
+# ==========================================
+# Archivos fuente del informe Typst
+# ==========================================
+
+/main.typ
+/anexos/
+/estilos/
+/imagenes/
+/referencias/
+/secciones/
+
+# ==========================================
+# Informes PDF
+# ==========================================
+
+# Ignorar todos los PDF de la raíz
+/*.pdf
+
+# Permitir informes de avance con fecha y hora
+!/Informe-EP2-*.pdf
+
+# ==========================================
+# Archivos temporales
+# ==========================================
+
+*.tmp
+*.bak
+*~
