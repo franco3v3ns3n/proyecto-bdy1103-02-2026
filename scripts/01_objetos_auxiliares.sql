@@ -1,6 +1,12 @@
 -- 01_objetos_auxiliares.sql
--- Ejecutar una sola vez sobre el esquema actual ya creado.
--- No elimina ni recrea las tablas del proyecto.
+-- Recrea los objetos auxiliares del proyecto.
+-- ATENCION: borra el historial de AUDITORIA_ASIGNACION
+-- y reinicia ambas secuencias.
+-- Ejecutar despues de 00_creacion_tablas_e_inserts.sql.
+
+DROP TABLE AUDITORIA_ASIGNACION CASCADE CONSTRAINTS;
+DROP SEQUENCE SEQ_ASIGNACION_APOYO;
+DROP SEQUENCE SEQ_AUDITORIA_ASIGNACION;
 
 CREATE TABLE AUDITORIA_ASIGNACION (
     id_evento      NUMBER        PRIMARY KEY,
