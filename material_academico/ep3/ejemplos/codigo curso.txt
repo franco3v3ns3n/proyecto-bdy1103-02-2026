@@ -1,0 +1,85 @@
+from pymongo import MongoClient
+uri = "mongodb+srv://usuario_ejemplo:clave_ejemplo@cluster.example.invalid/?retryWrites=true&w=majority"
+client = MongoClient(uri, serverSelectionTimeoutMS=5000)
+try:
+  client.admin.command('ping')
+  print("¡Conexión exitosa a MongoDB!")
+except Exception as e:
+  print(f"Error detallado: {e}")
+------------------------------------------------------------------------
+pip install pymongo
+------------------------------------------------------------------------
+from pymongo import MongoClient
+from bson.objectid import ObjectId
+
+# 1. CONEXIÓN A MONGODB
+# Cambia la URI si usas MongoDB Atlas (ej. "mongodb+srv://usuario_ejemplo:clave_ejemplo@cluster.example.invalid/")
+URI = "mongodb://localhost:27017/"
+cliente = MongoClient(URI)
+
+# Seleccionar base de datos y colección (se crean automáticamente al insertar datos)
+db = cliente["mi_base_datos"]
+coleccion = db["usuarios"]
+
+
+# 2. CREATE (Crear / Insertar)
+def crear_usuario(nombre, edad, correo):
+    nuevo_usuario = {
+        "nombre": nombre,
+        "edad": edad,
+        "correo": correo
+    }
+    resultado = coleccion.insert_one(nuevo_usuario)
+    print(f"Usuario creado con ID: {resultado.inserted_id}")
+    return resultado.inserted_id
+
+
+# 3. READ (Leer / Consultar)
+def obtener_usuarios():
+    print("\n--- Lista de Usuarios ---")
+    for usuario in coleccion.find():
+        print(usuario)
+
+def buscar_usuario_por_id(usuario_id):
+    usuario = coleccion.find_one({"_id": ObjectId(usuario_id)})
+    print(f"\nUsuario encontrado: {usuario}")
+    return usuario
+
+
+# 4. UPDATE (Actualizar)
+def actualizar_usuario(usuario_id, nuevos_datos):
+    filtro = {"_id": ObjectId(usuario_id)}
+    actualizacion = {"$set": nuevos_datos}
+    resultado = coleccion.update_one(filtro, actualizacion)
+    print(f"\nDocumentos modificados: {resultado.modified_count}")
+
+
+# 5. DELETE (Eliminar)
+def eliminar_usuario(usuario_id):
+    filtro = {"_id": ObjectId(usuario_id)}
+    resultado = coleccion.delete_one(filtro)
+    print(f"\nDocumentos eliminados: {resultado.deleted_count}")
+
+
+# --- EJEMPLO DE USO ---
+if __name__ == "__main__":
+    try:
+        # Crear
+        id_creado = crear_usuario("Ana Pérez", 28, "ana@ejemplo.com")
+
+        # Leer todos y uno específico
+        obtener_usuarios()
+        buscar_usuario_por_id(id_creado)
+
+        # Actualizar
+        actualizar_usuario(id_creado, {"edad": 29, "ciudad": "Santiago"})
+        buscar_usuario_por_id(id_creado)
+
+        # Eliminar
+        eliminar_usuario(id_creado)
+        obtener_usuarios()
+
+    finally:
+        # Cerrar la conexión al finalizar
+        cliente.close()
+
