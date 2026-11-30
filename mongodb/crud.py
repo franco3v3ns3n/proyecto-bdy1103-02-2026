@@ -13,8 +13,10 @@ PROYECCION_MATRICULA = {"_id": 1, "id_estudiante": 1, "id_escuela": 1, "curso": 
 
 
 def _validar_entero_positivo(valor, campo):
-    if type(valor) is not int or valor <= 0:
+    if not isinstance(valor, int) or isinstance(valor, bool) or valor <= 0:
         raise ValueError(f"{campo} debe ser un entero positivo.")
+    if valor >= 2**63:
+        raise ValueError(f"{campo} excede el rango de enteros de MongoDB.")
 
 
 def _validar_curso(curso):
@@ -172,8 +174,11 @@ def total_recomendaciones(base):
 
 
 def _validar_promedio(promedio):
-    if type(promedio) not in (int, float) or not isfinite(promedio):
+    if (not isinstance(promedio, (int, float)) or isinstance(promedio, bool)
+            or (isinstance(promedio, float) and not isfinite(promedio))):
         raise ValueError("El promedio indicado debe ser un número finito.")
+    if isinstance(promedio, int) and not -(2**63) <= promedio < 2**63:
+        raise ValueError("El promedio indicado excede el rango de enteros de MongoDB.")
 
 
 def buscar_matriculas_con_promedio_inferior(base, semestre, promedio=4.0):
@@ -251,7 +256,7 @@ def eliminar_estudiante(base, id_estudiante):
 
 
 def _validar_promedio_academico(promedio):
-    if type(promedio) not in (int, float) or not 1 <= promedio <= 7:
+    if not isinstance(promedio, (int, float)) or isinstance(promedio, bool) or not 1 <= promedio <= 7:
         raise ValueError("El promedio académico debe ser un número finito entre 1 y 7.")
 
 
