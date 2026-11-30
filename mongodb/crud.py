@@ -219,6 +219,165 @@ def buscar_matriculas_con_nivel_socioeconomico_o_apoyo_bajo(base, semestre):
     return _listar_matriculas(base, filtro)
 
 
+_SIN_CAMBIO = object()
+
+
+def actualizar_estudiante(base, id_estudiante, *, nombres=_SIN_CAMBIO, apellidos=_SIN_CAMBIO,
+                          fecha_nacimiento=_SIN_CAMBIO):
+    _validar_entero_positivo(id_estudiante, "El identificador del estudiante")
+    cambios = {}
+    for campo, valor in (("nombres", nombres), ("apellidos", apellidos)):
+        if valor is not _SIN_CAMBIO:
+            if not isinstance(valor, str) or not valor.strip():
+                raise ValueError(f"El campo {campo} debe contener texto.")
+            cambios[campo] = valor
+    if fecha_nacimiento is not _SIN_CAMBIO:
+        cambios["fecha_nacimiento"] = _fecha_nacimiento_utc(fecha_nacimiento)
+    if not cambios:
+        raise ValueError("Indica al menos un campo para actualizar.")
+
+    resultado = base.estudiantes.update_one({"_id": id_estudiante}, {"$set": cambios})
+    if resultado.matched_count == 0:
+        raise ValueError(f"El estudiante {id_estudiante} no existe.")
+    return resultado.modified_count
+
+
+def eliminar_estudiante(base, id_estudiante):
+    if buscar_estudiante(base, id_estudiante) is None:
+        raise ValueError(f"El estudiante {id_estudiante} no existe.")
+    if base.matriculas.find_one({"id_estudiante": id_estudiante}, {"_id": 1}) is not None:
+        raise ValueError(f"El estudiante {id_estudiante} tiene matrículas asociadas.")
+    return base.estudiantes.delete_one({"_id": id_estudiante}).deleted_count
+
+
+def _validar_promedio_academico(promedio):
+    if type(promedio) not in (int, float) or not 1 <= promedio <= 7:
+        raise ValueError("El promedio académico debe ser un número finito entre 1 y 7.")
+
+
+def _existe_identificador_embebido(base, ruta, identificador):
+    filtro = {"$or": [{f"semestres.{clave}.{ruta}": identificador} for clave in ("s1", "s2")]}
+    return base.matriculas.find_one(filtro, {"_id": 1}) is not None
+
+
+def agregar_rendimiento(base, id_matricula, semestre, id_rendimiento, id_asignatura, promedio):
+    clave = _clave_semestre(semestre)
+    _validar_entero_positivo(id_rendimiento, "El identificador del rendimiento")
+    _validar_entero_positivo(id_asignatura, "El identificador de la asignatura")
+    _validar_promedio_academico(promedio)
+
+    matricula = buscar_matricula(base, id_matricula)
+    if matricula is None:
+        raise ValueError(f"La matrícula {id_matricula} no existe.")
+    asignatura = base.asignaturas.find_one({"_id": id_asignatura}, {"curso": 1})
+    if asignatura is None:
+        raise ValueError(f"La asignatura {id_asignatura} no existe.")
+    if asignatura["curso"] != matricula["curso"]:
+        raise ValueError(f"La asignatura {id_asignatura} no corresponde al curso de la matrícula.")
+    if _existe_identificador_embebido(base, "rendimientos.id_rendimiento", id_rendimiento):
+        raise ValueError(f"Ya existe un rendimiento con identificador {id_rendimiento}.")
+
+    rendimiento = {
+        "id_rendimiento": id_rendimiento,
+        "id_asignatura": id_asignatura,
+        "promedio": float(promedio),
+    }
+    ruta = f"semestres.{clave}.rendimientos"
+    filtro = {"_id": id_matricula, f"{ruta}.id_asignatura": {"$ne": id_asignatura}}
+    resultado = base.matriculas.update_one(filtro, {"$push": {ruta: rendimiento}})
+    if resultado.matched_count == 0:
+        raise ValueError(f"La asignatura {id_asignatura} ya tiene un rendimiento en {clave} "
+                         f"o la matrícula {id_matricula} dejó de existir.")
+    return id_rendimiento
+
+
+def _posicion_rendimiento(base, id_matricula, semestre, id_rendimiento):
+    _validar_entero_positivo(id_rendimiento, "El identificador del rendimiento")
+    for posicion, rendimiento in enumerate(consultar_rendimientos(base, id_matricula, semestre)):
+        if rendimiento["id_rendimiento"] == id_rendimiento:
+            return posicion
+    raise ValueError(f"El rendimiento {id_rendimiento} no existe en el semestre indicado.")
+
+
+def actualizar_promedio(base, id_matricula, semestre, id_rendimiento, promedio):
+    _validar_promedio_academico(promedio)
+    clave = _clave_semestre(semestre)
+    posicion = _posicion_rendimiento(base, id_matricula, semestre, id_rendimiento)
+    ruta = f"semestres.{clave}.rendimientos.{posicion}"
+    filtro = {"_id": id_matricula, f"{ruta}.id_rendimiento": id_rendimiento}
+    resultado = base.matriculas.update_one(filtro, {"$set": {f"{ruta}.promedio": float(promedio)}})
+    if resultado.matched_count == 0:
+        raise ValueError(f"El rendimiento {id_rendimiento} ya no está en la posición consultada.")
+    return resultado.modified_count
+
+
+def eliminar_rendimiento(base, id_matricula, semestre, id_rendimiento):
+    clave = _clave_semestre(semestre)
+    _posicion_rendimiento(base, id_matricula, semestre, id_rendimiento)
+    ruta = f"semestres.{clave}.rendimientos"
+    filtro = {"_id": id_matricula, f"{ruta}.id_rendimiento": id_rendimiento}
+    resultado = base.matriculas.update_one(filtro, {"$pull": {ruta: {"id_rendimiento": id_rendimiento}}})
+    if resultado.matched_count == 0:
+        raise ValueError(f"El rendimiento {id_rendimiento} ya no existe en el semestre indicado.")
+    return resultado.modified_count
+
+
+def _validar_nivel_diagnostico(campo, valor):
+    if valor not in ("BAJO", "MEDIO", "ALTO"):
+        raise ValueError(f"El campo {campo} debe ser BAJO, MEDIO o ALTO.")
+
+
+def registrar_diagnostico(base, id_matricula, semestre, id_diagnostico,
+                          nivel_apoyo_hogar, nivel_socioeconomico, nivel_acceso_recursos):
+    clave = _clave_semestre(semestre)
+    _validar_entero_positivo(id_diagnostico, "El identificador del diagnóstico")
+    niveles = {
+        "nivel_apoyo_hogar": nivel_apoyo_hogar,
+        "nivel_socioeconomico": nivel_socioeconomico,
+        "nivel_acceso_recursos": nivel_acceso_recursos,
+    }
+    for campo, valor in niveles.items():
+        _validar_nivel_diagnostico(campo, valor)
+    if consultar_diagnostico(base, id_matricula, semestre) is not None:
+        raise ValueError(f"La matrícula {id_matricula} ya tiene un diagnóstico en {clave}.")
+    if _existe_identificador_embebido(base, "diagnostico.id_diagnostico", id_diagnostico):
+        raise ValueError(f"Ya existe un diagnóstico con identificador {id_diagnostico}.")
+
+    ruta = f"semestres.{clave}.diagnostico"
+    diagnostico = {"id_diagnostico": id_diagnostico, **niveles}
+    resultado = base.matriculas.update_one({"_id": id_matricula, ruta: None}, {"$set": {ruta: diagnostico}})
+    if resultado.matched_count == 0:
+        raise ValueError(f"No se pudo registrar el diagnóstico de la matrícula {id_matricula} en {clave}.")
+    return id_diagnostico
+
+
+def actualizar_diagnostico(base, id_matricula, semestre, *, nivel_apoyo_hogar=_SIN_CAMBIO,
+                           nivel_socioeconomico=_SIN_CAMBIO, nivel_acceso_recursos=_SIN_CAMBIO):
+    clave = _clave_semestre(semestre)
+    ruta = f"semestres.{clave}.diagnostico"
+    niveles = {
+        "nivel_apoyo_hogar": nivel_apoyo_hogar,
+        "nivel_socioeconomico": nivel_socioeconomico,
+        "nivel_acceso_recursos": nivel_acceso_recursos,
+    }
+    cambios = {}
+    for campo, valor in niveles.items():
+        if valor is not _SIN_CAMBIO:
+            _validar_nivel_diagnostico(campo, valor)
+            cambios[f"{ruta}.{campo}"] = valor
+    if not cambios:
+        raise ValueError("Indica al menos un nivel para actualizar.")
+    diagnostico = consultar_diagnostico(base, id_matricula, semestre)
+    if diagnostico is None:
+        raise ValueError(f"La matrícula {id_matricula} no tiene diagnóstico en {clave}.")
+
+    filtro = {"_id": id_matricula, f"{ruta}.id_diagnostico": diagnostico["id_diagnostico"]}
+    resultado = base.matriculas.update_one(filtro, {"$set": cambios})
+    if resultado.matched_count == 0:
+        raise ValueError(f"El diagnóstico de la matrícula {id_matricula} en {clave} cambió o ya no existe.")
+    return resultado.modified_count
+
+
 if __name__ == "__main__":
     if __package__:
         from .conexion import conectar
