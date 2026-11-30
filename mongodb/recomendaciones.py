@@ -1,3 +1,6 @@
+from pymongo.errors import PyMongoError
+
+
 if __package__:
     from . import crud
 else:
@@ -59,3 +62,129 @@ def determinar_recomendaciones(base, id_matricula, semestre):
     sociales = determinar_apoyos_sociales(base, id_matricula, semestre)
     academicos = determinar_apoyos_academicos(base, id_matricula, semestre)
     return sorted(set(sociales + academicos))
+
+
+consultar_recomendaciones = crud.consultar_recomendaciones
+total_recomendaciones = crud.total_recomendaciones
+_TIPOS_APOYO = ("TUTORIA", "MATERIAL_EDUCATIVO", "MENTORIA", "APOYO_TECNOLOGICO")
+
+
+def _validar_referencias(base, id_matricula, semestre, id_apoyo):
+    crud._clave_semestre(semestre)
+    crud._validar_entero_positivo(id_apoyo, "El identificador del apoyo")
+    matricula = crud.buscar_matricula(base, id_matricula)
+    if matricula is None:
+        raise ValueError(f"La matrícula {id_matricula} no existe.")
+    apoyo = base.apoyos.find_one({"_id": id_apoyo})
+    if apoyo is None:
+        raise ValueError(f"El apoyo {id_apoyo} no existe.")
+    if apoyo["tipo_apoyo"] in ("TUTORIA", "MATERIAL_EDUCATIVO"):
+        asignatura = base.asignaturas.find_one({"_id": apoyo.get("id_asignatura")}, {"curso": 1})
+        if asignatura is None or asignatura["curso"] != matricula["curso"]:
+            raise ValueError(f"El apoyo {id_apoyo} no corresponde al curso de la matrícula {id_matricula}.")
+
+
+def agregar_recomendacion(base, id_matricula, semestre, id_apoyo):
+    _validar_referencias(base, id_matricula, semestre, id_apoyo)
+    documento = {"id_matricula": id_matricula, "semestre": semestre, "id_apoyo": id_apoyo}
+    if base.recomendaciones.find_one(documento, {"_id": 1}) is not None:
+        raise ValueError("Ya existe una recomendación para esa matrícula, semestre y apoyo.")
+    if id_apoyo not in determinar_recomendaciones(base, id_matricula, semestre):
+        raise ValueError("El apoyo no corresponde a los antecedentes de la matrícula en ese semestre.")
+    return base.recomendaciones.insert_one(documento).inserted_id
+
+
+def eliminar_recomendacion(base, id_matricula, semestre, id_apoyo):
+    _validar_referencias(base, id_matricula, semestre, id_apoyo)
+    coincidencias = [doc for doc in consultar_recomendaciones(base, id_matricula, semestre)
+                     if doc["id_apoyo"] == id_apoyo]
+    if len(coincidencias) != 1:
+        raise ValueError("Se esperaba una única recomendación para esa matrícula, semestre y apoyo.")
+    if id_apoyo in determinar_recomendaciones(base, id_matricula, semestre):
+        raise ValueError("El apoyo sigue correspondiendo a la matrícula en ese semestre.")
+    resultado = base.recomendaciones.delete_one({"_id": coincidencias[0]["_id"]})
+    if resultado.deleted_count != 1:
+        raise ValueError("La recomendación ya no está almacenada.")
+    return resultado.deleted_count
+
+
+def _consultar_periodo(base, matriculas, semestre):
+    filtro = {"id_matricula": {"$in": [m["_id"] for m in matriculas]}, "semestre": semestre}
+    return list(base.recomendaciones.find(filtro).sort([("id_matricula", 1), ("id_apoyo", 1)]))
+
+
+def listar_recomendaciones_periodo(base, anio, semestre):
+    crud._clave_semestre(semestre)
+    return _consultar_periodo(base, crud.listar_matriculas(base, anio), semestre)
+
+
+def generar_recomendaciones(base, anio, semestre):
+    crud._clave_semestre(semestre)
+    matriculas = crud.listar_matriculas(base, anio)
+    if not matriculas:
+        raise ValueError(f"No existen matrículas para el año {anio}.")
+
+    # Todo el período debe tener un diagnóstico y apoyos calculables antes de escribir.
+    esperadas = set()
+    for matricula in matriculas:
+        id_matricula = matricula["_id"]
+        for id_apoyo in determinar_recomendaciones(base, id_matricula, semestre):
+            esperadas.add((id_matricula, id_apoyo))
+
+    almacenadas = _consultar_periodo(base, matriculas, semestre)
+    existentes = {(doc["id_matricula"], doc["id_apoyo"]) for doc in almacenadas}
+    if len(existentes) != len(almacenadas):
+        raise ValueError("El período contiene recomendaciones duplicadas.")
+    por_incorporar = sorted(esperadas - existentes)
+    por_eliminar = sorted(existentes - esperadas)
+    for id_matricula, id_apoyo in por_incorporar + por_eliminar:
+        _validar_referencias(base, id_matricula, semestre, id_apoyo)
+
+    try:
+        for id_matricula, id_apoyo in por_incorporar:
+            agregar_recomendacion(base, id_matricula, semestre, id_apoyo)
+        for id_matricula, id_apoyo in por_eliminar:
+            eliminar_recomendacion(base, id_matricula, semestre, id_apoyo)
+    except (PyMongoError, ValueError) as error:
+        raise RuntimeError(f"El reprocesamiento de {anio}, semestre {semestre}, puede haber quedado parcial: {error}") from error
+
+    return {
+        "matriculas_procesadas": len(matriculas),
+        "recomendaciones_incorporadas": len(por_incorporar),
+        "recomendaciones_eliminadas": len(por_eliminar),
+        "recomendaciones_conservadas": len(esperadas & existentes),
+    }
+
+
+def resumen_recomendaciones(base, anio, semestre):
+    crud._clave_semestre(semestre)
+    matriculas = crud.listar_matriculas(base, anio)
+    escuelas_por_matricula = {m["_id"]: m["id_escuela"] for m in matriculas}
+    tipos_por_apoyo = {apoyo["_id"]: apoyo["tipo_apoyo"] for apoyo in crud.listar_apoyos(base)}
+    escuelas = {
+        escuela["_id"]: {
+            "id_escuela": escuela["_id"],
+            "nombre": escuela["nombre"],
+            "por_tipo": dict.fromkeys(_TIPOS_APOYO, 0),
+            "total": 0,
+        }
+        for escuela in crud.listar_escuelas(base)
+    }
+    totales_por_tipo = dict.fromkeys(_TIPOS_APOYO, 0)
+    almacenadas = _consultar_periodo(base, matriculas, semestre)
+    for doc in almacenadas:
+        id_escuela = escuelas_por_matricula[doc["id_matricula"]]
+        tipo = tipos_por_apoyo.get(doc["id_apoyo"])
+        if id_escuela not in escuelas or tipo not in totales_por_tipo:
+            raise ValueError(f"La recomendación {doc['_id']} tiene una referencia de escuela o apoyo inválida.")
+        escuelas[id_escuela]["por_tipo"][tipo] += 1
+        escuelas[id_escuela]["total"] += 1
+        totales_por_tipo[tipo] += 1
+
+    return {
+        "anio": anio,
+        "semestre": semestre,
+        "escuelas": list(escuelas.values()),
+        "totales_por_tipo": totales_por_tipo,
+        "total": len(almacenadas),
+    }
