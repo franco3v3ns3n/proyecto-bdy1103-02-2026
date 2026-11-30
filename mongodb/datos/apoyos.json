@@ -1,0 +1,518 @@
+[
+  {
+    "_id": 60001,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Matematica 1 Basico",
+    "descripcion": "Tutoria academica para Matematica de 1 Basico",
+    "id_asignatura": 30001
+  },
+  {
+    "_id": 60002,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Matematica 1 Basico",
+    "descripcion": "Material complementario para Matematica de 1 Basico",
+    "id_asignatura": 30001
+  },
+  {
+    "_id": 60003,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Lenguaje 1 Basico",
+    "descripcion": "Tutoria academica para Lenguaje de 1 Basico",
+    "id_asignatura": 30002
+  },
+  {
+    "_id": 60004,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Lenguaje 1 Basico",
+    "descripcion": "Material complementario para Lenguaje de 1 Basico",
+    "id_asignatura": 30002
+  },
+  {
+    "_id": 60005,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Historia 1 Basico",
+    "descripcion": "Tutoria academica para Historia de 1 Basico",
+    "id_asignatura": 30003
+  },
+  {
+    "_id": 60006,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Historia 1 Basico",
+    "descripcion": "Material complementario para Historia de 1 Basico",
+    "id_asignatura": 30003
+  },
+  {
+    "_id": 60007,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Matematica 2 Basico",
+    "descripcion": "Tutoria academica para Matematica de 2 Basico",
+    "id_asignatura": 30004
+  },
+  {
+    "_id": 60008,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Matematica 2 Basico",
+    "descripcion": "Material complementario para Matematica de 2 Basico",
+    "id_asignatura": 30004
+  },
+  {
+    "_id": 60009,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Lenguaje 2 Basico",
+    "descripcion": "Tutoria academica para Lenguaje de 2 Basico",
+    "id_asignatura": 30005
+  },
+  {
+    "_id": 60010,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Lenguaje 2 Basico",
+    "descripcion": "Material complementario para Lenguaje de 2 Basico",
+    "id_asignatura": 30005
+  },
+  {
+    "_id": 60011,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Historia 2 Basico",
+    "descripcion": "Tutoria academica para Historia de 2 Basico",
+    "id_asignatura": 30006
+  },
+  {
+    "_id": 60012,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Historia 2 Basico",
+    "descripcion": "Material complementario para Historia de 2 Basico",
+    "id_asignatura": 30006
+  },
+  {
+    "_id": 60013,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Matematica 3 Basico",
+    "descripcion": "Tutoria academica para Matematica de 3 Basico",
+    "id_asignatura": 30007
+  },
+  {
+    "_id": 60014,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Matematica 3 Basico",
+    "descripcion": "Material complementario para Matematica de 3 Basico",
+    "id_asignatura": 30007
+  },
+  {
+    "_id": 60015,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Lenguaje 3 Basico",
+    "descripcion": "Tutoria academica para Lenguaje de 3 Basico",
+    "id_asignatura": 30008
+  },
+  {
+    "_id": 60016,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Lenguaje 3 Basico",
+    "descripcion": "Material complementario para Lenguaje de 3 Basico",
+    "id_asignatura": 30008
+  },
+  {
+    "_id": 60017,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Historia 3 Basico",
+    "descripcion": "Tutoria academica para Historia de 3 Basico",
+    "id_asignatura": 30009
+  },
+  {
+    "_id": 60018,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Historia 3 Basico",
+    "descripcion": "Material complementario para Historia de 3 Basico",
+    "id_asignatura": 30009
+  },
+  {
+    "_id": 60019,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Matematica 4 Basico",
+    "descripcion": "Tutoria academica para Matematica de 4 Basico",
+    "id_asignatura": 30010
+  },
+  {
+    "_id": 60020,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Matematica 4 Basico",
+    "descripcion": "Material complementario para Matematica de 4 Basico",
+    "id_asignatura": 30010
+  },
+  {
+    "_id": 60021,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Lenguaje 4 Basico",
+    "descripcion": "Tutoria academica para Lenguaje de 4 Basico",
+    "id_asignatura": 30011
+  },
+  {
+    "_id": 60022,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Lenguaje 4 Basico",
+    "descripcion": "Material complementario para Lenguaje de 4 Basico",
+    "id_asignatura": 30011
+  },
+  {
+    "_id": 60023,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Historia 4 Basico",
+    "descripcion": "Tutoria academica para Historia de 4 Basico",
+    "id_asignatura": 30012
+  },
+  {
+    "_id": 60024,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Historia 4 Basico",
+    "descripcion": "Material complementario para Historia de 4 Basico",
+    "id_asignatura": 30012
+  },
+  {
+    "_id": 60025,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Matematica 5 Basico",
+    "descripcion": "Tutoria academica para Matematica de 5 Basico",
+    "id_asignatura": 30013
+  },
+  {
+    "_id": 60026,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Matematica 5 Basico",
+    "descripcion": "Material complementario para Matematica de 5 Basico",
+    "id_asignatura": 30013
+  },
+  {
+    "_id": 60027,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Lenguaje 5 Basico",
+    "descripcion": "Tutoria academica para Lenguaje de 5 Basico",
+    "id_asignatura": 30014
+  },
+  {
+    "_id": 60028,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Lenguaje 5 Basico",
+    "descripcion": "Material complementario para Lenguaje de 5 Basico",
+    "id_asignatura": 30014
+  },
+  {
+    "_id": 60029,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Historia 5 Basico",
+    "descripcion": "Tutoria academica para Historia de 5 Basico",
+    "id_asignatura": 30015
+  },
+  {
+    "_id": 60030,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Historia 5 Basico",
+    "descripcion": "Material complementario para Historia de 5 Basico",
+    "id_asignatura": 30015
+  },
+  {
+    "_id": 60031,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Matematica 6 Basico",
+    "descripcion": "Tutoria academica para Matematica de 6 Basico",
+    "id_asignatura": 30016
+  },
+  {
+    "_id": 60032,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Matematica 6 Basico",
+    "descripcion": "Material complementario para Matematica de 6 Basico",
+    "id_asignatura": 30016
+  },
+  {
+    "_id": 60033,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Lenguaje 6 Basico",
+    "descripcion": "Tutoria academica para Lenguaje de 6 Basico",
+    "id_asignatura": 30017
+  },
+  {
+    "_id": 60034,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Lenguaje 6 Basico",
+    "descripcion": "Material complementario para Lenguaje de 6 Basico",
+    "id_asignatura": 30017
+  },
+  {
+    "_id": 60035,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Historia 6 Basico",
+    "descripcion": "Tutoria academica para Historia de 6 Basico",
+    "id_asignatura": 30018
+  },
+  {
+    "_id": 60036,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Historia 6 Basico",
+    "descripcion": "Material complementario para Historia de 6 Basico",
+    "id_asignatura": 30018
+  },
+  {
+    "_id": 60037,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Matematica 7 Basico",
+    "descripcion": "Tutoria academica para Matematica de 7 Basico",
+    "id_asignatura": 30019
+  },
+  {
+    "_id": 60038,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Matematica 7 Basico",
+    "descripcion": "Material complementario para Matematica de 7 Basico",
+    "id_asignatura": 30019
+  },
+  {
+    "_id": 60039,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Lenguaje 7 Basico",
+    "descripcion": "Tutoria academica para Lenguaje de 7 Basico",
+    "id_asignatura": 30020
+  },
+  {
+    "_id": 60040,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Lenguaje 7 Basico",
+    "descripcion": "Material complementario para Lenguaje de 7 Basico",
+    "id_asignatura": 30020
+  },
+  {
+    "_id": 60041,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Historia 7 Basico",
+    "descripcion": "Tutoria academica para Historia de 7 Basico",
+    "id_asignatura": 30021
+  },
+  {
+    "_id": 60042,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Historia 7 Basico",
+    "descripcion": "Material complementario para Historia de 7 Basico",
+    "id_asignatura": 30021
+  },
+  {
+    "_id": 60043,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Matematica 8 Basico",
+    "descripcion": "Tutoria academica para Matematica de 8 Basico",
+    "id_asignatura": 30022
+  },
+  {
+    "_id": 60044,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Matematica 8 Basico",
+    "descripcion": "Material complementario para Matematica de 8 Basico",
+    "id_asignatura": 30022
+  },
+  {
+    "_id": 60045,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Lenguaje 8 Basico",
+    "descripcion": "Tutoria academica para Lenguaje de 8 Basico",
+    "id_asignatura": 30023
+  },
+  {
+    "_id": 60046,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Lenguaje 8 Basico",
+    "descripcion": "Material complementario para Lenguaje de 8 Basico",
+    "id_asignatura": 30023
+  },
+  {
+    "_id": 60047,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Historia 8 Basico",
+    "descripcion": "Tutoria academica para Historia de 8 Basico",
+    "id_asignatura": 30024
+  },
+  {
+    "_id": 60048,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Historia 8 Basico",
+    "descripcion": "Material complementario para Historia de 8 Basico",
+    "id_asignatura": 30024
+  },
+  {
+    "_id": 60049,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Matematica 1 Medio",
+    "descripcion": "Tutoria academica para Matematica de 1 Medio",
+    "id_asignatura": 30025
+  },
+  {
+    "_id": 60050,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Matematica 1 Medio",
+    "descripcion": "Material complementario para Matematica de 1 Medio",
+    "id_asignatura": 30025
+  },
+  {
+    "_id": 60051,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Lenguaje 1 Medio",
+    "descripcion": "Tutoria academica para Lenguaje de 1 Medio",
+    "id_asignatura": 30026
+  },
+  {
+    "_id": 60052,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Lenguaje 1 Medio",
+    "descripcion": "Material complementario para Lenguaje de 1 Medio",
+    "id_asignatura": 30026
+  },
+  {
+    "_id": 60053,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Historia 1 Medio",
+    "descripcion": "Tutoria academica para Historia de 1 Medio",
+    "id_asignatura": 30027
+  },
+  {
+    "_id": 60054,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Historia 1 Medio",
+    "descripcion": "Material complementario para Historia de 1 Medio",
+    "id_asignatura": 30027
+  },
+  {
+    "_id": 60055,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Matematica 2 Medio",
+    "descripcion": "Tutoria academica para Matematica de 2 Medio",
+    "id_asignatura": 30028
+  },
+  {
+    "_id": 60056,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Matematica 2 Medio",
+    "descripcion": "Material complementario para Matematica de 2 Medio",
+    "id_asignatura": 30028
+  },
+  {
+    "_id": 60057,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Lenguaje 2 Medio",
+    "descripcion": "Tutoria academica para Lenguaje de 2 Medio",
+    "id_asignatura": 30029
+  },
+  {
+    "_id": 60058,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Lenguaje 2 Medio",
+    "descripcion": "Material complementario para Lenguaje de 2 Medio",
+    "id_asignatura": 30029
+  },
+  {
+    "_id": 60059,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Historia 2 Medio",
+    "descripcion": "Tutoria academica para Historia de 2 Medio",
+    "id_asignatura": 30030
+  },
+  {
+    "_id": 60060,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Historia 2 Medio",
+    "descripcion": "Material complementario para Historia de 2 Medio",
+    "id_asignatura": 30030
+  },
+  {
+    "_id": 60061,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Matematica 3 Medio",
+    "descripcion": "Tutoria academica para Matematica de 3 Medio",
+    "id_asignatura": 30031
+  },
+  {
+    "_id": 60062,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Matematica 3 Medio",
+    "descripcion": "Material complementario para Matematica de 3 Medio",
+    "id_asignatura": 30031
+  },
+  {
+    "_id": 60063,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Lenguaje 3 Medio",
+    "descripcion": "Tutoria academica para Lenguaje de 3 Medio",
+    "id_asignatura": 30032
+  },
+  {
+    "_id": 60064,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Lenguaje 3 Medio",
+    "descripcion": "Material complementario para Lenguaje de 3 Medio",
+    "id_asignatura": 30032
+  },
+  {
+    "_id": 60065,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Historia 3 Medio",
+    "descripcion": "Tutoria academica para Historia de 3 Medio",
+    "id_asignatura": 30033
+  },
+  {
+    "_id": 60066,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Historia 3 Medio",
+    "descripcion": "Material complementario para Historia de 3 Medio",
+    "id_asignatura": 30033
+  },
+  {
+    "_id": 60067,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Matematica 4 Medio",
+    "descripcion": "Tutoria academica para Matematica de 4 Medio",
+    "id_asignatura": 30034
+  },
+  {
+    "_id": 60068,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Matematica 4 Medio",
+    "descripcion": "Material complementario para Matematica de 4 Medio",
+    "id_asignatura": 30034
+  },
+  {
+    "_id": 60069,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Lenguaje 4 Medio",
+    "descripcion": "Tutoria academica para Lenguaje de 4 Medio",
+    "id_asignatura": 30035
+  },
+  {
+    "_id": 60070,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Lenguaje 4 Medio",
+    "descripcion": "Material complementario para Lenguaje de 4 Medio",
+    "id_asignatura": 30035
+  },
+  {
+    "_id": 60071,
+    "tipo_apoyo": "TUTORIA",
+    "nombre": "Tutoria Historia 4 Medio",
+    "descripcion": "Tutoria academica para Historia de 4 Medio",
+    "id_asignatura": 30036
+  },
+  {
+    "_id": 60072,
+    "tipo_apoyo": "MATERIAL_EDUCATIVO",
+    "nombre": "Material Historia 4 Medio",
+    "descripcion": "Material complementario para Historia de 4 Medio",
+    "id_asignatura": 30036
+  },
+  {
+    "_id": 60073,
+    "tipo_apoyo": "MENTORIA",
+    "nombre": "Programa de Mentoria",
+    "descripcion": "Acompanamiento y orientacion para estudiantes con bajo apoyo en el hogar"
+  },
+  {
+    "_id": 60074,
+    "tipo_apoyo": "APOYO_TECNOLOGICO",
+    "nombre": "Apoyo Tecnologico Temporal",
+    "descripcion": "Prestamo temporal de dispositivo y/o acceso a conectividad segun la necesidad del estudiante"
+  }
+]

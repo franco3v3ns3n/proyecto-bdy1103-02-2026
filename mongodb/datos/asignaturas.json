@@ -1,0 +1,218 @@
+[
+  {
+    "_id": 30001,
+    "curso": "1B",
+    "codigo": "MAT_1B",
+    "nombre": "Matematica 1 Basico"
+  },
+  {
+    "_id": 30002,
+    "curso": "1B",
+    "codigo": "LEN_1B",
+    "nombre": "Lenguaje 1 Basico"
+  },
+  {
+    "_id": 30003,
+    "curso": "1B",
+    "codigo": "HIS_1B",
+    "nombre": "Historia 1 Basico"
+  },
+  {
+    "_id": 30004,
+    "curso": "2B",
+    "codigo": "MAT_2B",
+    "nombre": "Matematica 2 Basico"
+  },
+  {
+    "_id": 30005,
+    "curso": "2B",
+    "codigo": "LEN_2B",
+    "nombre": "Lenguaje 2 Basico"
+  },
+  {
+    "_id": 30006,
+    "curso": "2B",
+    "codigo": "HIS_2B",
+    "nombre": "Historia 2 Basico"
+  },
+  {
+    "_id": 30007,
+    "curso": "3B",
+    "codigo": "MAT_3B",
+    "nombre": "Matematica 3 Basico"
+  },
+  {
+    "_id": 30008,
+    "curso": "3B",
+    "codigo": "LEN_3B",
+    "nombre": "Lenguaje 3 Basico"
+  },
+  {
+    "_id": 30009,
+    "curso": "3B",
+    "codigo": "HIS_3B",
+    "nombre": "Historia 3 Basico"
+  },
+  {
+    "_id": 30010,
+    "curso": "4B",
+    "codigo": "MAT_4B",
+    "nombre": "Matematica 4 Basico"
+  },
+  {
+    "_id": 30011,
+    "curso": "4B",
+    "codigo": "LEN_4B",
+    "nombre": "Lenguaje 4 Basico"
+  },
+  {
+    "_id": 30012,
+    "curso": "4B",
+    "codigo": "HIS_4B",
+    "nombre": "Historia 4 Basico"
+  },
+  {
+    "_id": 30013,
+    "curso": "5B",
+    "codigo": "MAT_5B",
+    "nombre": "Matematica 5 Basico"
+  },
+  {
+    "_id": 30014,
+    "curso": "5B",
+    "codigo": "LEN_5B",
+    "nombre": "Lenguaje 5 Basico"
+  },
+  {
+    "_id": 30015,
+    "curso": "5B",
+    "codigo": "HIS_5B",
+    "nombre": "Historia 5 Basico"
+  },
+  {
+    "_id": 30016,
+    "curso": "6B",
+    "codigo": "MAT_6B",
+    "nombre": "Matematica 6 Basico"
+  },
+  {
+    "_id": 30017,
+    "curso": "6B",
+    "codigo": "LEN_6B",
+    "nombre": "Lenguaje 6 Basico"
+  },
+  {
+    "_id": 30018,
+    "curso": "6B",
+    "codigo": "HIS_6B",
+    "nombre": "Historia 6 Basico"
+  },
+  {
+    "_id": 30019,
+    "curso": "7B",
+    "codigo": "MAT_7B",
+    "nombre": "Matematica 7 Basico"
+  },
+  {
+    "_id": 30020,
+    "curso": "7B",
+    "codigo": "LEN_7B",
+    "nombre": "Lenguaje 7 Basico"
+  },
+  {
+    "_id": 30021,
+    "curso": "7B",
+    "codigo": "HIS_7B",
+    "nombre": "Historia 7 Basico"
+  },
+  {
+    "_id": 30022,
+    "curso": "8B",
+    "codigo": "MAT_8B",
+    "nombre": "Matematica 8 Basico"
+  },
+  {
+    "_id": 30023,
+    "curso": "8B",
+    "codigo": "LEN_8B",
+    "nombre": "Lenguaje 8 Basico"
+  },
+  {
+    "_id": 30024,
+    "curso": "8B",
+    "codigo": "HIS_8B",
+    "nombre": "Historia 8 Basico"
+  },
+  {
+    "_id": 30025,
+    "curso": "1M",
+    "codigo": "MAT_1M",
+    "nombre": "Matematica 1 Medio"
+  },
+  {
+    "_id": 30026,
+    "curso": "1M",
+    "codigo": "LEN_1M",
+    "nombre": "Lenguaje 1 Medio"
+  },
+  {
+    "_id": 30027,
+    "curso": "1M",
+    "codigo": "HIS_1M",
+    "nombre": "Historia 1 Medio"
+  },
+  {
+    "_id": 30028,
+    "curso": "2M",
+    "codigo": "MAT_2M",
+    "nombre": "Matematica 2 Medio"
+  },
+  {
+    "_id": 30029,
+    "curso": "2M",
+    "codigo": "LEN_2M",
+    "nombre": "Lenguaje 2 Medio"
+  },
+  {
+    "_id": 30030,
+    "curso": "2M",
+    "codigo": "HIS_2M",
+    "nombre": "Historia 2 Medio"
+  },
+  {
+    "_id": 30031,
+    "curso": "3M",
+    "codigo": "MAT_3M",
+    "nombre": "Matematica 3 Medio"
+  },
+  {
+    "_id": 30032,
+    "curso": "3M",
+    "codigo": "LEN_3M",
+    "nombre": "Lenguaje 3 Medio"
+  },
+  {
+    "_id": 30033,
+    "curso": "3M",
+    "codigo": "HIS_3M",
+    "nombre": "Historia 3 Medio"
+  },
+  {
+    "_id": 30034,
+    "curso": "4M",
+    "codigo": "MAT_4M",
+    "nombre": "Matematica 4 Medio"
+  },
+  {
+    "_id": 30035,
+    "curso": "4M",
+    "codigo": "LEN_4M",
+    "nombre": "Lenguaje 4 Medio"
+  },
+  {
+    "_id": 30036,
+    "curso": "4M",
+    "codigo": "HIS_4M",
+    "nombre": "Historia 4 Medio"
+  }
+]
