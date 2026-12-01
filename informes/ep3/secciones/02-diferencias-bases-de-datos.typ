@@ -1,6 +1,6 @@
-= 2. Diferencias entre bases de datos relacionales y no relacionales
+= Diferencias entre bases de datos relacionales y no relacionales
 
-== 2.1 Bases de datos relacionales
+== Bases de datos relacionales
 
 Las bases de datos relacionales organizan la información mediante tablas compuestas por filas y columnas. Cada tabla representa una entidad del modelo de datos y puede relacionarse con otras mediante claves primarias y foráneas.
 
@@ -8,7 +8,7 @@ Estas bases de datos utilizan SQL como lenguaje de consulta y manipulación de d
 
 Oracle Database, PostgreSQL y MySQL son ejemplos de sistemas gestores de bases de datos relacionales.
 
-== 2.2 Bases de datos no relacionales
+== Bases de datos no relacionales
 
 Las bases de datos no relacionales, también denominadas NoSQL, almacenan la información mediante modelos alternativos al modelo relacional, como documentos, pares clave-valor, grafos y familias de columnas.
 
@@ -16,7 +16,7 @@ Se caracterizan por ofrecer mayor flexibilidad en la estructura de los datos y f
 
 En el caso de MongoDB, la información se organiza en colecciones de documentos BSON, los cuales pueden contener campos, arreglos y documentos embebidos. Los documentos de una misma colección pueden presentar estructuras diferentes según las necesidades del negocio.
 
-== 2.3 Ventajas y desventajas
+== Ventajas y desventajas
 
 #block[
   #set text(size: 9.5pt)
@@ -63,7 +63,7 @@ En el caso de MongoDB, la información se organiza en colecciones de documentos 
 - La integridad entre entidades puede requerir validaciones adicionales.
 - Las garantías transaccionales varían entre los distintos sistemas gestores.
 
-== 2.4 Aplicabilidad y casos de uso en la industria
+== Aplicabilidad y casos de uso en la industria
 
 La elección entre una base de datos relacional y una no relacional depende de factores como la estructura de la información, los patrones de acceso, el volumen de datos, las necesidades de consistencia y los requerimientos de escalabilidad.
 
@@ -89,7 +89,7 @@ Las bases de datos relacionales son preferibles cuando existen relaciones bien d
 
 Estas preferencias no son exclusivas, ya que ambos tipos de bases de datos pueden utilizarse en distintos escenarios dependiendo de los requerimientos específicos.
 
-== 2.5 Aplicación de una base de datos no relacional en el proyecto
+== Aplicación de una base de datos no relacional en el proyecto
 
 En el proyecto de apoyo educativo se utiliza MongoDB para almacenar y gestionar los antecedentes académicos y sociales de los estudiantes.
 

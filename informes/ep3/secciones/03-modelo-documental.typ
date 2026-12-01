@@ -1,6 +1,6 @@
-= 3. Elaboración del modelo de datos no relacional
+= Elaboración del modelo de datos no relacional
 
-== 3.1 Tipos de modelos de datos no relacionales
+== Tipos de modelos de datos no relacionales
 
 Las bases de datos no relacionales presentan diferentes modelos de organización de la información. Cada uno posee características que permiten responder a distintas necesidades de almacenamiento y consulta.
 
@@ -22,7 +22,7 @@ Las bases de datos no relacionales presentan diferentes modelos de organización
 
 La elección de un modelo depende de la naturaleza de los datos, las relaciones entre ellos y las operaciones que deben realizarse sobre la información.
 
-== 3.2 Selección y justificación del modelo documental
+== Selección y justificación del modelo documental
 
 Para el sistema de apoyo educativo se seleccionó el modelo documental, implementado mediante MongoDB.
 
@@ -38,7 +38,7 @@ El modelo documental permite:
 
 La solución combina documentos embebidos y referencias entre colecciones para aprovechar las ventajas de ambas alternativas.
 
-== 3.3 Estructura de la base de datos
+== Estructura de la base de datos
 
 La base de datos `apoyo_educativo_ep3` está organizada en seis colecciones.
 
@@ -64,7 +64,7 @@ La información inicial comprende 659 documentos principales. Dentro de las matr
 
 La colección de recomendaciones se encuentra inicialmente vacía, debido a que su contenido se obtiene mediante la ejecución de las reglas de negocio.
 
-== 3.4 Documentos embebidos
+== Documentos embebidos
 
 Los documentos embebidos permiten almacenar información relacionada dentro de un documento principal.
 
@@ -115,7 +115,7 @@ Esta organización permite consultar los antecedentes académicos y sociales de 
 
 Además, al existir una estructura semestral definida, es posible acceder directamente al período requerido y manipular sus documentos y arreglos mediante los operadores de MongoDB.
 
-== 3.5 Referencias entre colecciones
+== Referencias entre colecciones
 
 Las referencias permiten establecer relaciones entre documentos mediante sus identificadores.
 
@@ -143,7 +143,7 @@ Por ejemplo, un estudiante puede encontrarse matriculado en diferentes años aca
 
 De igual manera, las recomendaciones hacen referencia al catálogo de apoyos educativos, evitando almacenar repetidamente sus nombres y descripciones.
 
-== 3.6 Desnormalización y flexibilidad documental
+== Desnormalización y flexibilidad documental
 
 El modelo incorpora decisiones de desnormalización destinadas a simplificar la organización y recuperación de los datos.
 
@@ -178,7 +178,7 @@ En cambio, una mentoría no necesita dicha referencia:
 
 Ambos documentos pertenecen a la misma colección. La ausencia del campo `id_asignatura` en los apoyos de carácter social permite representar únicamente los atributos pertinentes para cada tipo de apoyo.
 
-== 3.7 Tipos de datos e identificadores
+== Tipos de datos e identificadores
 
 MongoDB utiliza el formato BSON para almacenar documentos, permitiendo representar diferentes tipos de datos.
 
@@ -206,7 +206,7 @@ Cada documento principal posee un campo `_id` que permite identificarlo de forma
 
 Las colecciones de escuelas, estudiantes, asignaturas, apoyos y matrículas utilizan identificadores numéricos. Las recomendaciones utilizan identificadores ObjectId generados automáticamente al insertar los documentos.
 
-== 3.8 Integridad de los datos
+== Integridad de los datos
 
 A diferencia del modelo relacional, las referencias entre documentos no funcionan como claves foráneas cuya integridad sea controlada automáticamente por el gestor.
 
@@ -228,8 +228,8 @@ MongoDB garantiza la unicidad del campo `_id` mediante su índice predeterminado
 
 Esta estrategia resulta adecuada para el alcance académico del proyecto, aunque las validaciones implementadas pueden omitirse si se modifica directamente la base de datos sin utilizar las funciones de Python.
 
-== 3.9 Representación del modelo documental
+== Representación del modelo documental
 
-El modelo documental se representa mediante un diagrama que identifica las seis colecciones, sus campos principales, los documentos embebidos y las referencias existentes.
+El modelo documental se representa mediante un diagrama que identifica las seis colecciones, sus campos principales, los documentos embebidos y las referencias existentes. Véase el #link(<anexo-modelo>)[Anexo A].
 
 La colección `matriculas` constituye el elemento central del modelo, debido a que reúne los antecedentes académicos y sociales necesarios para determinar las recomendaciones. La colección `recomendaciones` almacena los resultados del procesamiento y permite relacionarlos con las matrículas y los apoyos educativos correspondientes.

@@ -1,6 +1,6 @@
-= 5. Conclusión
+= Conclusión
 
-== 5.1 Resumen
+== Resumen
 
 El desarrollo del proyecto permitió implementar una solución no relacional para gestionar los antecedentes académicos y sociales de los estudiantes y generar recomendaciones de apoyo educativo.
 
@@ -10,7 +10,7 @@ Mediante Python y PyMongo se implementaron operaciones CRUD, filtros, proyeccion
 
 Las pruebas realizadas permitieron comprobar el funcionamiento de las operaciones implementadas y la coherencia de los resultados obtenidos.
 
-== 5.2 Impacto del proyecto en el negocio
+== Impacto del proyecto en el negocio
 
 La solución permite identificar las necesidades académicas y sociales de los estudiantes mediante criterios definidos, facilitando la generación de recomendaciones de apoyo educativo.
 
@@ -18,7 +18,7 @@ El procesamiento de los antecedentes disponibles produjo 1.852 recomendaciones c
 
 Asimismo, el reprocesamiento permite mantener actualizadas las recomendaciones cuando cambian las condiciones académicas o sociales de los estudiantes, evitando duplicados y conservando los apoyos que continúan siendo necesarios.
 
-== 5.3 Recomendaciones futuras
+== Recomendaciones futuras
 
 Como posibles mejoras y extensiones de la solución se propone:
 

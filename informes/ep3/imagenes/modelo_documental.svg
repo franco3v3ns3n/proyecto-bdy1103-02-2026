@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Modelo documental de la plataforma de apoyo educativo</title>
+  <desc id="descripcion">Esquema de las seis colecciones. Las referencias apuntan al identificador de la colección de destino. La matrícula contiene dos semestres con el mismo esquema de diagnóstico y rendimientos.</desc>
+  <defs>
+    <marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#315775"/>
+    </marker>
+  </defs>
+  <g fill="#fff" stroke="#667783" stroke-width="1.6">
+    <rect x="16" y="18" width="285" height="108" rx="6"/>
+    <rect x="16" y="167" width="285" height="173" rx="6"/>
+    <rect x="16" y="378" width="285" height="149" rx="6"/>
+    <rect x="386" y="18" width="440" height="600" rx="6"/>
+    <rect x="905" y="166" width="280" height="150" rx="6"/>
+    <rect x="905" y="404" width="280" height="204" rx="6"/>
+  </g>
+  <g fill="#e9eff4">
+    <rect x="17" y="19" width="283" height="37" rx="5"/>
+    <rect x="17" y="168" width="283" height="37" rx="5"/>
+    <rect x="17" y="379" width="283" height="37" rx="5"/>
+    <rect x="387" y="19" width="438" height="37" rx="5"/>
+    <rect x="906" y="167" width="278" height="37" rx="5"/>
+    <rect x="906" y="405" width="278" height="37" rx="5"/>
+  </g>
+  <g fill="#193448" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="bold">
+    <text x="32" y="45">escuelas</text>
+    <text x="32" y="194">estudiantes</text>
+    <text x="32" y="405">recomendaciones</text>
+    <text x="402" y="45">matriculas</text>
+    <text x="921" y="193">asignaturas</text>
+    <text x="921" y="431">apoyos</text>
+  </g>
+  <g fill="#eef6f1" stroke="#557a68" stroke-width="1.6">
+    <rect x="405" y="217" width="402" height="383" rx="6"/>
+    <rect x="425" y="263" width="160" height="36" rx="4"/>
+    <rect x="626" y="263" width="160" height="36" rx="4"/>
+    <rect x="425" y="323" width="361" height="133" rx="4"/>
+    <rect x="425" y="469" width="361" height="110" rx="4"/>
+  </g>
+  <path d="M505 299v10h201v-10M606 309v6h190v177h-10M796 343h-10" fill="none" stroke="#557a68" stroke-width="1.6"/>
+  <g fill="#243842" font-family="DejaVu Sans Mono, monospace" font-size="16.5">
+    <text x="32" y="82">_id: entero</text>
+    <text x="32" y="105">nombre: texto</text>
+    <text x="32" y="229">_id: entero</text>
+    <text x="32" y="252">nombres: texto</text>
+    <text x="32" y="275">apellidos: texto</text>
+    <text x="32" y="298">fecha_nacimiento: fecha</text>
+    <text x="52" y="321">o null</text>
+    <text x="32" y="438">_id: ObjectId</text>
+    <text x="32" y="461">id_matricula: entero</text>
+    <text x="32" y="484">semestre: 1 | 2</text>
+    <text x="32" y="507">id_apoyo: entero</text>
+    <text x="405" y="83">_id: entero</text>
+    <text x="405" y="109">id_escuela: entero</text>
+    <text x="405" y="135">id_estudiante: entero</text>
+    <text x="405" y="161">curso: código</text>
+    <text x="405" y="187">anio: entero</text>
+    <text x="423" y="245" font-weight="bold">semestres: documento</text>
+    <text x="505" y="286" text-anchor="middle">s1</text>
+    <text x="706" y="286" text-anchor="middle">s2</text>
+    <text x="441" y="346" font-weight="bold">diagnostico: documento | null</text>
+    <text x="441" y="370">id_diagnostico: entero</text>
+    <text x="441" y="393">nivel_apoyo_hogar: texto</text>
+    <text x="441" y="416">nivel_socioeconomico: texto</text>
+    <text x="441" y="439">nivel_acceso_recursos: texto</text>
+    <text x="441" y="493" font-weight="bold">rendimientos: arreglo</text>
+    <text x="441" y="517">id_rendimiento: entero</text>
+    <text x="441" y="540">id_asignatura: entero</text>
+    <text x="441" y="563">promedio: double</text>
+    <text x="921" y="229">_id: entero</text>
+    <text x="921" y="252">curso: código</text>
+    <text x="921" y="275">codigo: texto</text>
+    <text x="921" y="298">nombre: texto</text>
+    <text x="921" y="467">_id: entero</text>
+    <text x="921" y="490">tipo_apoyo: texto</text>
+    <text x="921" y="513">nombre: texto</text>
+    <text x="921" y="536">descripcion*: texto</text>
+    <text x="921" y="559">id_asignatura*: entero</text>
+  </g>
+  <text x="921" y="584" fill="#344957" font-family="DejaVu Sans, sans-serif" font-size="15">Solo en apoyos académicos</text>
+  <g fill="none" stroke="#315775" stroke-width="2.4" marker-end="url(#flecha)">
+    <path d="M386 104H349V77H302"/>
+    <path d="M386 130H333V225H302"/>
+    <path d="M301 457H386"/>
+    <path d="M301 502H328V635H869V463H905"/>
+    <path d="M786 536H850V225H905"/>
+    <path d="M1185 554H1194V225H1185"/>
+  </g>
+</svg>

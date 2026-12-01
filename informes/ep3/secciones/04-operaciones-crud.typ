@@ -1,6 +1,6 @@
-= 4. Manipulación de bases de datos no relacionales con operaciones CRUD
+= Manipulación de bases de datos no relacionales con operaciones CRUD
 
-== 4.1 Implementación de las operaciones CRUD
+== Implementación de las operaciones CRUD
 
 Las operaciones CRUD corresponden a las cuatro acciones fundamentales para manipular información en una base de datos: creación (Create), lectura (Read), actualización (Update) y eliminación (Delete).
 
@@ -24,7 +24,7 @@ En el proyecto, estas operaciones se implementan mediante funciones de Python qu
 
 La manipulación de documentos embebidos también se realiza mediante `update_one()`, utilizando operadores que permiten agregar, modificar o eliminar elementos dentro de un documento existente.
 
-== 4.2 Creación de documentos (Create)
+== Creación de documentos (Create)
 
 La creación permite incorporar nuevos documentos a las colecciones de la base de datos.
 
@@ -51,7 +51,7 @@ El atributo `inserted_id` permite recuperar el identificador del documento incor
 
 La creación de matrículas utiliza el mismo método de inserción, incorporando adicionalmente validaciones sobre la existencia del estudiante, la escuela, el curso y la ausencia de otra matrícula para el mismo estudiante y año.
 
-== 4.3 Lectura de documentos (Read)
+== Lectura de documentos (Read)
 
 Las operaciones de lectura permiten recuperar información almacenada sin modificar su contenido.
 
@@ -80,7 +80,7 @@ def total_recomendaciones(base):
 
 En este caso, el filtro vacío permite contar todas las recomendaciones almacenadas.
 
-=== 4.3.1 Filtros y operadores de consulta
+=== Filtros y operadores de consulta
 
 MongoDB proporciona operadores que permiten establecer condiciones sobre los documentos consultados.
 
@@ -115,7 +115,7 @@ def buscar_matriculas_con_promedio_inferior(base, semestre, promedio=4.0):
 
 La notación mediante puntos permite acceder a campos ubicados dentro de documentos embebidos y arreglos. En este ejemplo, MongoDB selecciona las matrículas que contienen al menos un promedio inferior al valor solicitado.
 
-=== 4.3.2 Proyecciones
+=== Proyecciones
 
 Las proyecciones permiten seleccionar los campos que deben incluirse o excluirse del resultado de una consulta.
 
@@ -140,7 +140,7 @@ def _listar_matriculas(base, filtro, orden="_id"):
 
 De esta manera, las consultas recuperan únicamente los campos requeridos, evitando obtener antecedentes que no son necesarios para determinadas operaciones.
 
-== 4.4 Actualización de documentos (Update)
+== Actualización de documentos (Update)
 
 Las operaciones de actualización permiten modificar información existente sin eliminar y volver a crear el documento completo.
 
@@ -164,7 +164,7 @@ El atributo `matched_count` permite comprobar si se encontró el documento solic
 
 Este procedimiento permite actualizar los antecedentes de un estudiante sin alterar su identificador ni los campos que no requieren cambios.
 
-== 4.5 Eliminación de documentos (Delete)
+== Eliminación de documentos (Delete)
 
 Las operaciones de eliminación permiten retirar documentos de una colección cuando dejan de ser necesarios.
 
@@ -183,13 +183,13 @@ El método `delete_one()` elimina un documento que coincide con el filtro indica
 
 Las recomendaciones educativas también pueden eliminarse cuando dejan de corresponder a los antecedentes del estudiante, aplicando previamente las validaciones de negocio correspondientes.
 
-== 4.6 Manipulación de documentos embebidos y arreglos
+== Manipulación de documentos embebidos y arreglos
 
 Una característica del modelo implementado es que los rendimientos y diagnósticos se encuentran almacenados dentro de las matrículas.
 
 Esto permite incorporar, actualizar y eliminar determinados antecedentes mediante operaciones sobre el documento principal.
 
-=== 4.6.1 Incorporación de rendimientos mediante `$push`
+=== Incorporación de rendimientos mediante `$push`
 
 La función `agregar_rendimiento()` permite incorporar un nuevo rendimiento académico al arreglo del semestre correspondiente.
 
@@ -210,7 +210,7 @@ resultado = base.matriculas.update_one(filtro, {"$push": {ruta: rendimiento}})
 
 El operador `$push` agrega un elemento al arreglo existente. El filtro incorpora `$ne` para impedir que se registre más de un rendimiento correspondiente a la misma asignatura durante el semestre.
 
-=== 4.6.2 Actualización de rendimientos mediante `$set`
+=== Actualización de rendimientos mediante `$set`
 
 La función `actualizar_promedio()` permite modificar el promedio de un rendimiento almacenado dentro de una matrícula.
 
@@ -230,7 +230,7 @@ resultado = base.matriculas.update_one(
 
 De esta forma, se modifica únicamente el promedio del rendimiento seleccionado, conservando sus demás atributos y los otros elementos del arreglo.
 
-=== 4.6.3 Eliminación de rendimientos mediante `$pull`
+=== Eliminación de rendimientos mediante `$pull`
 
 La función `eliminar_rendimiento()` utiliza el operador `$pull` para retirar un rendimiento del arreglo correspondiente.
 
@@ -249,7 +249,7 @@ El operador `$pull` elimina los elementos del arreglo que cumplen la condición 
 
 La matrícula y los demás antecedentes permanecen almacenados.
 
-=== 4.6.4 Registro y actualización de diagnósticos
+=== Registro y actualización de diagnósticos
 
 Los diagnósticos se representan mediante un documento embebido dentro de cada semestre.
 
@@ -259,11 +259,11 @@ Posteriormente, la función `actualizar_diagnostico()` permite modificar uno o v
 
 Estas operaciones permiten gestionar los antecedentes sociales sin reemplazar el documento completo de la matrícula.
 
-== 4.7 Aplicación de las operaciones CRUD a las reglas de negocio
+== Aplicación de las operaciones CRUD a las reglas de negocio
 
 Las operaciones CRUD se utilizan conjuntamente para determinar, almacenar y mantener actualizadas las recomendaciones de apoyo educativo.
 
-=== 4.7.1 Recomendaciones académicas
+=== Recomendaciones académicas
 
 Las recomendaciones académicas se determinan a partir del promedio obtenido en cada asignatura durante un semestre.
 
@@ -296,7 +296,7 @@ def clasificar_promedio(promedio):
 
 La función `determinar_apoyos_academicos()` utiliza esta clasificación para consultar los apoyos disponibles en el catálogo, considerando la asignatura y el curso correspondiente.
 
-=== 4.7.2 Recomendaciones sociales
+=== Recomendaciones sociales
 
 Las recomendaciones sociales se determinan mediante los niveles registrados en el diagnóstico del estudiante.
 
@@ -328,7 +328,7 @@ if diagnostico["nivel_socioeconomico"] == "BAJO" and diagnostico["nivel_acceso_r
 
 A diferencia de los apoyos académicos, las recomendaciones sociales no se encuentran asociadas a una asignatura específica.
 
-=== 4.7.3 Generación y actualización de recomendaciones
+=== Generación y actualización de recomendaciones
 
 La función `generar_recomendaciones()` procesa las matrículas correspondientes a un año y semestre determinados.
 
@@ -345,7 +345,7 @@ Este mecanismo permite ejecutar nuevamente el procesamiento de un período sin g
 
 Cuando se modifica un rendimiento académico o un diagnóstico, es necesario ejecutar nuevamente la generación de recomendaciones del período correspondiente.
 
-=== 4.7.4 Consulta y resumen de recomendaciones
+=== Consulta y resumen de recomendaciones
 
 La función `resumen_recomendaciones()` permite obtener la cantidad de recomendaciones almacenadas para un año y semestre determinados, clasificándolas por escuela y tipo de apoyo.
 
@@ -353,11 +353,11 @@ Para ello, se consultan las matrículas, escuelas, apoyos educativos y recomenda
 
 Este procesamiento permite generar información resumida para identificar las necesidades de apoyo educativo de cada escuela.
 
-== 4.8 Resultados de las pruebas
+== Resultados de las pruebas
 
 Se realizaron pruebas funcionales para comprobar las operaciones CRUD, los operadores de MongoDB, las reglas de negocio y las validaciones de integridad.
 
-=== 4.8.1 Operaciones CRUD y consultas
+=== Operaciones CRUD y consultas
 
 #block[
   #set text(size: 9.5pt)
@@ -379,7 +379,7 @@ Se realizaron pruebas funcionales para comprobar las operaciones CRUD, los opera
 
 También se comprobó el funcionamiento de los operadores `$lt`, `$gte`, `$in`, `$and` y `$or`, además de los operadores de actualización `$set`, `$push` y `$pull`.
 
-=== 4.8.2 Reglas de negocio
+=== Reglas de negocio
 
 Se verificaron los valores límite de los promedios académicos y las condiciones que determinan los apoyos sociales.
 
@@ -402,7 +402,7 @@ En una prueba de reprocesamiento, se modificó el promedio de una asignatura de 
 
 La tutoría fue eliminada al dejar de corresponder, mientras que las recomendaciones restantes conservaron sus identificadores originales.
 
-=== 4.8.3 Resultados generales
+=== Resultados generales
 
 La aplicación de las reglas de negocio sobre los antecedentes originales produjo los siguientes resultados:
 
@@ -427,7 +427,7 @@ Al repetir el procesamiento sin modificar los antecedentes, se conservaron las 1
 
 La ejecución completa de las pruebas finalizó con ocho grupos de comprobaciones exitosos y ninguno fallido.
 
-== 4.9 Desafíos de implementación
+== Desafíos de implementación
 
 Durante el desarrollo de las operaciones CRUD se identificaron los siguientes desafíos.
 
