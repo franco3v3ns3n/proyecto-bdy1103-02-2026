@@ -14,14 +14,16 @@ Versiones con las que se comprobó el proyecto:
 | MongoDB Community Server | 9.0.8 | [Descargar MongoDB Community](https://www.mongodb.com/try/download/community) |
 | PyMongo | 4.20.2 | Se instala con pip en el paso 3. |
 | Mongosh (opcional) | 2.14.3 | [Descargar MongoDB Shell](https://www.mongodb.com/try/download/shell) |
+| MongoDB Compass (opcional, recomendado) | — | [Descargar MongoDB Compass](https://www.mongodb.com/try/download/compass) |
 | Git | — | [Git para Windows](https://git-scm.com/download/win) |
 
-Se recomienda utilizar las versiones comprobadas o versiones compatibles. No es necesario instalar Oracle, MongoDB Atlas ni MongoDB Compass. Mongosh permite consultar la base manualmente, pero no es necesario para ejecutar Python.
+Se recomienda utilizar las versiones comprobadas o versiones compatibles. No es necesario instalar Oracle ni MongoDB Atlas. MongoDB Compass es una herramienta gráfica opcional y recomendada para explorar la base de datos. Tanto Compass como Mongosh permiten realizar consultas manuales, pero ninguno es necesario para ejecutar Python.
 
 1. Instala Python y comprueba que el comando `python` esté disponible en PowerShell. Si utilizas el instalador clásico, habilita la opción de agregar Python al PATH cuando aparezca.
 2. Descarga MongoDB Community Server para Windows (MSI) e instálalo como servicio de Windows (opción **Install MongoD as a Service**), con el nombre de servicio predeterminado `MongoDB`. Consulta la [guía oficial de instalación](https://www.mongodb.com/docs/manual/administration/install-community-windows/) si necesitas más detalles.
 3. Si quieres consultar los documentos desde la consola, instala Mongosh por separado y asegúrate de que esté disponible en el PATH.
-4. Instala Git si no lo tienes. Debes disponer de acceso al repositorio privado con tu cuenta de GitHub.
+4. Si quieres explorar la base mediante una interfaz gráfica, instala MongoDB Compass desde el enlace de la tabla. Si ya lo instalaste junto con MongoDB Community Server, no es necesario volver a instalarlo.
+5. Instala Git si no lo tienes. Debes disponer de acceso al repositorio privado con tu cuenta de GitHub.
 
 Abre una nueva ventana de PowerShell y comprueba:
 
@@ -100,7 +102,7 @@ Las matrículas contienen 2.106 rendimientos y 702 diagnósticos embebidos.
 
 ## 5. Generar y consultar recomendaciones
 
-No existe una interfaz gráfica ni un menú de aplicación. Las operaciones se ejecutan llamando a las funciones de los módulos Python.
+El proyecto no incluye una interfaz gráfica propia ni un menú de aplicación. Las operaciones se ejecutan llamando a las funciones de los módulos Python.
 
 Desde PowerShell, copia y ejecuta todo el bloque siguiente, incluidas las líneas que abren y cierran la cadena. Envía un pequeño programa Python al intérprete sin crear un archivo adicional:
 
@@ -205,7 +207,28 @@ exit
 
 La cantidad de recomendaciones será 0 antes de generarlas y 1852 después de generar los cuatro períodos con los datos originales. Utiliza Mongosh principalmente para consultar; las funciones de Python incorporan las reglas de integridad del proyecto.
 
-## 8. Estructura del proyecto
+## 8. Exploración de datos con MongoDB Compass (opcional)
+
+MongoDB Compass permite visualizar los documentos almacenados en MongoDB sin utilizar la consola. Se recomienda para familiarizarse con el modelo documental y comprobar los resultados de las operaciones realizadas desde Python.
+
+1. Comprueba que el servicio MongoDB esté iniciado y que hayas realizado la carga inicial de la sección 4.
+2. Abre MongoDB Compass y crea una conexión con la URI `mongodb://127.0.0.1:27017`.
+3. Pulsa **Connect** y selecciona la base de datos `apoyo_educativo_ep3`.
+4. Abre cualquiera de las seis colecciones y utiliza la pestaña **Documents** para explorar sus documentos. En `matriculas`, expande el campo `semestres` y los documentos `s1` y `s2` para observar los diagnósticos y arreglos de rendimientos embebidos.
+5. Si ya generaste las recomendaciones mediante Python (sección 5), abre la colección `recomendaciones` para consultar los apoyos almacenados. Actualiza la vista si has realizado cambios desde Python.
+
+Para buscar documentos, selecciona la colección indicada, introduce el filtro en el campo **Filter** y pulsa **Find**.
+
+| Colección | Filtro | Resultado esperado |
+| --- | --- | --- |
+| `matriculas` | `{"_id": 20002}` | Matrícula y antecedentes académicos y sociales de ambos semestres. |
+| `matriculas` | `{"anio": 2025, "id_escuela": 1}` | Matrículas de la escuela 1 durante 2025. |
+| `matriculas` | `{"semestres.s1.rendimientos.promedio": {"$lt": 4}}` | Matrículas con al menos un promedio inferior a 4 en el primer semestre. |
+| `recomendaciones` | `{"id_matricula": 20002, "semestre": 1}` | Recomendaciones almacenadas para esa matrícula y semestre, una vez generadas. |
+
+Utiliza Compass principalmente para consultar y visualizar los datos. Las modificaciones directas desde Compass pueden omitir las validaciones de integridad y las reglas de negocio implementadas en Python. Para crear, actualizar o eliminar información del proyecto, utiliza las funciones descritas en la sección 6.
+
+## 9. Estructura del proyecto
 
 | Ruta | Responsabilidad |
 | --- | --- |
@@ -218,7 +241,7 @@ La cantidad de recomendaciones será 0 antes de generarlas y 1852 después de ge
 | `informes/ep1/`, `informes/ep2/` | Entregas anteriores del proyecto. |
 | `material_academico/ep3/` | Material de referencia de la evaluación. |
 
-## 9. Problemas frecuentes
+## 10. Problemas frecuentes
 
 | Problema | Solución |
 | --- | --- |
