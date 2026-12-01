@@ -7,7 +7,10 @@ else:
     import crud
 
 
+# Determinación de apoyos académicos y sociales
+
 def clasificar_promedio(promedio):
+    """Devuelve tutoría y material bajo 4, solo material bajo 5, o ningún apoyo desde 5."""
     crud._validar_promedio_academico(promedio)
     if promedio < 4:
         return ["TUTORIA", "MATERIAL_EDUCATIVO"]
@@ -17,10 +20,12 @@ def clasificar_promedio(promedio):
 
 
 def _buscar_ids_apoyos(base, filtro):
+    """Recupera los IDs únicos de apoyos que cumplen el filtro, ordenados."""
     return sorted({apoyo["_id"] for apoyo in base.apoyos.find(filtro, {"_id": 1})})
 
 
 def determinar_apoyos_academicos(base, id_matricula, semestre):
+    """Calcula los IDs de tutorías y materiales según las notas y el curso de la matrícula."""
     rendimientos = crud.consultar_rendimientos(base, id_matricula, semestre)
     if not rendimientos:
         return []
@@ -29,6 +34,7 @@ def determinar_apoyos_academicos(base, id_matricula, semestre):
     asignaturas_del_curso = {
         asignatura["_id"] for asignatura in crud.listar_asignaturas(base, matricula["curso"])
     }
+    # Cada criterio vincula una asignatura con los tipos de apoyo que necesita.
     criterios = []
     for rendimiento in rendimientos:
         id_asignatura = rendimiento["id_asignatura"]
@@ -43,10 +49,12 @@ def determinar_apoyos_academicos(base, id_matricula, semestre):
 
 
 def determinar_apoyos_sociales(base, id_matricula, semestre):
+    """Calcula mentoría y apoyo tecnológico según los niveles del diagnóstico semestral."""
     diagnostico = crud.consultar_diagnostico(base, id_matricula, semestre)
     if diagnostico is None:
         raise ValueError(f"La matrícula {id_matricula} no tiene diagnóstico en el semestre {semestre}.")
 
+    # Las condiciones sociales son independientes: ambos apoyos pueden corresponder.
     tipos = []
     if diagnostico["nivel_apoyo_hogar"] == "BAJO":
         tipos.append("MENTORIA")
@@ -59,17 +67,22 @@ def determinar_apoyos_sociales(base, id_matricula, semestre):
 
 
 def determinar_recomendaciones(base, id_matricula, semestre):
+    """Combina los IDs de apoyos académicos y sociales sin duplicados."""
     sociales = determinar_apoyos_sociales(base, id_matricula, semestre)
     academicos = determinar_apoyos_academicos(base, id_matricula, semestre)
     return sorted(set(sociales + academicos))
 
 
+# Se reutilizan las consultas CRUD sin duplicar su implementación.
 consultar_recomendaciones = crud.consultar_recomendaciones
 total_recomendaciones = crud.total_recomendaciones
 _TIPOS_APOYO = ("TUTORIA", "MATERIAL_EDUCATIVO", "MENTORIA", "APOYO_TECNOLOGICO")
 
 
+# Validación y gestión individual de recomendaciones
+
 def _validar_referencias(base, id_matricula, semestre, id_apoyo):
+    """Valida semestre, matrícula, apoyo y compatibilidad del curso para apoyos académicos."""
     crud._clave_semestre(semestre)
     crud._validar_entero_positivo(id_apoyo, "El identificador del apoyo")
     matricula = crud.buscar_matricula(base, id_matricula)
@@ -85,16 +98,19 @@ def _validar_referencias(base, id_matricula, semestre, id_apoyo):
 
 
 def agregar_recomendacion(base, id_matricula, semestre, id_apoyo):
+    """Inserta una recomendación justificada y no duplicada; devuelve su ObjectId."""
     _validar_referencias(base, id_matricula, semestre, id_apoyo)
     documento = {"id_matricula": id_matricula, "semestre": semestre, "id_apoyo": id_apoyo}
     if base.recomendaciones.find_one(documento, {"_id": 1}) is not None:
         raise ValueError("Ya existe una recomendación para esa matrícula, semestre y apoyo.")
     if id_apoyo not in determinar_recomendaciones(base, id_matricula, semestre):
         raise ValueError("El apoyo no corresponde a los antecedentes de la matrícula en ese semestre.")
+    # PyMongo genera el ObjectId si el documento no incluye _id.
     return base.recomendaciones.insert_one(documento).inserted_id
 
 
 def eliminar_recomendacion(base, id_matricula, semestre, id_apoyo):
+    """Elimina una recomendación existente que ya no corresponde a los antecedentes."""
     _validar_referencias(base, id_matricula, semestre, id_apoyo)
     coincidencias = [doc for doc in consultar_recomendaciones(base, id_matricula, semestre)
                      if doc["id_apoyo"] == id_apoyo]
@@ -108,17 +124,22 @@ def eliminar_recomendacion(base, id_matricula, semestre, id_apoyo):
     return resultado.deleted_count
 
 
+# Consultas por período y generación de recomendaciones
+
 def _consultar_periodo(base, matriculas, semestre):
+    """Recupera las recomendaciones de las matrículas y el semestre indicados."""
     filtro = {"id_matricula": {"$in": [m["_id"] for m in matriculas]}, "semestre": semestre}
     return list(base.recomendaciones.find(filtro).sort([("id_matricula", 1), ("id_apoyo", 1)]))
 
 
 def listar_recomendaciones_periodo(base, anio, semestre):
+    """Lista las recomendaciones almacenadas de un año y semestre."""
     crud._clave_semestre(semestre)
     return _consultar_periodo(base, crud.listar_matriculas(base, anio), semestre)
 
 
 def generar_recomendaciones(base, anio, semestre):
+    """Sincroniza los apoyos de un período y devuelve los recuentos de altas, bajas y conservados."""
     crud._clave_semestre(semestre)
     matriculas = crud.listar_matriculas(base, anio)
     if not matriculas:
@@ -135,11 +156,15 @@ def generar_recomendaciones(base, anio, semestre):
     existentes = {(doc["id_matricula"], doc["id_apoyo"]) for doc in almacenadas}
     if len(existentes) != len(almacenadas):
         raise ValueError("El período contiene recomendaciones duplicadas.")
+    # Las diferencias de conjuntos indican qué insertar y qué retirar.
+    # Las coincidencias se conservan sin escrituras ni cambios de ObjectId.
     por_incorporar = sorted(esperadas - existentes)
     por_eliminar = sorted(existentes - esperadas)
+    # Valida todas las referencias afectadas antes de comenzar las escrituras.
     for id_matricula, id_apoyo in por_incorporar + por_eliminar:
         _validar_referencias(base, id_matricula, semestre, id_apoyo)
 
+    # Las escrituras son secuenciales; un error puede dejar el período parcial.
     try:
         for id_matricula, id_apoyo in por_incorporar:
             agregar_recomendacion(base, id_matricula, semestre, id_apoyo)
@@ -156,11 +181,16 @@ def generar_recomendaciones(base, anio, semestre):
     }
 
 
+# Resumen de resultados
+
 def resumen_recomendaciones(base, anio, semestre):
+    """Resume las recomendaciones almacenadas por escuela y tipo de apoyo en un período."""
     crud._clave_semestre(semestre)
     matriculas = crud.listar_matriculas(base, anio)
+    # Los mapas por ID permiten relacionar los documentos en Python.
     escuelas_por_matricula = {m["_id"]: m["id_escuela"] for m in matriculas}
     tipos_por_apoyo = {apoyo["_id"]: apoyo["tipo_apoyo"] for apoyo in crud.listar_apoyos(base)}
+    # Incluye todas las escuelas, aunque no tengan recomendaciones en el período.
     escuelas = {
         escuela["_id"]: {
             "id_escuela": escuela["_id"],
