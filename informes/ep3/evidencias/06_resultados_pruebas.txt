@@ -1,0 +1,78 @@
+Ejecución completa en copia Git fb53480bc88e2b0f37cbb655fff3ea16e875d117, base apoyo_ep3_repro_f6943eddbe.
+
+>>> python -B <copia>/mongodb/pruebas.py
+== Verificación inicial ==
+Están presentes las seis colecciones previstas.
+escuelas: 3 documentos.
+estudiantes: 195 documentos.
+asignaturas: 36 documentos.
+apoyos: 74 documentos.
+matriculas: 351 documentos.
+recomendaciones: 0 documentos.
+Total: 659 documentos raíz con identificadores únicos por colección.
+Distribución de apoyos: {'TUTORIA': 36, 'MATERIAL_EDUCATIVO': 36, 'MENTORIA': 1, 'APOYO_TECNOLOGICO': 1}. Referencias y campos transversales correctos.
+Diagnósticos embebidos: 702, con identificadores únicos.
+Rendimientos embebidos: 2106, con identificadores únicos.
+Matrículas por año: {2025: 175, 2026: 176}. Semestres, referencias y cursos correctos.
+Fechas de nacimiento verificadas como fechas BSON a medianoche UTC o valores nulos.
+El contenido de las seis colecciones coincide con los JSON.
+Verificación de la migración completada.
+
+== CRUD ==
+Altas y lecturas de estudiante, matrícula, rendimientos y diagnóstico comprobadas.
+Actualizaciones puntuales y eliminaciones selectivas comprobadas; campos vecinos intactos.
+OK: CRUD.
+
+== Operadores y proyecciones ==
+$lt: 91 matrículas con la proyección prevista.
+$gte: 310 matrículas con la proyección prevista.
+$in: 60 matrículas con la proyección prevista.
+$and: 1 matrículas con la proyección prevista.
+$or: 193 matrículas con la proyección prevista.
+La matrícula coincide por una nota; el arreglo filtrado devuelve solo ese rendimiento.
+OK: Operadores y proyecciones.
+
+== Períodos originales y resúmenes ==
+2025-S1: {'TUTORIA': 93, 'MATERIAL_EDUCATIVO': 299, 'MENTORIA': 59, 'APOYO_TECNOLOGICO': 21}, total 472.
+2025-S2: {'TUTORIA': 92, 'MATERIAL_EDUCATIVO': 292, 'MENTORIA': 49, 'APOYO_TECNOLOGICO': 17}, total 450.
+2026-S1: {'TUTORIA': 103, 'MATERIAL_EDUCATIVO': 297, 'MENTORIA': 50, 'APOYO_TECNOLOGICO': 17}, total 467.
+2026-S2: {'TUTORIA': 112, 'MATERIAL_EDUCATIVO': 290, 'MENTORIA': 47, 'APOYO_TECNOLOGICO': 14}, total 463.
+Idempotencia 2025-S1: 0 altas, 0 bajas y 472 ObjectId conservados.
+Idempotencia 2025-S2: 0 altas, 0 bajas y 450 ObjectId conservados.
+Idempotencia 2026-S1: 0 altas, 0 bajas y 467 ObjectId conservados.
+Idempotencia 2026-S2: 0 altas, 0 bajas y 463 ObjectId conservados.
+OK: Períodos originales y resúmenes.
+
+== Reglas y reprocesamiento ==
+Clasificación comprobada en los seis promedios límite.
+Transición académica completa: altas, bajas y ObjectId del material verificados.
+Mentoría y tecnología verificadas juntas y por separado; ObjectId académicos y otros períodos intactos.
+OK: Reglas y reprocesamiento.
+
+== Integridad y rechazos ==
+19 operaciones inválidas rechazadas, sin modificaciones parciales.
+Diagnóstico pendiente bloqueó la generación; 1856 recomendaciones con referencias válidas.
+OK: Integridad y rechazos.
+
+== Limpieza ==
+Limpieza final: 1856 recomendaciones por ObjectId, 2 matrículas y 2 estudiantes.
+
+== Verificación final ==
+Están presentes las seis colecciones previstas.
+escuelas: 3 documentos.
+estudiantes: 195 documentos.
+asignaturas: 36 documentos.
+apoyos: 74 documentos.
+matriculas: 351 documentos.
+recomendaciones: 0 documentos.
+Total: 659 documentos raíz con identificadores únicos por colección.
+Distribución de apoyos: {'TUTORIA': 36, 'MATERIAL_EDUCATIVO': 36, 'MENTORIA': 1, 'APOYO_TECNOLOGICO': 1}. Referencias y campos transversales correctos.
+Diagnósticos embebidos: 702, con identificadores únicos.
+Rendimientos embebidos: 2106, con identificadores únicos.
+Matrículas por año: {2025: 175, 2026: 176}. Semestres, referencias y cursos correctos.
+Fechas de nacimiento verificadas como fechas BSON a medianoche UTC o valores nulos.
+El contenido de las seis colecciones coincide con los JSON.
+Verificación de la migración completada.
+
+Comprobaciones por grupo: 8 exitosas, 0 fallidas.
+Código de salida: 0

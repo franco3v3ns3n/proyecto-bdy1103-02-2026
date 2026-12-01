@@ -1,0 +1,416 @@
+Clasificación y reprocesamiento selectivo en la base temporal apoyo_ep3_repro_f6943eddbe.
+>>> rec.clasificar_promedio(1.0)
+[
+  "TUTORIA",
+  "MATERIAL_EDUCATIVO"
+]
+>>> rec.clasificar_promedio(3.99)
+[
+  "TUTORIA",
+  "MATERIAL_EDUCATIVO"
+]
+>>> rec.clasificar_promedio(4.0)
+[
+  "MATERIAL_EDUCATIVO"
+]
+>>> rec.clasificar_promedio(4.99)
+[
+  "MATERIAL_EDUCATIVO"
+]
+>>> rec.clasificar_promedio(5.0)
+[]
+>>> rec.clasificar_promedio(7.0)
+[]
+>>> crud.consultar_rendimientos(base, 900460011, 1)
+[
+  {
+    "id_rendimiento": 900460021,
+    "id_asignatura": 30001,
+    "promedio": 3.99
+  }
+]
+>>> crud.consultar_diagnostico(base, 900460011, 1)
+{
+  "id_diagnostico": 900460031,
+  "nivel_apoyo_hogar": "BAJO",
+  "nivel_socioeconomico": "BAJO",
+  "nivel_acceso_recursos": "BAJO"
+}
+>>> rec.determinar_apoyos_academicos(base, 900460011, 1)
+[
+  60001,
+  60002
+]
+>>> rec.determinar_apoyos_sociales(base, 900460011, 1)
+[
+  60073,
+  60074
+]
+>>> rec.determinar_recomendaciones(base, 900460011, 1)
+[
+  60001,
+  60002,
+  60073,
+  60074
+]
+>>> rec.generar_recomendaciones(base, 2046, 1)
+{
+  "matriculas_procesadas": 1,
+  "recomendaciones_incorporadas": 4,
+  "recomendaciones_eliminadas": 0,
+  "recomendaciones_conservadas": 0
+}
+>>> rec.consultar_recomendaciones(base, 900460011, 1)
+[
+  {
+    "_id": {
+      "$oid": "6b0d09f63b555ced4e8b2377"
+    },
+    "id_matricula": 900460011,
+    "semestre": 1,
+    "id_apoyo": 60001
+  },
+  {
+    "_id": {
+      "$oid": "6b0d09f63b555ced4e8b2378"
+    },
+    "id_matricula": 900460011,
+    "semestre": 1,
+    "id_apoyo": 60002
+  },
+  {
+    "_id": {
+      "$oid": "6b0d09f63b555ced4e8b2379"
+    },
+    "id_matricula": 900460011,
+    "semestre": 1,
+    "id_apoyo": 60073
+  },
+  {
+    "_id": {
+      "$oid": "6b0d09f63b555ced4e8b237a"
+    },
+    "id_matricula": 900460011,
+    "semestre": 1,
+    "id_apoyo": 60074
+  }
+]
+>>> crud.actualizar_promedio(base, 900460011, 1, 900460021, 4.0)
+1
+>>> rec.generar_recomendaciones(base, 2046, 1)  # reprocesamiento explícito
+{
+  "matriculas_procesadas": 1,
+  "recomendaciones_incorporadas": 0,
+  "recomendaciones_eliminadas": 1,
+  "recomendaciones_conservadas": 3
+}
+>>> rec.consultar_recomendaciones(base, 900460011, 1)
+[
+  {
+    "_id": {
+      "$oid": "6b0d09f63b555ced4e8b2378"
+    },
+    "id_matricula": 900460011,
+    "semestre": 1,
+    "id_apoyo": 60002
+  },
+  {
+    "_id": {
+      "$oid": "6b0d09f63b555ced4e8b2379"
+    },
+    "id_matricula": 900460011,
+    "semestre": 1,
+    "id_apoyo": 60073
+  },
+  {
+    "_id": {
+      "$oid": "6b0d09f63b555ced4e8b237a"
+    },
+    "id_matricula": 900460011,
+    "semestre": 1,
+    "id_apoyo": 60074
+  }
+]
+>>> all(anteriores[apoyo] == oid for apoyo, oid in actuales.items())
+true
+>>> rec.generar_recomendaciones(base, 2046, 1)  # repetir sin cambios
+{
+  "matriculas_procesadas": 1,
+  "recomendaciones_incorporadas": 0,
+  "recomendaciones_eliminadas": 0,
+  "recomendaciones_conservadas": 3
+}
+>>> rec.resumen_recomendaciones(base, 2046, 1)
+{
+  "anio": 2046,
+  "semestre": 1,
+  "escuelas": [
+    {
+      "id_escuela": 1,
+      "nombre": "Escuela Publica Horizonte",
+      "por_tipo": {
+        "TUTORIA": 0,
+        "MATERIAL_EDUCATIVO": 1,
+        "MENTORIA": 1,
+        "APOYO_TECNOLOGICO": 1
+      },
+      "total": 3
+    },
+    {
+      "id_escuela": 2,
+      "nombre": "Escuela Publica Nueva Esperanza",
+      "por_tipo": {
+        "TUTORIA": 0,
+        "MATERIAL_EDUCATIVO": 0,
+        "MENTORIA": 0,
+        "APOYO_TECNOLOGICO": 0
+      },
+      "total": 0
+    },
+    {
+      "id_escuela": 3,
+      "nombre": "Escuela Publica Valle Verde",
+      "por_tipo": {
+        "TUTORIA": 0,
+        "MATERIAL_EDUCATIVO": 0,
+        "MENTORIA": 0,
+        "APOYO_TECNOLOGICO": 0
+      },
+      "total": 0
+    }
+  ],
+  "totales_por_tipo": {
+    "TUTORIA": 0,
+    "MATERIAL_EDUCATIVO": 1,
+    "MENTORIA": 1,
+    "APOYO_TECNOLOGICO": 1
+  },
+  "total": 3
+}
+>>> len(actuales) == len(despues)
+true
+
+GENERACIÓN DEFINITIVA EN apoyo_educativo_ep3
+
+Cada período se contrasta con el resumen de las recomendaciones almacenadas.
+Para 2026-S1 se aplica el total corregido de 467.
+
+>>> rec.generar_recomendaciones(base, 2025, 1)
+{"matriculas_procesadas": 175, "recomendaciones_incorporadas": 472, "recomendaciones_eliminadas": 0, "recomendaciones_conservadas": 0}
+
+>>> rec.resumen_recomendaciones(base, 2025, 1)
+{
+  "anio": 2025,
+  "semestre": 1,
+  "escuelas": [
+    {
+      "id_escuela": 1,
+      "nombre": "Escuela Publica Horizonte",
+      "por_tipo": {
+        "TUTORIA": 34,
+        "MATERIAL_EDUCATIVO": 104,
+        "MENTORIA": 17,
+        "APOYO_TECNOLOGICO": 9
+      },
+      "total": 164
+    },
+    {
+      "id_escuela": 2,
+      "nombre": "Escuela Publica Nueva Esperanza",
+      "por_tipo": {
+        "TUTORIA": 37,
+        "MATERIAL_EDUCATIVO": 106,
+        "MENTORIA": 26,
+        "APOYO_TECNOLOGICO": 5
+      },
+      "total": 174
+    },
+    {
+      "id_escuela": 3,
+      "nombre": "Escuela Publica Valle Verde",
+      "por_tipo": {
+        "TUTORIA": 22,
+        "MATERIAL_EDUCATIVO": 89,
+        "MENTORIA": 16,
+        "APOYO_TECNOLOGICO": 7
+      },
+      "total": 134
+    }
+  ],
+  "totales_por_tipo": {
+    "TUTORIA": 93,
+    "MATERIAL_EDUCATIVO": 299,
+    "MENTORIA": 59,
+    "APOYO_TECNOLOGICO": 21
+  },
+  "total": 472
+}
+
+>>> rec.generar_recomendaciones(base, 2025, 2)
+{"matriculas_procesadas": 175, "recomendaciones_incorporadas": 450, "recomendaciones_eliminadas": 0, "recomendaciones_conservadas": 0}
+
+>>> rec.resumen_recomendaciones(base, 2025, 2)
+{
+  "anio": 2025,
+  "semestre": 2,
+  "escuelas": [
+    {
+      "id_escuela": 1,
+      "nombre": "Escuela Publica Horizonte",
+      "por_tipo": {
+        "TUTORIA": 31,
+        "MATERIAL_EDUCATIVO": 101,
+        "MENTORIA": 14,
+        "APOYO_TECNOLOGICO": 7
+      },
+      "total": 153
+    },
+    {
+      "id_escuela": 2,
+      "nombre": "Escuela Publica Nueva Esperanza",
+      "por_tipo": {
+        "TUTORIA": 37,
+        "MATERIAL_EDUCATIVO": 102,
+        "MENTORIA": 24,
+        "APOYO_TECNOLOGICO": 5
+      },
+      "total": 168
+    },
+    {
+      "id_escuela": 3,
+      "nombre": "Escuela Publica Valle Verde",
+      "por_tipo": {
+        "TUTORIA": 24,
+        "MATERIAL_EDUCATIVO": 89,
+        "MENTORIA": 11,
+        "APOYO_TECNOLOGICO": 5
+      },
+      "total": 129
+    }
+  ],
+  "totales_por_tipo": {
+    "TUTORIA": 92,
+    "MATERIAL_EDUCATIVO": 292,
+    "MENTORIA": 49,
+    "APOYO_TECNOLOGICO": 17
+  },
+  "total": 450
+}
+
+>>> rec.generar_recomendaciones(base, 2026, 1)
+{"matriculas_procesadas": 176, "recomendaciones_incorporadas": 467, "recomendaciones_eliminadas": 0, "recomendaciones_conservadas": 0}
+
+>>> rec.resumen_recomendaciones(base, 2026, 1)
+{
+  "anio": 2026,
+  "semestre": 1,
+  "escuelas": [
+    {
+      "id_escuela": 1,
+      "nombre": "Escuela Publica Horizonte",
+      "por_tipo": {
+        "TUTORIA": 33,
+        "MATERIAL_EDUCATIVO": 104,
+        "MENTORIA": 14,
+        "APOYO_TECNOLOGICO": 6
+      },
+      "total": 157
+    },
+    {
+      "id_escuela": 2,
+      "nombre": "Escuela Publica Nueva Esperanza",
+      "por_tipo": {
+        "TUTORIA": 38,
+        "MATERIAL_EDUCATIVO": 99,
+        "MENTORIA": 23,
+        "APOYO_TECNOLOGICO": 5
+      },
+      "total": 165
+    },
+    {
+      "id_escuela": 3,
+      "nombre": "Escuela Publica Valle Verde",
+      "por_tipo": {
+        "TUTORIA": 32,
+        "MATERIAL_EDUCATIVO": 94,
+        "MENTORIA": 13,
+        "APOYO_TECNOLOGICO": 6
+      },
+      "total": 145
+    }
+  ],
+  "totales_por_tipo": {
+    "TUTORIA": 103,
+    "MATERIAL_EDUCATIVO": 297,
+    "MENTORIA": 50,
+    "APOYO_TECNOLOGICO": 17
+  },
+  "total": 467
+}
+
+>>> rec.generar_recomendaciones(base, 2026, 2)
+{"matriculas_procesadas": 176, "recomendaciones_incorporadas": 463, "recomendaciones_eliminadas": 0, "recomendaciones_conservadas": 0}
+
+>>> rec.resumen_recomendaciones(base, 2026, 2)
+{
+  "anio": 2026,
+  "semestre": 2,
+  "escuelas": [
+    {
+      "id_escuela": 1,
+      "nombre": "Escuela Publica Horizonte",
+      "por_tipo": {
+        "TUTORIA": 37,
+        "MATERIAL_EDUCATIVO": 100,
+        "MENTORIA": 15,
+        "APOYO_TECNOLOGICO": 4
+      },
+      "total": 156
+    },
+    {
+      "id_escuela": 2,
+      "nombre": "Escuela Publica Nueva Esperanza",
+      "por_tipo": {
+        "TUTORIA": 42,
+        "MATERIAL_EDUCATIVO": 102,
+        "MENTORIA": 22,
+        "APOYO_TECNOLOGICO": 5
+      },
+      "total": 171
+    },
+    {
+      "id_escuela": 3,
+      "nombre": "Escuela Publica Valle Verde",
+      "por_tipo": {
+        "TUTORIA": 33,
+        "MATERIAL_EDUCATIVO": 88,
+        "MENTORIA": 10,
+        "APOYO_TECNOLOGICO": 5
+      },
+      "total": 136
+    }
+  ],
+  "totales_por_tipo": {
+    "TUTORIA": 112,
+    "MATERIAL_EDUCATIVO": 290,
+    "MENTORIA": 47,
+    "APOYO_TECNOLOGICO": 14
+  },
+  "total": 463
+}
+
+>>> rec.generar_recomendaciones(base, 2025, 1)  # repetir
+{"matriculas_procesadas": 175, "recomendaciones_incorporadas": 0, "recomendaciones_eliminadas": 0, "recomendaciones_conservadas": 472}
+Coincidencia de documentos y ObjectId antes y después: True.
+
+>>> rec.generar_recomendaciones(base, 2025, 2)  # repetir
+{"matriculas_procesadas": 175, "recomendaciones_incorporadas": 0, "recomendaciones_eliminadas": 0, "recomendaciones_conservadas": 450}
+Coincidencia de documentos y ObjectId antes y después: True.
+
+>>> rec.generar_recomendaciones(base, 2026, 1)  # repetir
+{"matriculas_procesadas": 176, "recomendaciones_incorporadas": 0, "recomendaciones_eliminadas": 0, "recomendaciones_conservadas": 467}
+Coincidencia de documentos y ObjectId antes y después: True.
+
+>>> rec.generar_recomendaciones(base, 2026, 2)  # repetir
+{"matriculas_procesadas": 176, "recomendaciones_incorporadas": 0, "recomendaciones_eliminadas": 0, "recomendaciones_conservadas": 463}
+Coincidencia de documentos y ObjectId antes y después: True.

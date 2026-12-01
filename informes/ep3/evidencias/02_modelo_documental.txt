@@ -1,0 +1,117 @@
+Documentos leídos en MongoDB. El estudiante y la recomendación ejemplificados son temporales.
+>>> base.escuelas.find_one({'_id': 1})
+{
+  "_id": 1,
+  "nombre": "Escuela Publica Horizonte"
+}
+>>> crud.buscar_estudiante(base, 900460001)  # antes de actualizar
+{
+  "_id": 900460001,
+  "nombres": "Demostracion",
+  "apellidos": "Evidencia temporal EP3",
+  "fecha_nacimiento": {
+    "$date": "2008-02-29T00:00:00Z"
+  }
+}
+>>> base.asignaturas.find_one({'_id': 30001})
+{
+  "_id": 30001,
+  "curso": "1B",
+  "codigo": "MAT_1B",
+  "nombre": "Matematica 1 Basico"
+}
+>>> base.apoyos.find_one({'id_asignatura': 30001, 'tipo_apoyo': 'TUTORIA'})
+{
+  "_id": 60001,
+  "tipo_apoyo": "TUTORIA",
+  "nombre": "Tutoria Matematica 1 Basico",
+  "descripcion": "Tutoria academica para Matematica de 1 Basico",
+  "id_asignatura": 30001
+}
+>>> base.apoyos.find_one({'tipo_apoyo': 'MENTORIA'})
+{
+  "_id": 60073,
+  "tipo_apoyo": "MENTORIA",
+  "nombre": "Programa de Mentoria",
+  "descripcion": "Acompanamiento y orientacion para estudiantes con bajo apoyo en el hogar"
+}
+>>> crud.buscar_matricula(base, 20002)
+{
+  "_id": 20002,
+  "id_estudiante": 10170,
+  "id_escuela": 1,
+  "curso": "1B",
+  "anio": 2025,
+  "semestres": {
+    "s1": {
+      "diagnostico": {
+        "id_diagnostico": 50003,
+        "nivel_apoyo_hogar": "ALTO",
+        "nivel_socioeconomico": "BAJO",
+        "nivel_acceso_recursos": "ALTO"
+      },
+      "rendimientos": [
+        {
+          "id_rendimiento": 40007,
+          "id_asignatura": 30001,
+          "promedio": 3.2
+        },
+        {
+          "id_rendimiento": 40008,
+          "id_asignatura": 30002,
+          "promedio": 4.1
+        },
+        {
+          "id_rendimiento": 40009,
+          "id_asignatura": 30003,
+          "promedio": 3.0
+        }
+      ]
+    },
+    "s2": {
+      "diagnostico": {
+        "id_diagnostico": 50004,
+        "nivel_apoyo_hogar": "ALTO",
+        "nivel_socioeconomico": "BAJO",
+        "nivel_acceso_recursos": "ALTO"
+      },
+      "rendimientos": [
+        {
+          "id_rendimiento": 40010,
+          "id_asignatura": 30001,
+          "promedio": 3.3
+        },
+        {
+          "id_rendimiento": 40011,
+          "id_asignatura": 30002,
+          "promedio": 4.3
+        },
+        {
+          "id_rendimiento": 40012,
+          "id_asignatura": 30003,
+          "promedio": 3.2
+        }
+      ]
+    }
+  }
+}
+>>> rec.consultar_recomendaciones(base, 900460011, 1)[0]  # después de generar
+{
+  "_id": {
+    "$oid": "6b0d09f63b555ced4e8b2377"
+  },
+  "id_matricula": 900460011,
+  "semestre": 1,
+  "id_apoyo": 60001
+}
+
+RECOMENDACIÓN DEFINITIVA LEÍDA EN LA BASE PRINCIPAL
+>>> rec.listar_recomendaciones_periodo(base, 2025, 1)[0]
+{
+  "_id": {
+    "$oid": "6b0d0a32660519960b4f69cd"
+  },
+  "id_matricula": 20002,
+  "semestre": 1,
+  "id_apoyo": 60001
+}

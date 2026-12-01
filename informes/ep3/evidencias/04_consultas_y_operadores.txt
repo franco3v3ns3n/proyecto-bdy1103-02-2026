@@ -1,0 +1,114 @@
+Cada consulta muestra su cantidad total y hasta dos documentos proyectados.
+>>> crud.buscar_matriculas_con_promedio_inferior(base, 1, 4.0)  # $lt
+{
+  "total": 90,
+  "muestra": [
+    {
+      "_id": 20002,
+      "id_estudiante": 10170,
+      "id_escuela": 1,
+      "curso": "1B",
+      "anio": 2025
+    },
+    {
+      "_id": 20003,
+      "id_estudiante": 10173,
+      "id_escuela": 1,
+      "curso": "1B",
+      "anio": 2025
+    }
+  ]
+}
+>>> crud.buscar_matriculas_con_promedio_minimo(base, 1, 4.0)  # $gte
+{
+  "total": 309,
+  "muestra": [
+    {
+      "_id": 20001,
+      "id_estudiante": 10167,
+      "id_escuela": 1,
+      "curso": "1B",
+      "anio": 2025
+    },
+    {
+      "_id": 20002,
+      "id_estudiante": 10170,
+      "id_escuela": 1,
+      "curso": "1B",
+      "anio": 2025
+    }
+  ]
+}
+>>> crud.buscar_matriculas_por_cursos(base, ['1B', '4M'])  # $in
+{
+  "total": 60,
+  "muestra": [
+    {
+      "_id": 20001,
+      "id_estudiante": 10167,
+      "id_escuela": 1,
+      "curso": "1B",
+      "anio": 2025
+    },
+    {
+      "_id": 20002,
+      "id_estudiante": 10170,
+      "id_escuela": 1,
+      "curso": "1B",
+      "anio": 2025
+    }
+  ]
+}
+>>> crud.buscar_matriculas_por_escuela_y_anio(base, 1, 2025)  # $and
+{
+  "total": 59,
+  "muestra": [
+    {
+      "_id": 20001,
+      "id_estudiante": 10167,
+      "id_escuela": 1,
+      "curso": "1B",
+      "anio": 2025
+    },
+    {
+      "_id": 20002,
+      "id_estudiante": 10170,
+      "id_escuela": 1,
+      "curso": "1B",
+      "anio": 2025
+    }
+  ]
+}
+>>> crud.buscar_matriculas_con_nivel_socioeconomico_o_apoyo_bajo(base, 1)  # $or
+{
+  "total": 193,
+  "muestra": [
+    {
+      "_id": 20002,
+      "id_estudiante": 10170,
+      "id_escuela": 1,
+      "curso": "1B",
+      "anio": 2025
+    },
+    {
+      "_id": 20003,
+      "id_estudiante": 10173,
+      "id_escuela": 1,
+      "curso": "1B",
+      "anio": 2025
+    }
+  ]
+}
+>>> crud.consultar_rendimientos_inferiores(base, 20002, 1, 4.0)
+[
+  {
+    "id_rendimiento": 40007,
+    "id_asignatura": 30001,
+    "promedio": 3.2
+  },
+  {
+    "id_rendimiento": 40009,
+    "id_asignatura": 30003,
+    "promedio": 3.0
+  }
+]

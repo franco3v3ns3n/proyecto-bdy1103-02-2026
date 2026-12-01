@@ -1,0 +1,53 @@
+Operaciones ejecutadas con las funciones públicas en apoyo_ep3_repro_f6943eddbe.
+>>> crud.crear_estudiante(base, 900460001, 'Demostracion', 'Evidencia temporal EP3', '2008-02-29')
+900460001
+>>> crud.buscar_estudiante(base, 900460001)
+{
+  "_id": 900460001,
+  "nombres": "Demostracion",
+  "apellidos": "Evidencia temporal EP3",
+  "fecha_nacimiento": {
+    "$date": "2008-02-29T00:00:00Z"
+  }
+}
+>>> crud.actualizar_estudiante(base, 900460001, nombres='Demostracion actualizada', fecha_nacimiento=None)
+1
+>>> crud.buscar_estudiante(base, 900460001)
+{
+  "_id": 900460001,
+  "nombres": "Demostracion actualizada",
+  "apellidos": "Evidencia temporal EP3",
+  "fecha_nacimiento": null
+}
+>>> crud.crear_estudiante(base, 900460002, 'Sin matricula', 'Evidencia temporal EP3')
+900460002
+>>> crud.eliminar_estudiante(base, 900460002)
+1
+>>> crud.buscar_estudiante(base, 900460002)
+null
+>>> crud.crear_matricula(base, 900460011, 900460001, 1, '1B', 2046)
+900460011
+>>> crud.agregar_rendimiento(base, 900460011, 1, 900460021, 30001, 3.5)  # $push
+900460021
+>>> crud.consultar_rendimientos(base, 900460011, 1)
+[
+  {
+    "id_rendimiento": 900460021,
+    "id_asignatura": 30001,
+    "promedio": 3.5
+  }
+]
+>>> crud.actualizar_promedio(base, 900460011, 1, 900460021, 4.0)  # $set
+1
+>>> crud.consultar_rendimientos(base, 900460011, 1)
+[
+  {
+    "id_rendimiento": 900460021,
+    "id_asignatura": 30001,
+    "promedio": 4.0
+  }
+]
+>>> crud.eliminar_rendimiento(base, 900460011, 1, 900460021)  # $pull
+1
+>>> crud.consultar_rendimientos(base, 900460011, 1)
+[]

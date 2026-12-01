@@ -1,0 +1,29 @@
+ENTORNO Y CONEXIÓN
+
+>>> python --version
+Python 3.14.7
+>>> cliente.server_info()['version']
+MongoDB Server 9.0.8
+>>> mongosh --version
+2.14.3
+>>> pymongo.version
+4.20.2
+
+Dependencias de ejecución: Python, PyMongo (incluye bson) y un servidor MongoDB local.
+Mongosh se usó para comprobar la versión de la consola disponible.
+
+>>> python -B <copia>/mongodb/conexion.py
+Ping correcto. Base seleccionada: apoyo_ep3_repro_f6943eddbe.
+Código de salida: 0
+
+>>> sorted(base.list_collection_names())
+["apoyos", "asignaturas", "escuelas", "estudiantes", "matriculas", "recomendaciones"]
+
+BASE PRINCIPAL
+
+>>> conectar(); base.name
+apoyo_educativo_ep3
+>>> cliente.admin.command('ping')['ok']
+1.0
+>>> sorted(base.list_collection_names())
+["apoyos", "asignaturas", "escuelas", "estudiantes", "matriculas", "recomendaciones"]
