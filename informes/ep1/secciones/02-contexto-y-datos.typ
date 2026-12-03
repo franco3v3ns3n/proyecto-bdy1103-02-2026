@@ -1,6 +1,6 @@
-= 2. Contexto del negocio, datos e información requerida
+= Contexto del negocio, datos e información requerida
 
-== 2.1 Contexto del negocio
+== Contexto del negocio
 
 El caso de estudio plantea la creación de una plataforma de
 apoyo educativo para estudiantes de escuelas públicas ubicadas en una región
@@ -24,7 +24,7 @@ definidas. De esta forma, los datos almacenados pueden transformarse en
 información útil para orientar decisiones sobre tutorías, materiales
 educativos, mentoría y apoyo tecnológico.
 
-== 2.2 Datos que procesa la solución
+== Datos que procesa la solución
 
 La base de datos organiza la información en distintas
 entidades relacionadas entre sí. ESTUDIANTE almacena los datos básicos de cada
@@ -63,7 +63,7 @@ recomendados o entregados a cada matrícula y semestre. Esta tabla también
 permite indicar su prioridad y estado, utilizando valores como RECOMENDADO,
 ASIGNADO, FINALIZADO o CANCELADO.
 
-== 2.3 Información que se necesita generar
+== Información que se necesita generar
 
 El procesamiento desarrollado busca transformar los datos
 almacenados en información que permita reconocer necesidades concretas de los

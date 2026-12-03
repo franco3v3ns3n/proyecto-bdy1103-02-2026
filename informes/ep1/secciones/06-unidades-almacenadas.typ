@@ -1,6 +1,6 @@
-= 6. Evaluación de procedimientos, funciones y packages
+= Evaluación de procedimientos, funciones y packages
 
-== 6.1 Función almacenada
+== Función almacenada
 
 Una función almacenada permite encapsular una operación que
 recibe datos de entrada y devuelve un valor. En el proyecto se utiliza
@@ -17,7 +17,7 @@ procesos. Si en una etapa posterior cambian los rangos definidos, la regla
 puede modificarse en un único lugar y los procesos que utilizan la función
 recibirán el nuevo resultado.
 
-== 6.2 Procedimiento almacenado
+== Procedimiento almacenado
 
 Un procedimiento almacenado permite ejecutar una tarea
 formada por varios pasos y puede modificar información de la base de datos. En
@@ -42,7 +42,7 @@ principalmente el período recibido como parámetro. La comparación con semestr
 o años anteriores queda como una extensión futura que permitiría incorporar la
 evolución del rendimiento en la toma de decisiones.
 
-== 6.3 Package
+== Package
 
 Un package permite agrupar procedimientos, funciones y otros
 elementos relacionados bajo una misma unidad lógica.
@@ -61,7 +61,7 @@ operaciones pertenecen al mismo proceso y reduce la dispersión del código a
 medida que la solución aumenta en tamaño. Por esta razón, el package se
 considera especialmente útil para las etapas posteriores del proyecto.
 
-== 6.4 Interacción entre los componentes
+== Interacción entre los componentes
 
 La función, el procedimiento y el package cumplen responsabilidades diferentes
 dentro de una misma solución. La función concentra la clasificación del
@@ -79,7 +79,7 @@ según su responsabilidad. Una regla de clasificación puede ajustarse en la
 función, mientras que el procedimiento puede evolucionar para incorporar nuevas
 etapas de procesamiento sin necesidad de redefinir toda la estructura.
 
-== 6.5 Beneficios, limitaciones y proyección
+== Beneficios, limitaciones y proyección
 
 Las funciones y procedimientos favorecen la reutilización
 porque permiten centralizar reglas y procesos que podrían ejecutarse desde

@@ -1,6 +1,6 @@
-= 4. Desarrollo de bloques PL/SQL con cursores explícitos
+= Desarrollo de bloques PL/SQL con cursores explícitos
 
-== 4.1 Uso de cursores explícitos
+== Uso de cursores explícitos
 
 Un cursor explícito permite controlar el procesamiento de
 una consulta que devuelve varias filas. A diferencia de un SELECT INTO,
@@ -16,7 +16,7 @@ estudiante puede tener varias asignaturas, resultados académicos o apoyos
 asociados. En estos casos no basta con recuperar una sola fila, sino que es
 necesario recorrer un conjunto de datos relacionados.
 
-== 4.2 Cursor explícito sin parámetros
+== Cursor explícito sin parámetros
 
 El archivo BLOQUE\_3\_CURSOR\_EXPLICITO\_SIN\_PARAMETROS.sql
 utiliza un cursor cuya consulta está definida completamente dentro del bloque.
@@ -31,7 +31,7 @@ estas condiciones sin conocer previamente cuántas filas serán obtenidas. Al no
 utilizar parámetros, los criterios de búsqueda permanecen fijos mientras no se
 modifique la definición del cursor.
 
-== 4.3 Cursor explícito con parámetros
+== Cursor explícito con parámetros
 
 El archivo BLOQUE\_4\_CURSOR\_EXPLICITO\_CON\_PARAMETROS.sql
 utiliza un cursor que recibe como parámetros el identificador de una matrícula
@@ -47,7 +47,7 @@ permite aplicar la misma lógica de procesamiento a distintos estudiantes y
 períodos. Esta característica también facilita su utilización dentro de ciclos
 anidados.
 
-== 4.4 Cursores y loops anidados
+== Cursores y loops anidados
 
 El archivo BLOQUE\_5\_CURSORES\_Y\_LOOPS\_ANIDADOS.sql combina
 dos cursores para procesar información en distintos niveles.
@@ -68,7 +68,7 @@ relación de uno a varios: una matrícula puede tener varios registros de
 rendimiento asociados. El cursor parametrizado permite conservar esa relación
 sin crear una consulta distinta para cada estudiante.
 
-== 4.5 Justificación del uso de cursores en el proyecto
+== Justificación del uso de cursores en el proyecto
 
 Los cursores explícitos se utilizan cuando los resultados
 necesitan ser procesados individualmente mediante lógica PL/SQL. En este

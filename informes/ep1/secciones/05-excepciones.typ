@@ -1,6 +1,6 @@
-= 5. Integración del control de excepciones
+= Integración del control de excepciones
 
-== 5.1 Excepciones predefinidas por Oracle
+== Excepciones predefinidas por Oracle
 
 Las excepciones permiten controlar situaciones que
 interrumpen la ejecución normal de un bloque PL/SQL. En lugar de dejar que el
@@ -24,7 +24,7 @@ que espera un único apoyo debe controlar esa situación.
 Ambos bloques incluyen además WHEN OTHERS como tratamiento
 general para errores distintos de los previstos específicamente.
 
-== 5.2 Excepción definida por el usuario
+== Excepción definida por el usuario
 
 Las excepciones definidas por el usuario permiten
 representar situaciones que no constituyen necesariamente un error para Oracle,
@@ -45,7 +45,7 @@ Los apoyos transversales, como mentoría y apoyo tecnológico,
 no están asociados a una asignatura específica. Por esta razón, la comparación
 de cursos solo se aplica cuando el apoyo posee una asignatura relacionada.
 
-== 5.3 Aporte del control de excepciones
+== Aporte del control de excepciones
 
 El manejo de excepciones permite distinguir entre problemas
 propios de la ejecución y situaciones específicas del negocio. NO\_DATA\_FOUND y

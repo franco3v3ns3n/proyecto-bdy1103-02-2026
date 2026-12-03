@@ -1,6 +1,6 @@
-= 7. Conclusión
+= Conclusión
 
-== 7.1 Resumen
+== Resumen
 
 El proyecto permitió construir una base para procesar
 información académica y de diagnóstico de estudiantes y utilizarla para
@@ -21,7 +21,7 @@ inferior a 4,0. La mentoría responde a un nivel bajo de apoyo en el hogar y el
 apoyo tecnológico considera conjuntamente la situación socioeconómica y el
 acceso a recursos.
 
-== 7.2 Impacto del proyecto
+== Impacto del proyecto
 
 El principal aporte de la solución es transformar datos
 separados en información que pueda utilizarse para orientar decisiones sobre
@@ -39,7 +39,7 @@ quede centralizado dentro de la base de datos. Las reglas pueden aplicarse de
 forma consistente, las situaciones excepcionales pueden controlarse y las
 incompatibilidades pueden detectarse mediante validaciones específicas.
 
-== 7.3 Recomendaciones y mejoras futuras
+== Recomendaciones y mejoras futuras
 
 La principal extensión propuesta es incorporar el análisis
 de la evolución académica entre distintos períodos. La base ya conserva

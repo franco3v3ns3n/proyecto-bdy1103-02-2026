@@ -1,6 +1,6 @@
-= 3. Tipos de datos compuestos: RECORD y VARRAY
+= Tipos de datos compuestos: RECORD y VARRAY
 
-== 3.1 Uso de RECORD
+== Uso de RECORD
 
 Un RECORD permite agrupar en una sola variable varios campos
 que pueden tener distintos tipos de datos. En el proyecto se utiliza este tipo
@@ -35,7 +35,7 @@ Su aporte en este proyecto se relaciona principalmente con una mejor
 organización del procesamiento y no con afirmar que, por sí solo, reduzca el
 tiempo de ejecución de las consultas.
 
-== 3.2 Uso de VARRAY
+== Uso de VARRAY
 
 Un VARRAY permite almacenar una colección ordenada de
 elementos del mismo tipo y establece una cantidad máxima de posiciones. En el
@@ -76,7 +76,7 @@ para conocer cuántos elementos fueron almacenados y un ciclo FOR para
 recorrerlos. Esto permite trabajar con una cantidad variable de recomendaciones
 sin necesitar una variable independiente para cada posible resultado.
 
-== 3.3 Aporte de los tipos compuestos al procesamiento
+== Aporte de los tipos compuestos al procesamiento
 
 RECORD y VARRAY resuelven necesidades diferentes dentro del
 proyecto. El primero agrupa *atributos distintos que describen una misma

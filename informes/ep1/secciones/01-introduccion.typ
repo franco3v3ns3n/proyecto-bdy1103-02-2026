@@ -1,6 +1,6 @@
-= 1. Introducción
+= Introducción
 
-== 1.1 Descripción del proyecto
+== Descripción del proyecto
 
 El proyecto se basa en el caso de estudio *“Plataforma de
 Apoyo Educativo para Estudiantes de Escuelas Públicas”*, situado en un
@@ -23,7 +23,7 @@ En esta primera etapa, el foco no está en implementar toda
 la plataforma descrita en el caso, sino en construir una base para el
 procesamiento de información educativa.
 
-== 1.2 Objetivo del proyecto
+== Objetivo del proyecto
 
 El objetivo del proyecto es *procesar información
 académica y de diagnóstico de los estudiantes para identificar necesidades
@@ -41,7 +41,7 @@ unidades almacenadas. Estos elementos permiten transformar los datos
 registrados en información que puede servir como apoyo para la toma de
 decisiones educativas.
 
-== 1.3 Alcance
+== Alcance
 
 El alcance de esta primera etapa incluye el registro de
 estudiantes y su trayectoria académica mediante matrículas asociadas a una
@@ -79,7 +79,7 @@ una decisión de modelamiento utilizada para desarrollar el prototipo y no
 pretende representar de forma general el sistema educativo de los países del
 África subsahariana.
 
-== 1.4 Tecnologías utilizadas
+== Tecnologías utilizadas
 
 La solución fue desarrollada sobre *Oracle Database*,
 utilizando *SQL* para la creación de tablas, restricciones y carga de
