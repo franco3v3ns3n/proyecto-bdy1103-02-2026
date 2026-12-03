@@ -41,17 +41,11 @@
 }
 
 #set page(flipped: true)
-= Anexo A — Modelo relacional
+= Anexo A — Modelo relacional de EP1
 
 #figure(
   image("/informes/ep1/imagenes/modelo_relacional.png", width: 100%),
   caption: [Esquema relacional de EP1],
-)
-
-#pagebreak()
-#figure(
-  image("/informes/ep2/imagenes/modelo_relacional.png", width: 100%),
-  caption: [Esquema relacional de EP2, con las modificaciones de estudiantes y asignaciones de apoyo],
 )
 
 #set page(flipped: false)
@@ -60,16 +54,23 @@
 Se muestran las definiciones de tablas y restricciones del bloque 0. Los registros de carga inicial se omiten debido a su extensión.
 
 #publicar-scripts("/informes/ep1/codigo/", ep1, "sql", ddl-inicial: true)
-#pagebreak()
+#set page(flipped: true)
+= Anexo C — Modelo relacional de EP2
 
-= Anexo C — Código fuente de EP2
+#figure(
+  image("/informes/ep2/imagenes/modelo_relacional.png", width: 100%),
+  caption: [Esquema relacional de EP2, con las modificaciones de estudiantes y asignaciones de apoyo],
+)
+
+#set page(flipped: false)
+= Anexo D — Código fuente de EP2
 
 Se incluyen los siete scripts oficiales. Del primer script se muestran las definiciones de tablas y restricciones.
 
 #publicar-scripts("/informes/ep2/scripts/", ep2, "sql", ddl-inicial: true)
 
 #set page(flipped: true)
-= Anexo D — Modelo documental <anexo-modelo>
+= Anexo E — Modelo documental de EP3 <anexo-modelo>
 
 La matrícula agrupa los diagnósticos y rendimientos de `s1` y `s2`, que comparten la misma estructura.
 
@@ -84,6 +85,6 @@ La matrícula agrupa los diagnósticos y rendimientos de `s1` y `s2`, que compar
 ]
 
 #set page(flipped: false)
-= Anexo E — Código fuente de EP3
+= Anexo F — Código fuente de EP3
 
 #publicar-scripts("/mongodb/", ("crud.py", "recomendaciones.py", "conexion.py"), "python")

@@ -38,7 +38,7 @@
     seccion = seccion.replace(regex("(?m)^= [^\\r\\n]+"), "= " + titulo, count: 1)
   }
   if ruta == "/informes/ep3/secciones/03-modelo-documental.typ" {
-    seccion = seccion.replace("#link(<anexo-modelo>)[Anexo A]", "#link(<anexo-modelo>)[Anexo D]")
+    seccion = seccion.replace("#link(<anexo-modelo>)[Anexo A]", "#link(<anexo-modelo>)[Anexo E]")
   }
   eval(seccion, mode: "markup")
 }
