@@ -1,0 +1,7 @@
+= Introducción general
+
+Las escuelas públicas consideradas en el caso de estudio necesitan decidir qué apoyos ofrecer a sus estudiantes a partir de sus rendimientos y de los antecedentes de su entorno familiar. La plataforma reúne datos de escuelas, estudiantes, matrículas, asignaturas y diagnósticos semestrales para relacionar esas necesidades con el catálogo de apoyos disponible. El objetivo del proyecto semestral fue diseñar y comprobar una solución que permitiera consultar esos antecedentes y generar recomendaciones educativas por matrícula y semestre.
+
+El alcance comprende el modelado de los datos, la consulta y modificación de antecedentes y el procesamiento de las reglas para recomendar tutorías, materiales educativos, mentorías y apoyo tecnológico. También cubre el reprocesamiento de un período y la consulta de sus resultados. La información obtenida sirve de apoyo para el seguimiento académico y social.
+
+La primera evaluación estableció el modelo relacional en Oracle Database y exploró su procesamiento con SQL y PL/SQL mediante tipos compuestos, cursores, excepciones y unidades almacenadas. La segunda estructuró esa lógica en funciones, procedimientos y un package, e incorporó triggers para validar asignaciones y auditar cambios. La tercera implementó un modelo documental en MongoDB. Con Python y PyMongo se desarrollaron las operaciones CRUD, la generación de recomendaciones y la consulta de resúmenes. Mongosh se utilizó para consultar la información almacenada.

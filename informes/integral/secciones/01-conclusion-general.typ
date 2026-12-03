@@ -1,0 +1,9 @@
+= Conclusión general
+
+El proyecto produjo dos implementaciones del mismo problema de apoyo educativo. En Oracle, las primeras consultas y los bloques PL/SQL permitieron examinar los antecedentes de los estudiantes y aplicar criterios de recomendación. La segunda evaluación reunió esa lógica en unidades reutilizables e incorporó validación y auditoría en la base de datos. En MongoDB, las operaciones CRUD permitieron gestionar matrículas y antecedentes embebidos, y el reprocesamiento permitió incorporar, retirar o conservar recomendaciones según los datos de cada período.
+
+El modelo relacional organiza los antecedentes en tablas vinculadas por claves y aplica restricciones de integridad en el gestor. El modelo documental reúne los diagnósticos y rendimientos semestrales dentro de cada matrícula y conserva referencias para los datos compartidos. Esta segunda organización facilita consultar los antecedentes de una matrícula. La implementación en Python comprueba las referencias, evita combinaciones duplicadas y valida las operaciones antes de escribir.
+
+En EP3 se verificaron 1.852 recomendaciones en los cuatro períodos estudiados. Al repetir el procesamiento con los mismos antecedentes, se conservaron las recomendaciones y sus identificadores. Los resúmenes por escuela y tipo de apoyo permiten apreciar dónde se concentra la demanda de tutorías, materiales educativos, mentorías y apoyo tecnológico.
+
+El trabajo permitió comparar qué controles conviene ubicar en el gestor y cuáles quedan a cargo de la aplicación, además de comprobar la importancia de probar los límites de cada regla y preservar los resultados vigentes. Como mejoras futuras se pueden evaluar validadores de esquema e índices para consultas frecuentes y mecanismos que aseguren la consistencia del reprocesamiento ante interrupciones.
